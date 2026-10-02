@@ -1,5 +1,3 @@
-import { headers } from "next/headers";
-
 async function getApiStatus() {
   const base = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
   try {
@@ -13,7 +11,6 @@ async function getApiStatus() {
 }
 
 export default async function Home() {
-  headers();
   const apiStatus = await getApiStatus();
 
   return (
