@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+
+# next.js
+frontend/.next/
+frontend/out/
+
+# env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# logs / debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+coverage/
+dist/
+build/
+*.tsbuildinfo
+
+# aws
+.aws-sam/
+.amplify/
+cdk.out/
