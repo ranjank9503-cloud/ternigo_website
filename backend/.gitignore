@@ -1,0 +1,6 @@
+data/inquiries.json
+data/bookings.json
+.env
+.vercel
+.env*
+.admin-secret

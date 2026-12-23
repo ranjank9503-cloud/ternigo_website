@@ -1,0 +1,2960 @@
+{
+  "properties": [
+    {
+      "slug": "bali-alila-seminyak",
+      "destinationSlug": "bali",
+      "name": "Alila Seminyak",
+      "description": "<p>Rooftop bar and walkable to beach clubs.</p><p>120–140 sqm, direct lagoon access, glass floor panel, outdoor shower, sunset deck.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5-Star Beach — Seminyak"
+      ],
+      "vibes": [
+        "Beach"
+      ],
+      "thumbnailImage": "photo-1566073771259-6a8506099945",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "Overwater Villa",
+          "images": [
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "120–140 sqm",
+            "direct lagoon access",
+            "glass floor panel",
+            "outdoor shower",
+            "sunset deck."
+          ],
+          "tentativePrice": 163200,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Seminyak",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Overwater Villa with private pool",
+          "price": 68000
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.6913,
+        "lng": 115.1682
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Seminyak",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Seminyak",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-ayana-resort-and-spa-bali",
+      "destinationSlug": "bali",
+      "name": "AYANA Resort and Spa Bali",
+      "description": "<p>Rock Bar sunsets and multiple pools.</p><p>75 sqm standalone pavilion, king bed, veranda, outdoor bathtub, forest views.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5-Star Clifftop — Jimbaran"
+      ],
+      "vibes": [
+        "Clifftop"
+      ],
+      "thumbnailImage": "photo-1618773928121-c32242e63f39",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 9.2,
+      "roomTypes": [
+        {
+          "name": "Garden Pavilion",
+          "images": [
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "75 sqm standalone pavilion",
+            "king bed",
+            "veranda",
+            "outdoor bathtub",
+            "forest views."
+          ],
+          "tentativePrice": 132000,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Jimbaran",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Cliff Pavilion with infinity pool",
+          "price": 55000
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.7901,
+        "lng": 115.1598
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Jimbaran",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Jimbaran",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-bvlgari-resort-bali",
+      "destinationSlug": "bali",
+      "name": "Bvlgari Resort Bali",
+      "description": "<p>Italian design on limestone cliffs above the Indian Ocean.</p><p>32 sqm designer studio, queen/king, walk-in shower, curated local art.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5-Star Cliff — Uluwatu"
+      ],
+      "vibes": [
+        "Clifftop"
+      ],
+      "thumbnailImage": "photo-1542314831-068cd1dbfeeb",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 9,
+      "roomTypes": [
+        {
+          "name": "Boutique Studio",
+          "images": [
+            "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "32 sqm designer studio",
+            "queen/king",
+            "walk-in shower",
+            "curated local art."
+          ],
+          "tentativePrice": 23520,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Uluwatu",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Loft Suite with rooftop access",
+          "price": 9800
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.8291,
+        "lng": 115.085
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Uluwatu",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Uluwatu",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-capella-ubud",
+      "destinationSlug": "bali",
+      "name": "Capella Ubud",
+      "description": "<p>Bill Bensley–designed tents without TVs for digital detox.</p><p>60–72 sqm, separate sitting area, king bed, premium linens, twice-daily turndown.</p>",
+      "category": "Luxury",
+      "subCategory": [
+        "Tented Luxury — Rainforest"
+      ],
+      "vibes": [
+        "Romantic"
+      ],
+      "thumbnailImage": "photo-1582719478250-c89cae4dc85b",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 9,
+      "roomTypes": [
+        {
+          "name": "Junior Suite",
+          "images": [
+            "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "60–72 sqm",
+            "separate sitting area",
+            "king bed",
+            "premium linens",
+            "twice-daily turndown."
+          ],
+          "tentativePrice": 57600,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Keliki",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to One-Bedroom Suite with pool access",
+          "price": 24000
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.4312,
+        "lng": 115.2794
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Keliki",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Keliki",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-como-uma-ubud",
+      "destinationSlug": "bali",
+      "name": "COMO Uma Ubud",
+      "description": "<p>COMO Shambhala spa and healthy Indonesian cuisine.</p><p>90–110 sqm, private plunge pool, outdoor sala, king bed, butler on call.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4-Star Wellness — Ubud"
+      ],
+      "vibes": [
+        "Wellness"
+      ],
+      "thumbnailImage": "photo-1551882547-ff40c63fe5fa",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 8.8,
+      "roomTypes": [
+        {
+          "name": "Pool Villa",
+          "images": [
+            "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "90–110 sqm",
+            "private plunge pool",
+            "outdoor sala",
+            "king bed",
+            "butler on call."
+          ],
+          "tentativePrice": 100800,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Ubud",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Beachfront Pool Villa",
+          "price": 42000
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.5069,
+        "lng": 115.2625
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Ubud",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Ubud",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-four-seasons-resort-bali-at-sayan",
+      "destinationSlug": "bali",
+      "name": "Four Seasons Resort Bali at Sayan",
+      "description": "<p>Riverside villas with yoga pavilion and sacred valley views.</p><p>38–45 sqm, king bed, garden or city view, rain shower, minibar, daily housekeeping.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5-Star River Valley — Ubud"
+      ],
+      "vibes": [
+        "Nature"
+      ],
+      "thumbnailImage": "photo-1537996194471-e657df975ab4",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 9.1,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "38–45 sqm",
+            "king bed",
+            "garden or city view",
+            "rain shower",
+            "minibar",
+            "daily housekeeping."
+          ],
+          "tentativePrice": 30000,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Ubud",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Premier Room with balcony",
+          "price": 12500
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.5069,
+        "lng": 115.2625
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Ubud",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Ubud",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-hanging-gardens-of-bali",
+      "destinationSlug": "bali",
+      "name": "Hanging Gardens of Bali",
+      "description": "<p>Split-level villa famous for jungle pool photos.</p><p>42 sqm in restored wing, antique furnishings, courtyard or fort view, heritage breakfast.</p>",
+      "category": "Luxury",
+      "subCategory": [
+        "Iconic Infinity Pool Villa"
+      ],
+      "vibes": [
+        "Romantic"
+      ],
+      "thumbnailImage": "photo-1520250497591-112f2f40a3f4",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 8.9,
+      "roomTypes": [
+        {
+          "name": "Heritage Chamber",
+          "images": [
+            "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "42 sqm in restored wing",
+            "antique furnishings",
+            "courtyard or fort view",
+            "heritage breakfast."
+          ],
+          "tentativePrice": 39600,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Ubud",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Grand Chamber with private terrace",
+          "price": 16500
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.5069,
+        "lng": 115.2625
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Ubud",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Ubud",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-mandapa-a-ritz-carlton-reserve",
+      "destinationSlug": "bali",
+      "name": "Mandapa, a Ritz-Carlton Reserve",
+      "description": "<p>Private pool villas and kids' sangha program.</p><p>48–55 sqm, king or twin, partial sea or valley view, bathtub + shower, Nespresso.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5-Star Reserve — Ayung River"
+      ],
+      "vibes": [
+        "Nature"
+      ],
+      "thumbnailImage": "photo-1571896349842-33c89424de2d",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 8.9,
+      "roomTypes": [
+        {
+          "name": "Premier Room",
+          "images": [
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "48–55 sqm",
+            "king or twin",
+            "partial sea or valley view",
+            "bathtub + shower",
+            "Nespresso."
+          ],
+          "tentativePrice": 44400,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Ubud",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Suite with lounge access",
+          "price": 18500
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.5069,
+        "lng": 115.2625
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Ubud",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Ubud",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-viceroy-bali",
+      "destinationSlug": "bali",
+      "name": "Viceroy Bali",
+      "description": "<p>Valley-view villas with private pools and fine dining.</p><p>50 sqm, yoga mat & meditation corner, organic amenities, sunrise-facing balcony.</p>",
+      "category": "Boutique",
+      "subCategory": [
+        "5-Star Boutique — Lembah"
+      ],
+      "vibes": [
+        "Romantic"
+      ],
+      "thumbnailImage": "photo-1631049307264-da0ec9d70304",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 9.1,
+      "roomTypes": [
+        {
+          "name": "Wellness Retreat Room",
+          "images": [
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "50 sqm",
+            "yoga mat & meditation corner",
+            "organic amenities",
+            "sunrise-facing balcony."
+          ],
+          "tentativePrice": 50400,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Ubud",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Wellness Suite with in-room treatment sala",
+          "price": 21000
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.5069,
+        "lng": 115.2625
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Ubud",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Ubud",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bali-w-bali-seminyak",
+      "destinationSlug": "bali",
+      "name": "W Bali — Seminyak",
+      "description": "<p>Vibrant lobby scene steps from shopping street.</p><p>52 sqm luxury cocoon tent, king bed, en-suite, teak deck, star-bed option.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5-Star Lifestyle — Seminyak"
+      ],
+      "vibes": [
+        "City Break"
+      ],
+      "thumbnailImage": "photo-1564501049412-61c2a3083791",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "travellerStories": [],
+      "reviews": 8.8,
+      "roomTypes": [
+        {
+          "name": "Safari Tent",
+          "images": [
+            "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "52 sqm luxury cocoon tent",
+            "king bed",
+            "en-suite",
+            "teak deck",
+            "star-bed option."
+          ],
+          "tentativePrice": 76800,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in from 2:00 PM at Seminyak",
+        "Daily breakfast included unless noted",
+        "Wi‑Fi and resort taxes as per property policy"
+      ],
+      "addOns": [
+        {
+          "item": "Upgrade to Family Cocoon with plunge pool",
+          "price": 32000
+        }
+      ],
+      "mapLocation": {
+        "lat": -8.6913,
+        "lng": 115.1682
+      },
+      "nearestAirport": "DPS - Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private car from airport",
+          "duration": "60–90 mins"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Spa",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Seminyak",
+          "distance": "On property / nearby"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "September",
+        "October"
+      ],
+      "propertyPolicy": {
+        "checkIn": "2:00 PM at Seminyak",
+        "checkOut": "12:00 PM",
+        "cancellation": "Subject to property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and villages"
+      ],
+      "live": true
+    },
+    {
+      "slug": "earls-kandy-city-hotel",
+      "destinationSlug": "sri-lanka",
+      "name": "Kandy City Hotel by Earl's",
+      "description": "<p><strong>Kandy City Hotel by Earl's</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Kandy). Half board (HB) as per package tier.</p>",
+      "category": "3 star",
+      "subCategory": [
+        "3 star — Kandy"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Superior Room",
+          "images": [
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 9800,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Kandy",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "oak-ray-summer-hill-breeze",
+      "destinationSlug": "sri-lanka",
+      "name": "Oak Ray Summer Hill Breeze",
+      "description": "<p><strong>Oak Ray Summer Hill Breeze</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Nuwara Eliya). Half board (HB) as per package tier.</p>",
+      "category": "3 star",
+      "subCategory": [
+        "3 star — Nuwara Eliya"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 10200,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Nuwara Eliya",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "club-waskaduwa-beach-resort",
+      "destinationSlug": "sri-lanka",
+      "name": "Club Waskaduwa Beach Resort & Spa",
+      "description": "<p><strong>Club Waskaduwa Beach Resort & Spa</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Bentota). Half board (HB) as per package tier.</p>",
+      "category": "3 star",
+      "subCategory": [
+        "3 star — Bentota"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 11200,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Bentota",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "berjaya-hotel-colombo",
+      "destinationSlug": "sri-lanka",
+      "name": "Berjaya Hotel Colombo",
+      "description": "<p><strong>Berjaya Hotel Colombo</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Colombo). Half board (HB) as per package tier.</p>",
+      "category": "3 star",
+      "subCategory": [
+        "3 star — Colombo"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 10500,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Colombo",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "royal-kandyan",
+      "destinationSlug": "sri-lanka",
+      "name": "Royal Kandyan",
+      "description": "<p><strong>Royal Kandyan</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Kandy). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Kandy"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 12800,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Kandy",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "rippon-grand-hill",
+      "destinationSlug": "sri-lanka",
+      "name": "Rippon Grand Hill",
+      "description": "<p><strong>Rippon Grand Hill</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Nuwara Eliya). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Nuwara Eliya"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 13200,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Nuwara Eliya",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "club-bentota",
+      "destinationSlug": "sri-lanka",
+      "name": "Club Bentota",
+      "description": "<p><strong>Club Bentota</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Bentota). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Bentota"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 13800,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Bentota",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "morven-colombo",
+      "destinationSlug": "sri-lanka",
+      "name": "Morven Colombo",
+      "description": "<p><strong>Morven Colombo</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Colombo). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Colombo"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 12500,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Colombo",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "radisson-hotel-kandy",
+      "destinationSlug": "sri-lanka",
+      "name": "Radisson Hotel Kandy",
+      "description": "<p><strong>Radisson Hotel Kandy</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Kandy). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Kandy"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 15800,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Kandy",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "araliya-red-nuwara-eliya",
+      "destinationSlug": "sri-lanka",
+      "name": "Araliya Red",
+      "description": "<p><strong>Araliya Red</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Nuwara Eliya). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Nuwara Eliya"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 16200,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Nuwara Eliya",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "earls-regent-beruwala",
+      "destinationSlug": "sri-lanka",
+      "name": "Earl's Regent Beruwala",
+      "description": "<p><strong>Earl's Regent Beruwala</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Bentota / Beruwala). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Bentota / Beruwala"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 16800,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Bentota / Beruwala",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "radisson-hotel-colombo",
+      "destinationSlug": "sri-lanka",
+      "name": "Radisson Hotel Colombo",
+      "description": "<p><strong>Radisson Hotel Colombo</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Colombo). Half board (HB) as per package tier.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Colombo"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Superior Room",
+          "images": [
+            "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 15500,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Colombo",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "the-grand-kandyan-hotel",
+      "destinationSlug": "sri-lanka",
+      "name": "The Grand Kandyan Hotel",
+      "description": "<p><strong>The Grand Kandyan Hotel</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Kandy). Half board (HB) as per package tier.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5 star — Kandy"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Standard Room",
+          "images": [
+            "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 18500,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Kandy",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "araliya-green-city",
+      "destinationSlug": "sri-lanka",
+      "name": "Araliya Green City",
+      "description": "<p><strong>Araliya Green City</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Nuwara Eliya). Half board (HB) as per package tier.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5 star — Nuwara Eliya"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Superior Room",
+          "images": [
+            "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 19200,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Nuwara Eliya",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "the-eden-beruwala",
+      "destinationSlug": "sri-lanka",
+      "name": "The Eden Beruwala",
+      "description": "<p><strong>The Eden Beruwala</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Bentota / Beruwala). Half board (HB) as per package tier.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5 star — Bentota / Beruwala"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Superior partial sea view",
+          "images": [
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 21000,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Bentota / Beruwala",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "the-kingsbury-colombo",
+      "destinationSlug": "sri-lanka",
+      "name": "The Kingsbury Colombo",
+      "description": "<p><strong>The Kingsbury Colombo</strong> — partner stay on the Amazing Sri Lanka 6 nights / 7 days route (Colombo). Half board (HB) as per package tier.</p>",
+      "category": "5 star",
+      "subCategory": [
+        "5 star — Colombo"
+      ],
+      "vibes": [
+        "Culture",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.6,
+      "roomTypes": [
+        {
+          "name": "Superior Room",
+          "images": [
+            "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Restaurant",
+            "Air conditioning",
+            "Daily housekeeping"
+          ],
+          "tentativePrice": 19800,
+          "mealPlans": [
+            "Half Board"
+          ]
+        }
+      ],
+      "specialOffers": "",
+      "inclusions": [
+        "Check-in / check-out 12:00 noon (as per package)",
+        "Half board meals on HB plan (breakfast & dinner)",
+        "Wi‑Fi and local taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": 7.8731,
+        "lng": 80.7718
+      },
+      "nearestAirport": "CMB — Bandaranaike International",
+      "transferDetails": [
+        {
+          "type": "Private A/C vehicle with chauffeur guide",
+          "duration": "As per day plan"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Colombo",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "July",
+        "August",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "12:00 noon",
+        "checkOut": "12:00 noon",
+        "cancellation": "Subject to property and package policy at time of booking."
+      },
+      "houseRules": [
+        "Respect local customs at temples and cultural sites"
+      ],
+      "live": true
+    },
+    {
+      "slug": "freddies-villas-ubud",
+      "destinationSlug": "bali",
+      "name": "Freddie's Villas Ubud",
+      "description": "<p><strong>Freddie's Villas Ubud</strong> — PDF Romantic Honeymoon package (Ubud (3 nights)). PDF V2 UBUD. Welcome drink, floating breakfast for 2, shuttle to Ubud Central per PDF.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Ubud (3 nights)"
+      ],
+      "vibes": [
+        "Romance",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "One Bedroom Private Pool Villa",
+          "images": [
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Air conditioning",
+            "Daily housekeeping",
+            "Pool / beach access (as per property)"
+          ],
+          "tentativePrice": 14200,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "Honeymoon benefits subject to hotel confirmation (floating breakfast, flower/cake touches per PDF).",
+      "inclusions": [
+        "Daily breakfast as per PDF meal plan",
+        "Check-in / check-out per property policy",
+        "Wi‑Fi and taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "nearestAirport": "DPS — Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private AC transfers per day plan",
+          "duration": "As scheduled"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Ubud (3 nights)",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "14:00",
+        "checkOut": "12:00",
+        "cancellation": "Subject to DMC / property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect temple dress codes on excursion days"
+      ],
+      "live": true
+    },
+    {
+      "slug": "hotel-ombak-sunset-gili",
+      "destinationSlug": "bali",
+      "name": "Hotel Ombak Sunset",
+      "description": "<p><strong>Hotel Ombak Sunset</strong> — PDF Romantic Honeymoon package (Gili Trawangan (2 nights)). PDF V2 Gili. Honeymoon flower arrangement and cake subject to hotel confirmation.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Gili Trawangan (2 nights)"
+      ],
+      "vibes": [
+        "Romance",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "Deluxe Terrace Room",
+          "images": [
+            "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Air conditioning",
+            "Daily housekeeping",
+            "Pool / beach access (as per property)"
+          ],
+          "tentativePrice": 16800,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "Honeymoon benefits subject to hotel confirmation (floating breakfast, flower/cake touches per PDF).",
+      "inclusions": [
+        "Daily breakfast as per PDF meal plan",
+        "Check-in / check-out per property policy",
+        "Wi‑Fi and taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "nearestAirport": "DPS — Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private AC transfers per day plan",
+          "duration": "As scheduled"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Gili Trawangan (2 nights)",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "14:00",
+        "checkOut": "12:00",
+        "cancellation": "Subject to DMC / property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect temple dress codes on excursion days"
+      ],
+      "live": true
+    },
+    {
+      "slug": "mahagiri-resort-nusa-penida",
+      "destinationSlug": "bali",
+      "name": "Mahagiri Resort Nusa Penida",
+      "description": "<p><strong>Mahagiri Resort Nusa Penida</strong> — PDF Romantic Honeymoon package (Nusa Penida (2 nights)). PDF NUSA 2-night segment (29 Dec–1 Jan). Island stay; package lists Bliss Surfer Kuta in alternate PDF tier — this property is used for on-island overnights.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Nusa Penida (2 nights)"
+      ],
+      "vibes": [
+        "Romance",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room with Balcony",
+          "images": [
+            "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Air conditioning",
+            "Daily housekeeping",
+            "Pool / beach access (as per property)"
+          ],
+          "tentativePrice": 15500,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "Honeymoon benefits subject to hotel confirmation (swan towels, birthday cake, floating breakfast on eligible room categories).",
+      "inclusions": [
+        "Daily breakfast as per PDF meal plan",
+        "Check-in / check-out per property policy",
+        "Wi‑Fi and taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "nearestAirport": "DPS — Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private AC transfers per day plan",
+          "duration": "As scheduled"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Nusa Penida (2 nights)",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "14:00",
+        "checkOut": "12:00",
+        "cancellation": "Subject to DMC / property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect temple dress codes on excursion days"
+      ],
+      "live": true
+    },
+    {
+      "slug": "the-one-legian-bali",
+      "destinationSlug": "bali",
+      "name": "The One Legian Bali",
+      "description": "<p><strong>The One Legian Bali</strong> — PDF Romantic Honeymoon package (Kuta / Legian (5 nights)). PDF V2 KUTA. Daily breakfast incl. Indian items. NYE compulsory gala ~USD 18/adult extra.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Kuta / Legian (5 nights)"
+      ],
+      "vibes": [
+        "Romance",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "Superior Room (without extra bed)",
+          "images": [
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Air conditioning",
+            "Daily housekeeping",
+            "Pool / beach access (as per property)"
+          ],
+          "tentativePrice": 12800,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "Honeymoon benefits subject to hotel confirmation (floating breakfast, flower/cake touches per PDF).",
+      "inclusions": [
+        "Daily breakfast as per PDF meal plan",
+        "Check-in / check-out per property policy",
+        "Wi‑Fi and taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "nearestAirport": "DPS — Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private AC transfers per day plan",
+          "duration": "As scheduled"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Kuta / Legian (5 nights)",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "14:00",
+        "checkOut": "12:00",
+        "cancellation": "Subject to DMC / property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect temple dress codes on excursion days"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bumi-linggah-villas",
+      "destinationSlug": "bali",
+      "name": "Bumi Linggah Villas",
+      "description": "<p><strong>Bumi Linggah Villas</strong> — PDF Romantic Honeymoon package (Ubud — PDF Version 1). PDF Version 1 UBUD alternative.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Ubud — PDF Version 1"
+      ],
+      "vibes": [
+        "Romance",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "One Bedroom Private Pool Villa",
+          "images": [
+            "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Air conditioning",
+            "Daily housekeeping",
+            "Pool / beach access (as per property)"
+          ],
+          "tentativePrice": 17500,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "Honeymoon benefits subject to hotel confirmation (floating breakfast, flower/cake touches per PDF).",
+      "inclusions": [
+        "Daily breakfast as per PDF meal plan",
+        "Check-in / check-out per property policy",
+        "Wi‑Fi and taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "nearestAirport": "DPS — Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private AC transfers per day plan",
+          "duration": "As scheduled"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Ubud — PDF Version 1",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "14:00",
+        "checkOut": "12:00",
+        "cancellation": "Subject to DMC / property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect temple dress codes on excursion days"
+      ],
+      "live": true
+    },
+    {
+      "slug": "aston-sunset-beach-resort-gili",
+      "destinationSlug": "bali",
+      "name": "Aston Sunset Beach Resort Gili",
+      "description": "<p><strong>Aston Sunset Beach Resort Gili</strong> — PDF Romantic Honeymoon package (Gili Trawangan — PDF Version 1). PDF Version 1 Gili alternative.</p>",
+      "category": "4 star",
+      "subCategory": [
+        "4 star — Gili Trawangan — PDF Version 1"
+      ],
+      "vibes": [
+        "Romance",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "Deluxe Garden View Room",
+          "images": [
+            "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Air conditioning",
+            "Daily housekeeping",
+            "Pool / beach access (as per property)"
+          ],
+          "tentativePrice": 16200,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "Honeymoon benefits subject to hotel confirmation (floating breakfast, flower/cake touches per PDF).",
+      "inclusions": [
+        "Daily breakfast as per PDF meal plan",
+        "Check-in / check-out per property policy",
+        "Wi‑Fi and taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "nearestAirport": "DPS — Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private AC transfers per day plan",
+          "duration": "As scheduled"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Gili Trawangan — PDF Version 1",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "14:00",
+        "checkOut": "12:00",
+        "cancellation": "Subject to DMC / property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect temple dress codes on excursion days"
+      ],
+      "live": true
+    },
+    {
+      "slug": "bliss-surfer-kuta",
+      "destinationSlug": "bali",
+      "name": "Bliss Surfer Kuta",
+      "description": "<p><strong>Bliss Surfer Kuta</strong> — PDF Romantic Honeymoon package (Kuta — PDF Version 1). PDF Version 1 Kuta alternative.</p>",
+      "category": "3 star",
+      "subCategory": [
+        "3 star — Kuta — PDF Version 1"
+      ],
+      "vibes": [
+        "Romance",
+        "Nature"
+      ],
+      "thumbnailImage": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "reviews": 8.7,
+      "roomTypes": [
+        {
+          "name": "Deluxe Room with Balcony",
+          "images": [
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+            "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+          ],
+          "amenities": [
+            "Wi‑Fi",
+            "Air conditioning",
+            "Daily housekeeping",
+            "Pool / beach access (as per property)"
+          ],
+          "tentativePrice": 11800,
+          "mealPlans": [
+            "Bed & Breakfast"
+          ]
+        }
+      ],
+      "specialOffers": "Honeymoon benefits subject to hotel confirmation (floating breakfast, flower/cake touches per PDF).",
+      "inclusions": [
+        "Daily breakfast as per PDF meal plan",
+        "Check-in / check-out per property policy",
+        "Wi‑Fi and taxes as per property policy"
+      ],
+      "addOns": [],
+      "mapLocation": {
+        "lat": -8.4095,
+        "lng": 115.1889
+      },
+      "nearestAirport": "DPS — Ngurah Rai International",
+      "transferDetails": [
+        {
+          "type": "Private AC transfers per day plan",
+          "duration": "As scheduled"
+        }
+      ],
+      "facilities": [
+        "Swimming pool",
+        "Restaurant",
+        "Wi‑Fi"
+      ],
+      "activities": [],
+      "attractionsNearby": [
+        {
+          "name": "Kuta — PDF Version 1",
+          "distance": "On route"
+        }
+      ],
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "December"
+      ],
+      "propertyPolicy": {
+        "checkIn": "14:00",
+        "checkOut": "12:00",
+        "cancellation": "Subject to DMC / property policy at time of booking."
+      },
+      "houseRules": [
+        "Respect temple dress codes on excursion days"
+      ],
+      "live": true
+    }
+  ]
+}

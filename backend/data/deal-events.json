@@ -1,0 +1,15 @@
+[
+  {
+    "id": "eda551f6-3076-4994-999c-f05fa88bd6aa",
+    "dealId": "b5850243-71bc-46f3-867d-41df4a399495",
+    "eventType": "created",
+    "fromStatus": null,
+    "toStatus": "NEW_INGESTED",
+    "message": "Deal created from inquiry.",
+    "metadata": {
+      "sourceType": "inquiry",
+      "sourceId": "bc03c153-4ff2-409d-a60e-05809c169001"
+    },
+    "createdAt": "2026-10-27T22:30:11.040Z"
+  }
+]

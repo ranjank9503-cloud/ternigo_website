@@ -1,0 +1,21 @@
+[
+  {
+    "id": "f1070597-c97d-4494-9348-1d232a6b84ce",
+    "username": "editor_test_1793089025079",
+    "displayName": "Editor",
+    "passwordHash": "scrypt:d08d8e8dd904bab1d6217c60664ea4a0:b781654ad4cec2760cd172d9d8deeb224e5a34f48cb9c67f5ff29310d4351d4b2527ba3ee43f0847374b0d9574e7e2000a13475a51b77ebd5aba09951871c24d",
+    "isSuperAdmin": false,
+    "isActive": true,
+    "permissions": [
+      "overview",
+      "destinations",
+      "stays",
+      "library",
+      "itineraries",
+      "packages_v1",
+      "packages_v2"
+    ],
+    "createdAt": "2026-10-27T08:17:05.112Z",
+    "updatedAt": "2026-10-27T08:17:05.112Z"
+  }
+]

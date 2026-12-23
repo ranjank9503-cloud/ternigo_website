@@ -1,0 +1,290 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Invite a team member · Ternigo CRM</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav{display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:12px;color:#4B5B6E;text-decoration:none;font-weight:500;font-size:15px}
+.nav:hover{background:#E8F4FC;color:#051C33}.nav.on{background:#E8F4FC;color:#051C33;font-weight:600}
+.sub{display:block;padding:9px 12px;border-radius:10px;color:#4B5B6E;text-decoration:none;font-size:14px;font-weight:500}
+.sub:hover{background:#fff;color:#051C33}.sub.on{background:#fff;color:#051C33;font-weight:600;box-shadow:inset 3px 0 0 #051C33}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-over{background:#FDECEA;color:#B42318}.c-today{background:#FFF4E0;color:#8A5300}.c-up{background:#E8F4FC;color:#051C33}.c-ok{background:#E3F4F2;color:#0F6E66}
+.av{width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:#E8F4FC;color:#051C33}
+.muted{color:#4B5B6E}
+th{font-size:13px;font-weight:600;color:#4B5B6E;text-align:left;padding:10px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap}
+td{font-size:14px;padding:11px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ok{color:#0F6E66;font-weight:700}.no{color:#7A8899}
+.c-g{background:#F1F4F7;color:#4B5B6E}
+.tab{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:12px 12px 0 0;border:1px solid #DCE3EA;border-bottom:0;background:#F8FAFC;font-weight:600;font-size:14px;color:#4B5B6E;text-decoration:none}
+.tab.on{background:#fff;color:#051C33;box-shadow:inset 0 3px 0 #051C33}
+.li{display:grid;grid-template-columns:90px 1fr 140px 110px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.li .t{font-size:12px;font-weight:700;color:#4B5B6E;letter-spacing:.04em}
+.li .r{text-align:right;font-variant-numeric:tabular-nums}
+.chg{background:#FFF4E0;box-shadow:-12px 0 0 #FFF4E0,12px 0 0 #FFF4E0;border-left:3px solid #8A5300;padding-left:9px;margin-left:-12px}
+.add{background:#E3F4F2;box-shadow:-12px 0 0 #E3F4F2,12px 0 0 #E3F4F2;border-left:3px solid #0F6E66;padding-left:9px;margin-left:-12px}
+.del{color:#4B5B6E;text-decoration:line-through}
+.sum{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;font-variant-numeric:tabular-nums}
+.vrow{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.inp{font:inherit;font-size:14px;height:40px;border:1.5px solid #7A8899;border-radius:10px;padding:0 10px;color:#051C33;background:#fff;box-sizing:border-box}
+.ok{color:#0F6E66;font-weight:700}
+.seg{flex:1;display:flex;flex-direction:column;gap:8px;font-size:13px;min-width:0}
+.seg .b{display:block;height:6px;border-radius:999px;background:#DCE3EA}
+.seg.d .b{background:#0F6E66}.seg.c .b{background:#051C33}.seg.w .b{background:#8A5300}
+.seg b{font-size:13px}
+.ln{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.ln:last-child{border-bottom:0}
+.g{flex:1;min-width:0}
+.lab{font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E}
+.ic{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;font-weight:700;font-size:14px}
+.ic.d{background:#E3F4F2;color:#0F6E66}.ic.w{background:#FFF4E0;color:#8A5300}.ic.x{background:#FDECEA;color:#B42318}.ic.n{background:#F1F4F7;color:#4B5B6E}
+.sw{width:40px;height:24px;border-radius:999px;background:#7A8899;position:relative;flex:none;display:inline-block;vertical-align:middle}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(5,28,51,.3)}
+.sw.on{background:#0F6E66}.sw.on::after{left:19px}
+.st-cell{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600}
+.step{border:1px solid #DCE3EA;border-radius:16px;padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.step.t{border:1.5px solid #051C33}
+.step .k{font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E;display:flex;align-items:center;gap:8px}
+.wire{width:2px;height:18px;background:#7A8899;margin-left:26px}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;min-width:0}
+.box{height:40px;border:1.5px solid #7A8899;border-radius:10px;padding:0 12px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px;background:#fff;color:#051C33;box-sizing:border-box;white-space:nowrap;overflow:hidden}
+.box.ta{display:block;height:auto;min-height:40px;padding:10px 12px;white-space:normal;line-height:21px;align-items:flex-start}
+.pill{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;border:1px solid #DCE3EA;background:#F8FAFC;font-size:13px;font-weight:500;white-space:nowrap}
+.var{display:inline-block;padding:0 6px;border-radius:6px;background:#E8F4FC;color:#0B5CAD;font-weight:600;font-size:13px}
+.sm{height:36px;padding:0 16px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;border:1.5px solid #7A8899;background:#fff;color:#051C33;display:inline-flex;align-items:center;gap:6px;text-decoration:none;white-space:nowrap;cursor:pointer}
+.sm.q{border-color:transparent;background:transparent;color:#0B5CAD;padding:0 8px}
+.kpi{padding:16px 18px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpi b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:26px;line-height:34px}
+.gh td{background:#F8FAFC;font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E;padding:8px 16px}
+.cell{height:52px;border-radius:10px;display:flex;flex-direction:column;justify-content:center;padding:0 8px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;overflow:hidden}
+.s-m{background:#E8F4FC;color:#051C33}.s-l{background:#DCEBFA;color:#051C33}.s-o{background:#F1F4F7;color:#4B5B6E}.s-v{background:#FFF4E0;color:#8A5300}.s-h{background:#FDECEA;color:#B42318}.s-c{background:#E3F4F2;color:#0F6E66}
+.auto{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:999px;background:#F1F4F7;color:#051C33;font-size:12px;font-weight:600;white-space:nowrap}
+.spec-l{font-size:12px;font-weight:700;letter-spacing:.06em;color:#0B5CAD;text-transform:uppercase}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#051C33;min-width:0}
+.fl .opt-l{font-weight:400;color:#4B5B6E}
+.in{height:44px;box-sizing:border-box;padding:0 12px;border:1.5px solid #7A8899;border-radius:12px;font:inherit;font-weight:400;font-size:15px;background:#fff;color:#051C33;width:100%;display:flex;align-items:center;gap:8px;white-space:nowrap;overflow:hidden}
+.in.ph{color:#7A8899}.in.ok{border-color:#0F6E66}.in.bad{border-color:#B42318;box-shadow:0 0 0 3px #FDECEA}.in.foc{border-color:#0B5CAD;box-shadow:0 0 0 3px #CFE4F7}.in.dis{background:#F1F4F7;border-color:#DCE3EA;color:#7A8899}
+.in.ta{height:auto;min-height:88px;padding:10px 12px;white-space:normal;display:block;line-height:22px}
+.help{font-size:13px;font-weight:400;color:#4B5B6E;line-height:19px}
+.v-ok{font-size:13px;font-weight:600;color:#0F6E66}.v-bad{font-size:13px;font-weight:600;color:#B42318}
+.opt{height:38px;padding:0 14px;border-radius:999px;border:1.5px solid #7A8899;background:#fff;font:inherit;font-size:14px;font-weight:600;color:#051C33;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.opt.on{background:#051C33;border-color:#051C33;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.sgc{display:inline-flex;border:1.5px solid #7A8899;border-radius:12px;overflow:hidden}
+.sgc span{padding:0 14px;height:40px;display:flex;align-items:center;font-size:14px;font-weight:600;border-left:1.5px solid #7A8899;white-space:nowrap}
+.sgc span:first-child{border-left:0}.sgc span.on{background:#051C33;color:#fff}
+.rc{border:1.5px solid #DCE3EA;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px}
+.rc.on{border-color:#051C33;box-shadow:inset 0 0 0 1px #051C33;background:#F8FAFC}
+.rc .dot{width:18px;height:18px;border-radius:50%;border:2px solid #7A8899;flex:none;margin-top:1px;box-sizing:border-box}
+.rc.on .dot{border:6px solid #051C33}
+.cb{width:20px;height:20px;border-radius:6px;border:2px solid #7A8899;flex:none;display:grid;place-items:center;box-sizing:border-box;color:#fff;font-size:13px;font-weight:700}
+.cb.on{background:#051C33;border-color:#051C33}
+.cbr{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px}
+.fsec{display:flex;flex-direction:column;gap:14px;padding:20px 0;border-bottom:1px solid #DCE3EA}
+.fsec:last-child{border-bottom:0}
+.fsec h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:16px;line-height:22px;margin:0;display:flex;align-items:center;gap:10px}
+.fsec h3 .n{width:24px;height:24px;border-radius:50%;background:#E8F4FC;color:#051C33;font-size:12px;display:grid;place-items:center;flex:none}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.impact{background:#F8FAFC;border:1px solid #DCE3EA;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
+.impact .r{display:flex;gap:10px}
+.kbd{display:inline-block;padding:1px 6px;border-radius:6px;border:1px solid #DCE3EA;background:#F8FAFC;font-size:12px;font-weight:600;color:#4B5B6E}
+.tagx{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 6px 0 12px;border-radius:999px;background:#E8F4FC;font-size:13px;font-weight:600}
+.tagx b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;color:#4B5B6E}
+.drop{border:1.5px dashed #7A8899;border-radius:14px;padding:16px;display:flex;align-items:center;gap:12px;font-size:14px;background:#F8FAFC}
+.v-warn{font-size:13px;font-weight:600;color:#8A5300;line-height:19px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+table:has(th:nth-child(8)) :is(td,th){padding-left:12px;padding-right:12px} table:has(th:nth-child(8)) td:is(:nth-child(2),:nth-child(3),:nth-child(4),:nth-child(5),:nth-child(6)){white-space:normal;min-width:72px} table:has(th:nth-child(8)) th{white-space:normal}
+/*resp-end*/
+</style>
+</helmet>
+<div style="position: relative; min-height: 1720px">
+<div style="display: flex; min-height: 1720px; background: #F8FAFC">
+
+<nav aria-label="Main" style="flex: 0 0 240px; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #DCE3EA; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+  <img src="./assets/b1fbdd7870b688f3be20b34adaf17ea3.png" alt="Ternigo Trips" style="width: 150px; height: auto; margin: 0 12px 24px">
+      <a class="nav" href="Dash-Admin.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a>
+  <a class="nav" href="Leads-list.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>All leads</a>
+  <a class="nav" href="Quote-builder.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Quotes</a>
+  <a class="nav" href="Booking-payments.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>Bookings</a>
+  <a class="nav" href="Departures.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Departures</a>
+  <a class="nav" href="Partners.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>Travel Partners</a>
+  <a class="nav" href="Dashboard.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 17v-6M13 17V7M18 17v-4"/></svg>Reports</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 6px">SETTINGS</div>
+  <a class="nav on" href="Admin-Users.dc.html" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Admin settings</a>
+  <div style="margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 12px; border-top: 1px solid #DCE3EA">
+    <span class="av" style="width: 40px; height: 40px; background: #051C33; color: #FFFFFF">VR</span>
+    <div style="font-size: 14px; line-height: 20px"><div style="font-weight: 600">Vivek Rao</div><div class="muted">Admin</div></div>
+  </div>
+</nav>
+
+<nav aria-label="Settings" style="flex: 0 0 220px; box-sizing: border-box; padding: 28px 12px; border-right: 1px solid #DCE3EA; display: flex; flex-direction: column; gap: 2px">
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 0 12px 8px">TEAM</div>
+  <a class="sub" href="Admin-Users.dc.html">Users, roles &amp; teams</a>
+  <a class="sub" href="Admin-Availability.dc.html">Availability &amp; leave</a>
+  <a class="sub" href="Admin-Gamification.dc.html">Goals &amp; recognition</a>
+  <a class="sub" href="Admin-Incentives.dc.html">Incentive plans</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 8px">LEADS</div>
+  <a class="sub" href="Admin-Scoring.dc.html">Scoring &amp; stage rules</a>
+  <a class="sub" href="Admin-Assignment.dc.html">Assignment rules</a>
+  <a class="sub" href="Admin-Pipeline.dc.html">Pipeline &amp; dispositions</a>
+  <a class="sub" href="Admin-Pipeline.dc.html">Sources &amp; custom fields</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 8px">OPERATIONS</div>
+  <a class="sub" href="Admin-SLA.dc.html">SLA &amp; escalations</a>
+  <a class="sub" href="Admin-Hours.dc.html">Hours &amp; holidays</a>
+  <a class="sub" href="Admin-Policies.dc.html">Policies &amp; documents</a>
+  <a class="sub" href="Quote-Approval.dc.html">Quote approvals</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 8px">AUTOMATION</div>
+  <a class="sub" href="Admin-Automations.dc.html">Automations</a>
+  <a class="sub" href="Admin-Templates.dc.html">Message templates</a>
+  <a class="sub" href="Admin-Runs.dc.html">Run log</a>
+  <a class="sub" href="Admin-Integrations.dc.html">Integrations &amp; channels</a>
+  <div style="height: 12px"></div>
+  <a class="sub" href="#">Audit log</a>
+</nav>
+
+<main style="flex: 1; min-width: 0; padding: 28px 32px 40px; display: flex; flex-direction: column; gap: 20px">
+  <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+    <div>
+      <h1 class="h" style="font-size: 28px; line-height: 36px">Users, roles &amp; teams</h1>
+      <p class="muted" style="margin: 4px 0 0">18 of 20 seats used · capacity feeds the assignment rules</p>
+    </div>
+    <x-import component-from-global-scope="Ternigo.Button" variant="primary">+ Invite user</x-import>
+  </div>
+
+  <div style="display: flex; gap: 8px; flex-wrap: wrap" role="tablist" aria-label="Filter by role">
+    <span class="chip" style="background: #051C33; color: #fff">All · 18</span>
+    <span class="chip c-up">Admin · 1</span><span class="chip c-up">Team Lead · 2</span><span class="chip c-up">Travel Expert · 10</span><span class="chip c-up">Lead Qualification Expert · 5</span>
+  </div>
+
+  <section class="card" style="overflow: hidden" aria-label="Users">
+    <table style="width: 100%; border-collapse: collapse">
+      <thead><tr><th>Name</th><th>Role</th><th>Team</th><th>Destinations</th><th>Languages</th><th>Capacity</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <tr><td><span style="display: flex; gap: 10px; align-items: center"><span class="av">NP</span><b>Nisha Pillai</b></span></td><td>Team Lead</td><td>South-East Asia</td><td>All SEA</td><td>EN, ML</td><td class="muted">—</td><td><span class="chip c-ok">● Active</span></td><td><a href="#" style="font-weight: 600">Edit</a></td></tr>
+        <tr><td><span style="display: flex; gap: 10px; align-items: center"><span class="av">MI</span><b>Meera Iyer</b></span></td><td>Travel Expert</td><td>South-East Asia</td><td>Bali, Thailand, Vietnam</td><td>EN, HI, MR</td><td>18 / 25</td><td><span class="chip c-ok">● Active</span></td><td><a href="#" style="font-weight: 600">Edit</a></td></tr>
+        <tr><td><span style="display: flex; gap: 10px; align-items: center"><span class="av">AD</span><b>Arjun Desai</b></span></td><td>Travel Expert</td><td>South-East Asia</td><td>Thailand, Sri Lanka</td><td>EN, HI</td><td>22 / 25</td><td><span class="chip c-ok">● Active</span></td><td><a href="#" style="font-weight: 600">Edit</a></td></tr>
+        <tr><td><span style="display: flex; gap: 10px; align-items: center"><span class="av">TS</span><b>Tanvi Shah</b></span></td><td>Travel Expert</td><td>South-East Asia</td><td>Thailand, Maldives</td><td>EN, GU</td><td><span style="color: #B42318; font-weight: 600">25 / 25 · full</span></td><td><span class="chip c-today">◷ On leave 4–5 Dec</span></td><td><a href="#" style="font-weight: 600">Edit</a></td></tr>
+        <tr><td><span style="display: flex; gap: 10px; align-items: center"><span class="av">RD</span><b>Rahul Desai</b></span></td><td>Travel Expert</td><td>Long-haul</td><td>Europe, Japan</td><td>EN, HI</td><td>0 / 25</td><td><span class="chip c-today">◷ On leave to 9 Dec</span></td><td><a href="#" style="font-weight: 600">Edit</a></td></tr>
+        <tr><td><span style="display: flex; gap: 10px; align-items: center"><span class="av">SS</span><b>Sana Sheikh</b></span></td><td>Lead Qualification Expert</td><td>Qualification</td><td>Any</td><td>EN, HI, UR</td><td>32 / 40</td><td><span class="chip c-ok">● Active</span></td><td><a href="#" style="font-weight: 600">Edit</a></td></tr>
+        <tr><td><span style="display: flex; gap: 10px; align-items: center"><span class="av">IK</span><b>Imran Khan</b></span></td><td>Lead Qualification Expert</td><td>Qualification</td><td>Any</td><td>EN, HI</td><td>38 / 40</td><td><span class="chip c-ok">● Active</span></td><td><a href="#" style="font-weight: 600">Edit</a></td></tr>
+        <tr><td style="border-bottom: 0"><span style="display: flex; gap: 10px; align-items: center"><span class="av">PN</span><b>Priya Nair</b></span></td><td style="border-bottom: 0">Travel Expert</td><td style="border-bottom: 0">Long-haul</td><td style="border-bottom: 0">Europe</td><td style="border-bottom: 0">EN</td><td style="border-bottom: 0" class="muted">—</td><td style="border-bottom: 0"><span class="chip c-up">✉ Invited</span></td><td style="border-bottom: 0"><a href="#" style="font-weight: 600">Resend</a></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card" style="overflow: hidden" aria-labelledby="perm">
+    <div style="padding: 18px 20px 8px; display: flex; justify-content: space-between; align-items: center"><h2 id="perm" class="h" style="font-size: 18px; line-height: 26px">Role permissions</h2><a href="#" style="font-weight: 600; font-size: 14px">Edit permissions</a></div>
+    <table style="width: 100%; border-collapse: collapse">
+      <thead><tr><th>Permission</th><th>Admin</th><th>Team Lead</th><th>Travel Expert</th><th>Lead Qualification Expert</th></tr></thead>
+      <tbody>
+        <tr><td>Sees leads</td><td>All</td><td>Own team</td><td>Assigned to them</td><td>Pre-qualified queue</td></tr>
+        <tr><td>Qualify a lead / hand over</td><td class="ok">✓ Yes</td><td class="ok">✓ Yes</td><td class="no">— No</td><td class="ok">✓ Yes</td></tr>
+        <tr><td>Reassign leads manually</td><td class="ok">✓ Yes</td><td class="ok">✓ Own team</td><td class="no">— No</td><td class="no">— No</td></tr>
+        <tr><td>Create &amp; send quotes</td><td class="ok">✓ Yes</td><td class="ok">✓ Yes</td><td class="ok">✓ Yes</td><td class="no">— No</td></tr>
+        <tr><td>Approve discount above 10% / margin below 8%</td><td class="ok">✓ Yes</td><td class="ok">✓ Yes</td><td class="no">— No</td><td class="no">— No</td></tr>
+        <tr><td style="border-bottom: 0">Change CRM settings</td><td style="border-bottom: 0" class="ok">✓ Yes</td><td style="border-bottom: 0" class="no">— No</td><td style="border-bottom: 0" class="no">— No</td><td style="border-bottom: 0" class="no">— No</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+</div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(5,28,51,.45)"></div><aside role="dialog" aria-modal="true" style="position: absolute; top: 0; right: 0; bottom: 0; width: 600px; background: #fff; box-shadow: -12px 0 32px rgba(5,28,51,.18); display: flex; flex-direction: column"><div style="display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; padding: 22px 28px 16px; border-bottom: 1px solid #DCE3EA"><div><h2 class="h" style="font-size: 22px; line-height: 30px">Invite a team member</h2><p class="muted" style="margin: 4px 0 0; font-size: 14px; line-height: 20px">Takes about a minute. Everything can be changed later.</p></div><span aria-label="Close" role="button" style="width: 40px; height: 40px; border-radius: 999px; background: #F1F4F7; display: grid; place-items: center; flex: none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M18 6 6 18M6 6l12 12"/></svg></span></div><div style="flex: 1; padding: 0 28px; display: flex; flex-direction: column"><section class="fsec"><h3><span class="n">1</span>Who are you inviting?</h3><div class="fl"><span>Full name</span><span class="in ok"><span style="overflow: hidden; text-overflow: ellipsis">Kabir Malhotra</span></span><span class="v-ok">✓ Looks good</span></div><div class="g2"><div class="fl"><span>Work email</span><span class="in ok"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; color: #4B5B6E"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><span style="overflow: hidden; text-overflow: ellipsis">kabir.malhotra@example.com</span></span><span class="help">The invite goes here. They sign in with their company account.</span></div><div class="fl"><span>Mobile <span class="opt-l">(optional)</span></span><span class="in "><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; color: #4B5B6E"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span style="overflow: hidden; text-overflow: ellipsis">+91 98450 12345</span></span><span class="help">For WhatsApp alerts and on-call.</span></div></div></section><section class="fsec"><h3><span class="n">2</span>What will they do?</h3><div class="g2"><div class="rc on" role="radio" aria-checked="true"><span class="dot"></span><div><b>Travel Expert</b><div class="help">Plans and books Journeys for qualified leads</div></div></div><div class="rc" role="radio" aria-checked="false"><span class="dot"></span><div><b>Lead Qualification Expert</b><div class="help">Calls new leads and qualifies them</div></div></div><div class="rc" role="radio" aria-checked="false"><span class="dot"></span><div><b>Team Lead</b><div class="help">Runs a team, approves discounts and leave</div></div></div><div class="rc" role="radio" aria-checked="false"><span class="dot"></span><div><b>Admin</b><div class="help">Changes settings and automations</div></div></div></div><span class="help">You can change the role later. <a href="Admin-Users.dc.html">See what each role can do</a></span></section><section class="fsec"><h3><span class="n">3</span>Their work</h3><div class="g2"><div class="fl"><span>Team</span><span class="in "><span style="overflow: hidden; text-overflow: ellipsis">South-East Asia</span><span style="margin-left: auto; color: #4B5B6E; font-size: 14px">▾</span></span></div><div class="fl"><span>Reports to</span><span class="in dis"><span style="overflow: hidden; text-overflow: ellipsis">Nisha Pillai</span></span><span class="help">Set by the team</span></div></div><div class="fl"><span>Destinations</span><div style="display: flex; gap: 6px; flex-wrap: wrap; align-items: center; min-height: 44px; border: 1.5px solid #7A8899; border-radius: 12px; padding: 6px 8px; box-sizing: border-box"><span class="tagx">Bali <b>✕</b></span><span class="tagx">Thailand <b>✕</b></span><span class="tagx">Vietnam <b>✕</b></span><span class="muted" style="font-size: 14px; font-weight: 400; padding-left: 4px">Add a destination…</span></div><span class="help">Leads for these destinations can be assigned to them.</span></div><div class="fl"><span>Languages they speak with travellers</span><div class="chips"><span class="opt on" role="radio" aria-checked="true">English</span><span class="opt on" role="radio" aria-checked="true">Hindi</span><span class="opt" role="radio" aria-checked="false">Marathi</span><span class="opt" role="radio" aria-checked="false">Tamil</span><span class="opt" role="radio" aria-checked="false">Gujarati</span><span class="opt" role="radio" aria-checked="false">+ More</span></div></div><div class="g2"><div class="fl"><span>Open leads at a time</span><span class="in "><span style="overflow: hidden; text-overflow: ellipsis">25</span><span style="margin-left: auto; color: #4B5B6E; font-size: 14px">leads</span></span><span class="help">Usual for a Travel Expert</span></div><div class="fl"><span>Ramp-up</span><div style="display: flex; gap: 10px; align-items: center; height: 44px"><span class="sw on" role="switch" aria-checked="true"></span><span style="font-weight: 400; font-size: 14px">10 leads for the first 2 weeks</span></div></div></div></section><section class="fsec"><h3><span class="n">4</span>When they work</h3><div class="g3"><div class="fl"><span>Starts on</span><span class="in "><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; color: #4B5B6E"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span style="overflow: hidden; text-overflow: ellipsis">Mon 8 Dec</span></span></div><div class="fl"><span>Shift</span><span class="in "><span style="overflow: hidden; text-overflow: ellipsis">Morning · 09–18</span><span style="margin-left: auto; color: #4B5B6E; font-size: 14px">▾</span></span></div><div class="fl"><span>Weekly off</span><span class="in "><span style="overflow: hidden; text-overflow: ellipsis">Sunday</span><span style="margin-left: auto; color: #4B5B6E; font-size: 14px">▾</span></span></div></div><div class="fl"><span>Buddy</span><span class="in" style="height: auto; padding: 8px 12px"><span class="av" style="width: 28px; height: 28px">MI</span><span style="flex: 1"><b>Meera Iyer</b> <span class="chip c-ok" style="height: 20px; font-size: 12px">Suggested</span><br><span class="help">Same destinations · covers when Kabir is away</span></span><span class="muted">▾</span></span></div></section><div style="padding: 0 0 20px"><div class="impact"><span class="lab">WHAT HAPPENS WHEN YOU SEND</span><div class="r"><span style="color: #0B5CAD; flex: none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><span>Kabir gets an invite email today. The link works for 7 days.</span></div><div class="r"><span style="color: #0B5CAD; flex: none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><span>From Mon 8 Dec, new Bali, Thailand and Vietnam leads can go to Kabir: 10 at a time at first.</span></div><div class="r"><span style="color: #0B5CAD; flex: none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><span>He appears in the availability grid and the on-call rotation from January.</span></div></div></div></div><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 28px; border-top: 1px solid #DCE3EA; background: #fff"><span class="help">Draft saved 10:42</span><div style="display: flex; gap: 8px; align-items: center"><x-import component-from-global-scope="Ternigo.Button" variant="quiet">Cancel</x-import><x-import component-from-global-scope="Ternigo.Button" variant="primary">Send invite</x-import></div></div></aside>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1720}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

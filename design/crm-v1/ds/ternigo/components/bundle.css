@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap");
+
+body { margin: 0; font-family: var(--font-body, "Inter", system-ui, sans-serif); background: var(--surface, #F8FAFC); color: var(--ink, #051C33); -webkit-font-smoothing: antialiased; }
+.tt-row { display: flex; flex-wrap: wrap; gap: var(--space-3, 12px); align-items: center; padding: var(--space-4, 16px); }
+.tt-stack { display: grid; gap: var(--space-4, 16px); padding: var(--space-4, 16px); }
+.tt-display { font-family: var(--font-display, "Plus Jakarta Sans", "Inter", system-ui, sans-serif); }
+
+/* Button */
+.tt-btn { font: inherit; font-weight: 600; font-size: 16px; line-height: 24px; height: var(--control-md, 44px); padding: 0 var(--space-5, 24px); border-radius: var(--radius-pill, 999px); border: 1.5px solid transparent; cursor: pointer; display: inline-flex; align-items: center; gap: var(--space-2, 8px); transition: background-color 100ms ease-out; }
+.tt-btn-lg { height: var(--control-lg, 52px); padding: 0 var(--space-6, 32px); font-size: 17px; }
+.tt-btn-primary { background: var(--action, #F65B22); color: var(--on-action, #051C33); }
+.tt-btn-primary:hover { background: var(--action-hover, #F77A4A); }
+.tt-btn-primary:active { box-shadow: inset 0 0 0 2px var(--on-action, #051C33); }
+.tt-btn-secondary { background: var(--action-secondary, #0B5CAD); color: var(--on-action-secondary, #FFFFFF); }
+.tt-btn-quiet { background: transparent; color: var(--ink, #051C33); border-color: var(--line-strong, #7A8899); }
+.tt-btn-quiet:hover { background: var(--surface-soft, #E8F4FC); }
+.tt-btn:disabled { opacity: .45; cursor: not-allowed; }
+.tt-btn:focus-visible, .tt-field input:focus-visible, .tt-card:focus-visible { outline: 2px solid var(--focus-ring, #0B5CAD); outline-offset: 2px; }
+
+/* Tag */
+.tt-tag { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; line-height: 20px; font-weight: 600; padding: 2px var(--space-2, 8px); border-radius: var(--radius-sm, 6px); background: var(--surface-soft, #E8F4FC); color: var(--ink, #051C33); }
+.tt-tag-gold { background: var(--highlight, #FFB547); color: var(--brand-navy, #051C33); }
+.tt-tag-navy { background: var(--surface-inverse, #051C33); color: var(--ink-inverse, #FFFFFF); }
+.tt-tag-success { background: var(--status-success-soft, #E3F4F2); color: var(--status-success, #0F6E66); }
+.tt-tag-warning { background: var(--status-warning-soft, #FFF4E0); color: var(--status-warning, #8A5300); }
+.tt-tag-danger { background: var(--status-danger-soft, #FDECEA); color: var(--status-danger, #B42318); }
+
+/* Notice */
+.tt-notice { display: grid; grid-template-columns: 24px 1fr; gap: var(--space-3, 12px); padding: var(--space-4, 16px); border-radius: var(--radius-md, 12px); max-width: 560px; }
+.tt-notice svg { margin-top: 1px; }
+.tt-notice-title { font-weight: 600; margin: 0 0 2px; }
+.tt-notice p { margin: 0; color: var(--ink, #051C33); line-height: 24px; }
+.tt-notice-info { background: var(--status-info-soft, #E8F4FC); color: var(--status-info, #0B5CAD); }
+.tt-notice-success { background: var(--status-success-soft, #E3F4F2); color: var(--status-success, #0F6E66); }
+.tt-notice-warning { background: var(--status-warning-soft, #FFF4E0); color: var(--status-warning, #8A5300); }
+.tt-notice-danger { background: var(--status-danger-soft, #FDECEA); color: var(--status-danger, #B42318); }
+
+/* TextField */
+.tt-field { display: grid; gap: 6px; max-width: 360px; }
+.tt-field label { font-weight: 600; font-size: 15px; }
+.tt-field input { font: inherit; font-size: 16px; height: var(--control-md, 44px); padding: 0 var(--space-3, 12px); border-radius: var(--radius-md, 12px); border: 1.5px solid var(--line-strong, #7A8899); background: var(--surface-raised, #FFFFFF); color: var(--ink, #051C33); }
+.tt-field-hint { font-size: 14px; color: var(--ink-muted, #4B5B6E); }
+.tt-field-error input { border-color: var(--status-danger, #B42318); }
+.tt-field-errmsg { font-size: 14px; color: var(--status-danger, #B42318); display: flex; gap: 6px; align-items: center; font-weight: 500; }
+
+/* Photo slot: the Explore Beyond gradient stands in until a real photo is set */
+.tt-photo { position: relative; overflow: hidden; background: linear-gradient(180deg, var(--brand-navy, #051C33), var(--brand-ocean, #0B5CAD)); }
+.tt-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tt-photo-horizon { position: absolute; left: 0; right: 0; bottom: 34%; height: 3px; background: var(--brand-orange, #F65B22); }
+.tt-photo-label { position: absolute; left: 12px; top: 10px; font-size: 12px; color: #FFFFFF; opacity: .85; }
+
+/* TripCard */
+.tt-card { display: block; width: 300px; border-radius: var(--radius-lg, 20px); background: var(--surface-raised, #FFFFFF); box-shadow: var(--shadow-card, 0 6px 16px rgba(5,28,51,.08)); overflow: hidden; color: inherit; text-decoration: none; }
+.tt-card .tt-photo { height: 180px; }
+.tt-card-body { padding: var(--space-4, 16px) var(--space-4, 16px) var(--space-5, 20px); display: grid; gap: var(--space-2, 8px); }
+.tt-eyebrow { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted, #4B5B6E); }
+.tt-card-title { font-family: var(--font-display, "Plus Jakarta Sans", sans-serif); font-weight: 700; font-size: 22px; line-height: 28px; margin: 0; }
+.tt-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* PriceBlock */
+.tt-price { display: grid; gap: 0; }
+.tt-price-from { font-size: 14px; color: var(--ink-muted, #4B5B6E); }
+.tt-price-amount { font-size: 28px; line-height: 32px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink, #051C33); }
+.tt-price-basis { font-size: 14px; color: var(--ink-muted, #4B5B6E); }
+
+/* ItineraryStep */
+.tt-step { display: grid; grid-template-columns: 40px 1fr; gap: var(--space-3, 12px); max-width: 560px; }
+.tt-step-rail { display: flex; flex-direction: column; align-items: center; }
+.tt-step-day { width: 36px; height: 36px; border-radius: 999px; background: var(--surface-inverse, #051C33); color: var(--ink-inverse, #FFFFFF); font-weight: 700; display: grid; place-items: center; font-size: 15px; }
+.tt-step-line { flex: 1; width: 0; border-left: 2px dashed var(--line-strong, #7A8899); margin: 4px 0; min-height: 24px; }
+.tt-step-title { font-family: var(--font-display, "Plus Jakarta Sans", sans-serif); font-weight: 700; font-size: 20px; line-height: 28px; margin: 4px 0 4px; }
+.tt-step p { margin: 0 0 var(--space-5, 24px); line-height: 26px; }
+
+/* Social post templates (drawn at 1080px wide, scaled for preview) */
+.tt-social-frame { overflow: hidden; border-radius: 8px; flex: none; }
+.tt-social { position: relative; width: 1080px; transform-origin: 0 0; font-family: var(--font-body, "Inter", sans-serif); }
+.tt-social .tt-photo { position: absolute; inset: 0; }
+.tt-social-scrim { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,28,51,0) 30%, rgba(5,28,51,.7) 70%); }
+.tt-social-inner { position: absolute; inset: 64px; display: flex; flex-direction: column; }
+.tt-social-eyebrow { font-size: 30px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.tt-social-headline { font-family: var(--font-display, "Plus Jakarta Sans", sans-serif); font-weight: 800; font-size: 96px; line-height: 1.05; letter-spacing: -.02em; margin: auto 0 24px; }
+.tt-social-sub { font-size: 44px; line-height: 1.25; font-weight: 500; margin: 0 0 48px; max-width: 880px; }
+.tt-social-foot { display: flex; justify-content: space-between; align-items: center; }
+.tt-social-logo { font-family: var(--font-display, "Plus Jakarta Sans", sans-serif); font-weight: 800; font-size: 44px; }
+.tt-social-cta { background: var(--brand-orange, #F65B22); color: var(--brand-navy, #051C33); font-weight: 700; font-size: 34px; padding: 22px 44px; border-radius: 999px; }
+.tt-social-safe { position: absolute; left: 6%; right: 6%; top: 14%; bottom: 35%; border: 4px dashed var(--brand-gold, #FFB547); }
+.tt-on-photo { color: #FFFFFF; }
+.tt-on-photo .tt-social-eyebrow { color: var(--brand-sky, #7CC4F0); }
+.tt-on-light { background: var(--brand-mist, #E8F4FC); color: var(--brand-navy, #051C33); }
+.tt-on-light .tt-social-eyebrow { color: var(--brand-ocean, #0B5CAD); }
+.tt-on-navy { background: var(--brand-navy, #051C33); color: #FFFFFF; }
+.tt-on-navy .tt-social-eyebrow { color: var(--brand-sky, #7CC4F0); }
+
+/* Video: lower third and end card (1920px-wide frame, scaled) */
+.tt-video { position: relative; width: 1920px; height: 1080px; transform-origin: 0 0; overflow: hidden; }
+.tt-lower { position: absolute; left: 120px; bottom: 120px; background: var(--brand-navy, #051C33); color: #FFFFFF; padding: 24px 40px 28px; border-radius: 12px; }
+.tt-lower-name { font-size: 44px; font-weight: 700; line-height: 1.15; }
+.tt-lower-place { font-size: 32px; font-weight: 500; color: var(--brand-sky, #7CC4F0); line-height: 1.2; }
+.tt-lower-line { height: 4px; width: 120px; background: var(--brand-orange, #F65B22); margin-bottom: 16px; border-radius: 2px; }
+.tt-end { background: linear-gradient(180deg, var(--brand-navy, #051C33) 0%, var(--brand-ocean, #0B5CAD) 100%); color: #FFFFFF; display: grid; place-items: center; text-align: center; }
+.tt-end-inner { display: grid; justify-items: center; gap: 28px; }
+.tt-end-word { font-family: var(--font-display, "Plus Jakarta Sans", sans-serif); font-weight: 800; font-size: 200px; line-height: 1; letter-spacing: -.02em; }
+.tt-end-horizon { width: 840px; height: 6px; background: var(--brand-orange, #F65B22); border-radius: 3px; }
+.tt-end-line { font-family: var(--font-display, "Plus Jakarta Sans", sans-serif); font-weight: 700; font-size: 64px; }
+.tt-end-cta { font-size: 44px; font-weight: 500; color: #FFFFFF; }
+
+/* Logo: the master files from Assets › Logos. No white version exists yet, so on dark grounds the full-colour file sits on an Arctic White panel. */
+.tt-logo-img { display: block; height: auto; }
+.tt-logo-panel { display: inline-block; background: var(--brand-arctic, #F8FAFC); border-radius: var(--radius-md, 12px); padding: 0.6em 0.9em; line-height: 0; }
+.tt-social .tt-logo-panel { padding: 18px 24px; border-radius: 20px; }
+.tt-end .tt-logo-panel { padding: 56px 72px; border-radius: 48px; }

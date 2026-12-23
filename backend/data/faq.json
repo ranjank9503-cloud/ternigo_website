@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "booking-how-to-start",
+      "question": "How do I book a trip with Ternigo?",
+      "answer": "Browse packages on our site, pick one that fits your dates and style, then submit a booking request or use Plan your trip. A travel expert will confirm details and share payment steps.",
+      "published": true,
+      "sortOrder": 0
+    },
+    {
+      "id": "customization",
+      "question": "Can I customize my itinerary?",
+      "answer": "Yes. Most packages can be tailored—extra nights, hotel upgrades, activities, or pace changes. Tell us your preferences when you inquire and your advisor will propose options.",
+      "published": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "payments",
+      "question": "What payment methods do you accept?",
+      "answer": "We accept major online payment options including UPI and cards, as shown at checkout. Installment schedules may be available for select trips—your advisor will confirm what applies to your booking.",
+      "published": true,
+      "sortOrder": 2
+    }
+  ]
+}

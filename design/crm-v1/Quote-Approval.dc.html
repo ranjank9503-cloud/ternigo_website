@@ -1,0 +1,223 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Approve discount · Ternigo CRM</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav{display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:12px;color:#4B5B6E;text-decoration:none;font-weight:500;font-size:15px}
+.nav:hover{background:#E8F4FC;color:#051C33}.nav.on{background:#E8F4FC;color:#051C33;font-weight:600}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-over{background:#FDECEA;color:#B42318}.c-today{background:#FFF4E0;color:#8A5300}.c-up{background:#E8F4FC;color:#051C33}.c-ok{background:#E3F4F2;color:#0F6E66}
+.ib{width:44px;height:44px;display:inline-grid;place-items:center;border-radius:999px;border:1.5px solid #7A8899;background:#fff;color:#051C33;padding:0}
+.av{width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:#E8F4FC;color:#051C33}
+.muted{color:#4B5B6E}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.kpi{padding:18px 20px;display:flex;flex-direction:column;gap:4px}.kpi b{font-size:28px;line-height:34px}.kpi>span{font-size:13px}
+th{font-size:13px;font-weight:600;color:#4B5B6E;text-align:left;padding:10px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap}
+td{font-size:14px;padding:12px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sm{height:36px;padding:0 16px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;border:1.5px solid #7A8899;background:#fff;color:#051C33}
+.dec{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:14px 0;border-top:1px solid #DCE3EA;font-size:14px}
+.c-g{background:#F1F4F7;color:#4B5B6E}
+.tab{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:12px 12px 0 0;border:1px solid #DCE3EA;border-bottom:0;background:#F8FAFC;font-weight:600;font-size:14px;color:#4B5B6E;text-decoration:none}
+.tab.on{background:#fff;color:#051C33;box-shadow:inset 0 3px 0 #051C33}
+.li{display:grid;grid-template-columns:90px 1fr 140px 110px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.li .t{font-size:12px;font-weight:700;color:#4B5B6E;letter-spacing:.04em}
+.li .r{text-align:right;font-variant-numeric:tabular-nums}
+.chg{background:#FFF4E0;box-shadow:-12px 0 0 #FFF4E0,12px 0 0 #FFF4E0;border-left:3px solid #8A5300;padding-left:9px;margin-left:-12px}
+.add{background:#E3F4F2;box-shadow:-12px 0 0 #E3F4F2,12px 0 0 #E3F4F2;border-left:3px solid #0F6E66;padding-left:9px;margin-left:-12px}
+.del{color:#4B5B6E;text-decoration:line-through}
+.sum{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;font-variant-numeric:tabular-nums}
+.vrow{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.inp{font:inherit;font-size:14px;height:40px;border:1.5px solid #7A8899;border-radius:10px;padding:0 10px;color:#051C33;background:#fff;box-sizing:border-box}
+.ok{color:#0F6E66;font-weight:700}
+.seg{flex:1;display:flex;flex-direction:column;gap:8px;font-size:13px;min-width:0}
+.seg .b{display:block;height:6px;border-radius:999px;background:#DCE3EA}
+.seg.d .b{background:#0F6E66}.seg.c .b{background:#051C33}.seg.w .b{background:#8A5300}
+.seg b{font-size:13px}
+.ln{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.ln:last-child{border-bottom:0}
+.g{flex:1;min-width:0}
+.lab{font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E}
+.ic{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;font-weight:700;font-size:14px}
+.ic.d{background:#E3F4F2;color:#0F6E66}.ic.w{background:#FFF4E0;color:#8A5300}.ic.x{background:#FDECEA;color:#B42318}.ic.n{background:#F1F4F7;color:#4B5B6E}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+
+/*resp-end*/
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #F8FAFC">
+
+<nav aria-label="Main" style="flex: 1 1 240px; max-width: 100%; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #DCE3EA; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+  <img src="./assets/b1fbdd7870b688f3be20b34adaf17ea3.png" alt="Ternigo Trips" style="width: 150px; height: auto; margin: 0 12px 24px">
+      <a class="nav" href="Dash-TeamLead.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a>
+  <a class="nav on" href="Quote-Approval.dc.html" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Approvals</a>
+  <a class="nav" href="Leads-board.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Team leads</a>
+  <a class="nav" href="Booking-payments.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>Bookings</a>
+  <a class="nav" href="Departures.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Departures</a>
+  <a class="nav" href="Tasks.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Team tasks</a>
+  <a class="nav" href="Dashboard.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 17v-6M13 17V7M18 17v-4"/></svg>Reports</a>
+  <div style="margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 12px; border-top: 1px solid #DCE3EA">
+    <span class="av" style="width: 40px; height: 40px;">NP</span>
+    <div style="font-size: 14px; line-height: 20px"><div style="font-weight: 600">Nisha Pillai</div><div class="muted">Team Lead · South-East Asia</div></div>
+  </div>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 14px 32px; background: #FFFFFF; border-bottom: 1px solid #DCE3EA">
+    <label style="flex: 1 1 320px; max-width: 520px; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border: 1.5px solid #7A8899; border-radius: 999px; background: #F8FAFC; color: #4B5B6E">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="sr">Search</span>
+      <input type="search" placeholder="Search travellers, phone, Journey or quote ID" style="border: 0; background: transparent; font: inherit; font-size: 15px; flex: 1; min-width: 0; color: #051C33; outline: none">
+    </label>
+    <div style="margin-left: auto; display: flex; align-items: center; gap: 12px"><button class="ib" aria-label="Notifications, 4 new"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></button><x-import component-from-global-scope="Ternigo.Button" variant="quiet">+ New lead</x-import></div>
+  </header>
+
+  <main style="padding: 24px 32px 40px; display: flex; flex-direction: column; gap: 18px; max-width: 1240px; box-sizing: border-box; width: 100%">
+  <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap">
+    <div>
+      <a href="Dash-TeamLead.dc.html" style="font-size: 14px; font-weight: 600">← Needs your decision · 2 approvals</a>
+      <div style="display: flex; gap: 10px; align-items: center; margin-top: 6px; flex-wrap: wrap"><h1 class="h" style="font-size: 28px; line-height: 36px">Approve discount · Q-2027-018 v2</h1><span class="chip c-today">◷ Pending approval · 1 h 20 m left</span></div>
+      <p class="muted" style="margin: 4px 0 0">Dev Malhotra +3 · Bali · 23 Mar · requested by Meera Iyer at 10:05 · escalates to Admin at 14:05</p>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 20px; align-items: start">
+    <div style="display: flex; flex-direction: column; gap: 18px">
+      <section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 10px" aria-labelledby="why">
+        <h2 id="why" class="h" style="font-size: 18px; line-height: 26px">Why Meera is asking</h2>
+        <p style="margin: 0; font-size: 15px; line-height: 23px">“Group of 4 friends, referred by a past customer. They have a competing offer at about ₹1.62L per person. 12% gets us to ₹1.58L and they've said they'd book today.”</p>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap"><span class="chip c-up">Referral from a past customer</span><span class="chip c-up">Competing offer attached</span><span class="chip c-ok">Viewed v1 5×</span></div>
+      </section>
+
+      <section class="card" style="overflow: hidden" aria-labelledby="nums">
+        <div style="padding: 16px 20px 6px"><h2 id="nums" class="h" style="font-size: 18px; line-height: 26px">The numbers</h2></div>
+        <table style="width: 100%; border-collapse: collapse">
+          <thead><tr><th></th><th style="text-align: right">No discount</th><th style="text-align: right">Asked · 12%</th><th style="text-align: right">Counter · 10%</th></tr></thead>
+          <tbody>
+            <tr><td>Sell</td><td style="text-align: right">₹7,20,000</td><td style="text-align: right"><b>₹6,33,600</b></td><td style="text-align: right">₹6,48,000</td></tr>
+            <tr><td>Per person</td><td style="text-align: right">₹1,80,000</td><td style="text-align: right"><b>₹1,58,400</b></td><td style="text-align: right">₹1,62,000</td></tr>
+            <tr><td>Cost</td><td style="text-align: right">₹5,88,000</td><td style="text-align: right">₹5,88,000</td><td style="text-align: right">₹5,88,000</td></tr>
+            <tr style="background: #F8FAFC"><td style="border-bottom: 0"><b>Margin</b></td><td style="border-bottom: 0; text-align: right">₹1,32,000 · 18.3%</td><td style="border-bottom: 0; text-align: right; color: #B42318; font-weight: 700">₹45,600 · 7.2% ⚠</td><td style="border-bottom: 0; text-align: right; color: #0F6E66; font-weight: 700">₹60,000 · 9.3%</td></tr>
+          </tbody>
+        </table>
+        <p class="muted" style="font-size: 13px; margin: 0; padding: 12px 20px 16px">12% breaks two limits: discount above 10% and margin below the 8% floor. A 10% counter keeps the margin above the floor and matches the competing price.</p>
+      </section>
+
+      <section class="card" style="padding: 16px 24px; font-size: 14px; display: flex; gap: 28px; flex-wrap: wrap" aria-label="Meera's discount history">
+        <span><span class="muted">Meera's approvals this month</span><br><b>3 asked · 2 approved · 1 countered</b></span>
+        <span><span class="muted">Average discount given</span><br><b>6.4%</b></span>
+        <span><span class="muted">Win rate on discounted quotes</span><br><b>67%</b></span>
+      </section>
+    </div>
+
+    <aside class="card" style="padding: 20px; display: flex; flex-direction: column; gap: 14px; border: 2px solid #051C33" aria-labelledby="dec">
+      <h2 id="dec" class="h" style="font-size: 18px; line-height: 26px">Your decision</h2>
+      <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+        <legend class="sr">Decision</legend>
+        <label class="opt" style="display: flex; gap: 12px; padding: 14px; border: 1.5px solid #DCE3EA; border-radius: 14px; font-size: 14px"><input type="radio" name="d" style="width: 18px; height: 18px; accent-color: #051C33"><span><b>Approve 12%</b><br><span class="muted">Meera can send v2 as it is</span></span></label>
+        <label style="display: flex; gap: 12px; padding: 14px; border: 2px solid #051C33; border-radius: 14px; font-size: 14px; background: #F8FAFC"><input type="radio" name="d" checked style="width: 18px; height: 18px; accent-color: #051C33"><span><b>Approve at 10% instead</b><br><span class="muted">v2 is updated to ₹6,48,000; Meera is told why</span></span></label>
+        <label style="display: flex; gap: 12px; padding: 14px; border: 1.5px solid #DCE3EA; border-radius: 14px; font-size: 14px"><input type="radio" name="d" style="width: 18px; height: 18px; accent-color: #051C33"><span><b>Reject</b><br><span class="muted">v2 goes back to Draft with your comment</span></span></label>
+      </fieldset>
+      <div style="display: flex; flex-direction: column; gap: 6px"><label for="cm" style="font-size: 14px; font-weight: 600">Comment to Meera <span class="muted" style="font-weight: 400">(required)</span></label><textarea id="cm" rows="3" style="font: inherit; font-size: 14px; border: 1.5px solid #7A8899; border-radius: 12px; padding: 10px 12px; color: #051C33">10% matches their other offer and keeps us above the floor. Add the free sunset dinner if they need a nudge.</textarea></div>
+      <x-import component-from-global-scope="Ternigo.Button" variant="primary">Approve at 10%</x-import>
+      <span class="muted" style="font-size: 13px">Every decision is logged on the quote. Meera gets a WhatsApp and in-app alert straight away.</span>
+    </aside>
+  </div>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

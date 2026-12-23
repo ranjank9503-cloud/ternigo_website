@@ -1,0 +1,68 @@
+screen_id,design_title,design_path,canvas_page,build_phase,planned_route,repo_status,artifact_verified,size_w,size_h
+01,01 · My Day,design/crm-v1/Main.dc.html,core,1,/admin/crm/my-day,migrated_pass1,yes,1440,1240
+02,02 · Dashboard (manager),design/crm-v1/Dashboard.dc.html,core,6,/admin/crm/reports,migrated_pass3,yes,1440,1024
+03,03 · Leads board,design/crm-v1/Leads-board.dc.html,core,1,/admin/crm/leads/board,migrated_pass1,yes,1440,1024
+04,04 · Leads list,design/crm-v1/Leads-list.dc.html,core,1,/admin/crm/leads,migrated_pass1,yes,1440,1024
+05,05 · New lead drawer,design/crm-v1/New-lead.dc.html,core,1,/admin/crm/leads/new,migrated_pass1,yes,1440,1024
+06,06 · Disposition sheet,design/crm-v1/Disposition.dc.html,core,1,(drawer),migrated_pass1,yes,1440,1024
+07,07 · Lead / Traveller profile,design/crm-v1/Profile.dc.html,core,1,/admin/crm/leads/[travellerId],migrated_pass1,yes,1440,1400
+08,08 · Tasks,design/crm-v1/Tasks.dc.html,core,1,/admin/crm/tasks,migrated_pass1,yes,1440,1024
+09,09 · Journey: itinerary & quote,design/crm-v1/Quote-builder.dc.html,core,3,/admin/crm/quotes/[dealId]/build,migrated_pass2,yes,1440,1220
+10,10 · Bookings: every Journey by status,design/crm-v1/Booking-payments.dc.html,core,4,/admin/crm/bookings,migrated_pass3,yes,1440,1024
+11,11 · Travel Partners,design/crm-v1/Partners.dc.html,core,4,/admin/crm/partners,migrated_pass3,yes,1440,1024
+R1,R1 · Admin dashboard,design/crm-v1/Dash-Admin.dc.html,roles,6,/admin/crm/dashboard,migrated_pass3,yes,1440,1024
+R2,R2 · Team Lead dashboard,design/crm-v1/Dash-TeamLead.dc.html,roles,6,/admin/crm/dashboard,migrated_pass3,yes,1440,1220
+R3,R3 · Lead Qualification Expert dashboard,design/crm-v1/Dash-LQE.dc.html,roles,1,/admin/crm/dashboard,migrated_pass3,yes,1440,1024
+R4,R4 · Travel Expert dashboard,design/crm-v1/Dash-TravelExpert.dc.html,roles,6,/admin/crm/dashboard,migrated_pass3,yes,1440,1280
+R5,R5 · Qualified → assign to Travel Expert,design/crm-v1/Handoff-Assign.dc.html,roles,1,/admin/crm/leads/[travellerId],migrated_pass2,yes,1440,1260
+A1,"A1 · Users, roles & teams",design/crm-v1/Admin-Users.dc.html,admin,0,/admin/crm/settings/users,migrated_pass1,yes,1440,1100
+A2,A2 · Lead scoring & stage definitions,design/crm-v1/Admin-Scoring.dc.html,admin,1,/admin/crm/settings/scoring,migrated_pass2,yes,1440,1080
+A3,A3 · Assignment rules,design/crm-v1/Admin-Assignment.dc.html,admin,1,/admin/crm/settings/assignment,migrated_pass1,yes,1440,1200
+A4,A4 · SLA & escalations,design/crm-v1/Admin-SLA.dc.html,admin,2,/admin/crm/settings/sla,migrated_pass1,yes,1440,1024
+A5,"A5 · Pipeline, statuses & dispositions",design/crm-v1/Admin-Pipeline.dc.html,admin,1,/admin/crm/settings/pipeline,migrated_pass2,yes,1440,1500
+Q0,"Q0 · Quote flow, end to end",design/crm-v1/Quote-Flow.dc.html,quotes,3,/crm/quotes/[journeyId],design_only,yes,1840,860
+Q1,Q1 · Create quote with options,design/crm-v1/Quote-Options.dc.html,quotes,3,/crm/quotes/[journeyId]/options,migrated_pass2,yes,1440,1024
+Q2,Q2 · Review & send,design/crm-v1/Quote-Send.dc.html,quotes,3,/admin/crm/quotes/[dealId]/send,migrated_pass1,yes,1440,1024
+Q3,Q3 · Traveller's quote page,design/crm-v1/Quote-Traveller.dc.html,quotes,3,/q/[token],migrated_pass2,yes,1440,1380
+Q3,Q3 · phone 390,design/crm-v1/Quote-Traveller-Mobile.dc.html,quotes,3,/q/[token],migrated_pass2,yes,390,1980
+Q4,Q4 · Change request → edit v2,design/crm-v1/Quote-Revise.dc.html,quotes,3,/admin/crm/quotes/[dealId]/revise,migrated_pass1,yes,1440,1024
+Q5,Q5 · Versions & compare,design/crm-v1/Quote-Compare.dc.html,quotes,3,/admin/crm/quotes/[dealId]/compare,migrated_pass1,yes,1440,1024
+L0,L0 · Lifecycle map: enquiry → trip → next trip,design/crm-v1/Lifecycle-Map.dc.html,life,4,/crm/journeys/[id]/map,design_only,yes,2400,1260
+L1,L1 · Journey hub & ready-to-travel gate,design/crm-v1/Journey-Hub.dc.html,life,4,/admin/crm/journeys/[id],migrated_pass4,yes,1440,1100
+L2,"L2 · Payments: deposit, balance, TCS, partners",design/crm-v1/Journey-Payments.dc.html,life,4,/crm/journeys/[id]/payments,migrated_pass1,yes,1440,1260
+L3,"L3 · Documents: request, verify, re-request",design/crm-v1/Journey-Documents.dc.html,life,4,/crm/journeys/[id]/documents,migrated_pass1,yes,1440,1024
+L4,L4 · Partner confirmations & travel kit,design/crm-v1/Journey-Vouchers.dc.html,life,4,/crm/journeys/[id]/vouchers,migrated_pass1,yes,1440,1024
+L5,"L5 · Traveller portal: all trips, to-do, documents, payments, itinerary, travel kit",design/crm-v1/Trip-Portal.dc.html,life,4,/trips/portal/[dealId],migrated_pass2,yes,1440,4680
+L5,L5 · phone 390,design/crm-v1/Trip-Portal-Mobile.dc.html,life,4,/trips/portal/[dealId],migrated_pass2,yes,390,8000
+L5b,L5b · Portal: upload a document (editable until accepted),design/crm-v1/Trip-Portal-Upload.dc.html,life,4,(portal drawer),migrated_pass2,yes,1440,1180
+L5b,L5b · phone 390,design/crm-v1/Trip-Portal-Upload-Mobile.dc.html,life,4,(portal sheet),migrated_pass2,yes,390,1240
+L6,"L6 · Departures, travelling now & issues",design/crm-v1/Departures.dc.html,life,5,/admin/crm/departures,migrated_pass3,yes,1440,1024
+L7,"L7 · Feedback, close & next trip",design/crm-v1/Post-Trip.dc.html,life,5,/admin/crm/journeys/[id]/post-trip,migrated_pass2,yes,1440,1024
+L8,L8 · Changes & cancellation after booking,design/crm-v1/Journey-Change.dc.html,life,5,/admin/crm/journeys/[id]/changes,migrated_pass2,yes,1440,1024
+Q6,Q6 · Team Lead approval (discount / margin),design/crm-v1/Quote-Approval.dc.html,quotes,3,/admin/crm/approvals,migrated_pass1,yes,1440,1024
+AU1,AU1 · Automations: all 77 by stage,design/crm-v1/Admin-Automations.dc.html,auto,2,/crm/admin/settings/automations,migrated_pass2,yes,1440,2540
+AU2,AU2 · Automation builder · balance reminders,design/crm-v1/Admin-AutoBuilder.dc.html,auto,2,/crm/admin/settings/automations/[id],migrated_pass2,yes,1440,1960
+AU3,AU3 · Run log · failures become tasks,design/crm-v1/Admin-Runs.dc.html,auto,2,/crm/admin/settings/automations/runs,migrated_pass1,yes,1440,1420
+AU4,AU4 · Message templates · WhatsApp approval,design/crm-v1/Admin-Templates.dc.html,auto,2,/crm/admin/settings/templates,migrated_pass1,yes,1440,1520
+AU5,AU5 · Automation in everyday screens,design/crm-v1/Auto-Surfaces.dc.html,auto,2,(record timeline),migrated_pass1,yes,1440,1560
+AU6,"AU6 · Availability, shifts, leave & on-call",design/crm-v1/Admin-Availability.dc.html,auto,9,/crm/admin/settings/availability,migrated_pass2,yes,1440,1700
+AU7,AU7 · Travel Expert: status & leave request,design/crm-v1/My-Availability.dc.html,auto,1,/crm/me/availability,migrated_pass1,yes,1440,1220
+AU8,"AU8 · Hours, holidays & quiet hours",design/crm-v1/Admin-Hours.dc.html,auto,2,/crm/admin/settings/hours,migrated_pass2,yes,1440,1080
+AU9,"AU9 · Payment, cancellation & document rules",design/crm-v1/Admin-Policies.dc.html,auto,4,/crm/admin/settings/policies,migrated_pass2,yes,1440,1240
+AU10,AU10 · Integrations & channels,design/crm-v1/Admin-Integrations.dc.html,auto,9,/crm/admin/settings/integrations,migrated_pass2,yes,1440,1350
+FM0,FM0 · Form patterns & where each form lives,design/crm-v1/Form-Patterns.dc.html,forms,0,(FM0 components),migrated_pass2,yes,1440,2300
+FM1,FM1 · New task or follow-up (dialog),design/crm-v1/Form-Task.dc.html,forms,1,(dialog),migrated_pass1,yes,1440,1024
+FM2,FM2 · Invite a team member,design/crm-v1/Form-User.dc.html,forms,0,(drawer),migrated_pass2,yes,1440,1720
+FM3,FM3 · Add Travel Partner,design/crm-v1/Form-Partner.dc.html,forms,4,(drawer),migrated_pass3,yes,1440,1660
+FM4,FM4 · Log a trip issue,design/crm-v1/Form-Issue.dc.html,forms,5,(dialog),migrated_pass2,yes,1440,1320
+FM5,FM5 · Mark someone absent today,design/crm-v1/Form-Absent.dc.html,forms,9,(dialog),migrated_pass1,yes,1440,1024
+FM6,FM6 · Destination document rules,design/crm-v1/Form-DestRule.dc.html,forms,4,(drawer),migrated_pass2,yes,1440,1480
+FM7,FM7 · Traveller details · phone,design/crm-v1/Form-Traveller.dc.html,forms,4,/portal/traveller-details,design_only,yes,390,1480
+FM8,FM8 · Trip feedback · phone,design/crm-v1/Form-Feedback.dc.html,forms,5,/portal/feedback/[journeyId],migrated_pass2,yes,390,1300
+G1,G1 · Travel Expert · My performance,design/crm-v1/TE-Performance.dc.html,gami,7,/admin/crm/me/performance,migrated_pass2,yes,1440,3100
+G2,G2 · Lead Qualification Expert · My performance,design/crm-v1/LQE-Performance.dc.html,gami,7,/crm/me/performance-lqe,migrated_pass2,yes,1440,2780
+G3,G3 · Gamification options (catalogue),design/crm-v1/Gamify-Options.dc.html,gami,7,/crm/admin/gamification/options,design_only,yes,1440,3330
+G4,G4 · Admin · Goals & recognition,design/crm-v1/Admin-Gamification.dc.html,gami,7,/admin/crm/settings/gamification,migrated_pass2,yes,1440,2920
+G5,G5 · Part-time Travel Expert · My performance (margin share),design/crm-v1/PT-Performance.dc.html,gami,7,/crm/me/performance-pt,migrated_pass2,yes,1440,2740
+G6,G6 · Admin only · Incentive plans,design/crm-v1/Admin-Incentives.dc.html,gami,8,/admin/crm/settings/incentives,migrated_pass2,yes,1440,2020
+G7,G7 · Admin only · Edit plan logic (threshold + rates by lead source),design/crm-v1/Admin-IncentivePlan.dc.html,gami,8,/admin/crm/settings/incentives/[planId],migrated_pass2,yes,1440,3290

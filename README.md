@@ -1,44 +1,50 @@
-# Terningo
+# Ternigo Trips
 
-Next.js website and Node.js API, intended for AWS.
+Marketing site and API for personalised travel journeys — **Next.js**, **Node.js**, **PostgreSQL**.
 
 ## Layout
 
-- `frontend` — Next.js (App Router, TypeScript, Tailwind)
-- `backend` — Express API
+- `frontend` — Next.js landing page
+- `backend` — Express API (journey inquiries → PostgreSQL)
+- `infra` — AWS CDK (optional; RDS + App Runner + VPC)
+- `amplify.yml` — Amplify Hosting build (optional AWS path)
+- `docker-compose.yml` — local Postgres + API
 
-## Local setup
+## Local development
 
-Requires Node.js 20.9 or newer (20.19+ recommended).
-
-```bash
-cd backend && npm install && cp .env.example .env
-cd ../frontend && npm install && cp .env.example .env.local
-```
-
-Run both servers:
+Requires Node.js **18.17+**.
 
 ```bash
-# terminal 1
-cd backend && npm run dev
-
-# terminal 2
-cd frontend && npm run dev
+docker compose up -d          # Postgres on :5432
+cd backend && npm install && cp .env.example .env && npm run dev
+cd ../frontend && npm install && cp .env.example .env.local && npm run dev
 ```
 
-- Website: http://localhost:3000
-- API health: http://localhost:4000/health
+Or from the repo root (API + site, file fallback if no DB):
 
-## AWS (planned)
+```bash
+npm install
+npm run dev
+```
 
-Typical split:
+- Site: http://localhost:3000  
+- API: http://localhost:4000/health  
 
-| Piece | AWS service |
+## Production on Vercel (recommended for now)
+
+**[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)** — canonical deployment context (live URLs, env vars, Neon, CLI).  
+**[docs/PROD_STATUS.md](docs/PROD_STATUS.md)** — **is prod deployed & healthy?** (API/web ages, smoke, CRM test counts, manual sheet).  
+**[docs/SESSION_HANDOFF.md](docs/SESSION_HANDOFF.md)** — itinerary, pricing, sample Thailand, seed scripts (for new agent sessions).  
+**[docs/VERCEL.md](docs/VERCEL.md)** — step-by-step setup guide.
+
+| Component | Service |
 | --- | --- |
-| Next.js site | Amplify, or ECS/Fargate if you need Node SSR |
-| Node API | ECS/Fargate or Elastic Beanstalk |
-| Static assets | S3 + CloudFront |
-| Secrets | Secrets Manager or SSM Parameter Store |
-| Database (later) | RDS (PostgreSQL) |
+| Website | Vercel (root: `frontend`) |
+| API | Vercel (root: `backend`) |
+| Database | Neon / hosted Postgres |
 
-Do not commit AWS keys. Use IAM roles in production.
+## AWS (later)
+
+**[docs/AWS.md](docs/AWS.md)** — Amplify + App Runner + RDS when you are ready to migrate.
+
+Do not commit AWS credentials or `.env` files with secrets.

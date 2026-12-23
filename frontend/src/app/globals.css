@@ -1,26 +1,689 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "leaflet/dist/leaflet.css";
+@import "../styles/itinerary-pdf-print.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --color-ocean: #0f172a;
+  --color-ocean-dark: #0a192f;
+  --color-ocean-light: #1e293b;
+  --color-arctic: #f8fafc;
+  --color-coral: #ff6b4a;
+  --color-coral-hover: #e05536;
+  --color-sky-blue: #0284c7;
+  --color-forest: #1a4332;
+  --color-forest-light: #2d5a47;
+  --color-gold: #b8956a;
+  --color-cream: #f7f4ef;
+  --font-display: var(--font-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-arctic);
+  color: #1e293b;
+  font-family: var(--font-sans);
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes shimmer-y {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes hero-ken-burns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+
+@keyframes gradient-flow {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(12px, -18px);
+  }
+}
+
+@keyframes float-slow-reverse {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-10px, 14px);
+  }
+}
+
+@keyframes scroll-cue {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(6px);
+  }
+}
+
+@keyframes home-globe-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes home-orbit-ring {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes home-tern-orbit {
+  from {
+    transform: translateX(-50%) rotate(0deg);
+  }
+  to {
+    transform: translateX(-50%) rotate(360deg);
+  }
+}
+
+@keyframes hero-globe-drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes hero-tern-pass {
+  0% {
+    transform: translate3d(-12vw, 8px, 0) rotate(-6deg);
+    opacity: 0;
+  }
+  6% {
+    opacity: 0.65;
+  }
+  94% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(105vw, -24px, 0) rotate(4deg);
+    opacity: 0;
+  }
+}
+
+@keyframes splash-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes splash-compass-needle {
+  0%,
+  100% {
+    transform: rotate(-18deg);
+  }
+  50% {
+    transform: rotate(18deg);
+  }
+}
+
+@keyframes loader-route-reveal {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes loader-progress-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes ternigo-loader-screen {
+  0% {
+    opacity: 0;
+  }
+  6% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes ternigo-loader-screen-reduced {
+  0% {
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes ternigo-loader-wordmark {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  12% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes tern-globe-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-140deg);
+  }
+}
+
+@keyframes tern-globe-orbit {
+  from {
+    transform: translateX(-50%) rotate(0deg);
+  }
+  to {
+    transform: translateX(-50%) rotate(360deg);
+  }
+}
+
+@keyframes itinerary-ai-bar {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+@keyframes itinerary-ai-fade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes itinerary-ai-globe {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@layer utilities {
+  .animate-itinerary-ai-bar {
+    animation: itinerary-ai-bar 1.8s ease-in-out infinite;
+  }
+
+  .animate-itinerary-ai-fade {
+    animation: itinerary-ai-fade 0.5s ease-out;
+  }
+
+  .animate-itinerary-ai-globe {
+    animation: itinerary-ai-globe 14s linear infinite;
+  }
+}
+
+@keyframes tern-wing-left {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-6deg);
+  }
+}
+
+@keyframes tern-wing-right {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes tern-tail {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes dest-card-shimmer {
+  0% {
+    transform: translateX(-120%) skewX(-12deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateX(220%) skewX(-12deg);
+    opacity: 0;
+  }
+}
+
+@keyframes dest-card-ken-burns {
+  0% {
+    transform: scale(1.05) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.12) translate(-1.5%, -1%);
+  }
+}
+
+@layer utilities {
+  .animate-fade-in-up {
+    animation: fade-in-up 0.55s ease-out forwards;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.5s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scale-in 0.35s ease-out forwards;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 2.5s ease-in-out infinite;
+  }
+
+  .animate-shimmer-y {
+    animation: shimmer-y 3s ease-in-out infinite;
+  }
+
+  .animate-hero-ken-burns {
+    animation: hero-ken-burns 22s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  .animate-gradient-flow {
+    animation: gradient-flow 7s ease-in-out infinite;
+  }
+
+  .animate-float-slow {
+    animation: float-slow 9s ease-in-out infinite;
+  }
+
+  .animate-float-slow-reverse {
+    animation: float-slow-reverse 11s ease-in-out infinite;
+  }
+
+  .animate-scroll-cue {
+    animation: scroll-cue 2.4s ease-in-out infinite;
+  }
+
+  .animate-home-globe-spin {
+    animation: home-globe-spin 48s linear infinite;
+  }
+
+  .animate-home-orbit-ring {
+    animation: home-orbit-ring 36s linear infinite;
+  }
+
+  .animate-home-tern-orbit {
+    animation: home-tern-orbit 14s linear infinite;
+  }
+
+  .animate-hero-globe-drift {
+    animation: hero-globe-drift 6s ease-in-out infinite;
+  }
+
+  .animate-hero-tern-pass {
+    animation: hero-tern-pass 22s ease-in-out infinite;
+    animation-delay: 4s;
+  }
+
+  .animate-splash-progress {
+    animation: splash-progress 3.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+
+  .animate-splash-compass-needle {
+    animation: splash-compass-needle 2.4s ease-in-out infinite;
+  }
+
+  .animate-loader-route-reveal {
+    animation: loader-route-reveal 2.8s cubic-bezier(0.45, 0.05, 0.25, 1) forwards;
+  }
+
+  .animate-loader-progress-fill {
+    animation: loader-progress-fill 2.8s cubic-bezier(0.45, 0.05, 0.25, 1) forwards;
+    transform-origin: left center;
+  }
+
+  .animate-ternigo-loader-screen {
+    animation: ternigo-loader-screen 3.2s ease-in-out forwards;
+  }
+
+  .animate-ternigo-loader-screen-reduced {
+    animation: ternigo-loader-screen-reduced 1.1s ease-out forwards;
+  }
+
+  .animate-ternigo-loader-wordmark {
+    animation: ternigo-loader-wordmark 3.2s ease-out forwards;
+  }
+
+  .animate-tern-globe-spin {
+    animation: tern-globe-spin 3.6s linear forwards;
+  }
+
+  .animate-tern-globe-orbit {
+    animation: tern-globe-orbit 3.6s linear forwards;
+  }
+
+  .tern-orbit-arm {
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    width: 0;
+    height: 48%;
+    transform: translateX(-50%) rotate(0deg);
+    transform-origin: bottom center;
+    will-change: transform;
+  }
+
+  .animate-tern-wing-left {
+    animation: tern-wing-left 0.65s ease-in-out infinite;
+  }
+
+  .animate-tern-wing-right {
+    animation: tern-wing-right 0.65s ease-in-out 0.1s infinite;
+  }
+
+  .animate-tern-tail {
+    animation: tern-tail 0.62s ease-in-out infinite;
+  }
+
+  .animate-tern-tail-alt {
+    animation: tern-tail-alt 0.62s ease-in-out 0.14s infinite;
+  }
+
+  .destination-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 20;
+    pointer-events: none;
+    background: linear-gradient(
+      105deg,
+      transparent 40%,
+      rgba(255, 255, 255, 0.12) 50%,
+      transparent 60%
+    );
+    transform: translateX(-120%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .destination-card:hover .destination-card-image {
+    animation: dest-card-ken-burns 10s ease-in-out infinite alternate;
+  }
+
+  .destination-card:hover::after {
+    animation: dest-card-shimmer 1.1s ease-out forwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe\:animate-fade-in-up,
+  .motion-safe\:animate-fade-in,
+  .motion-safe\:animate-scale-in,
+  .motion-safe\:animate-pulse-soft,
+  .motion-safe\:animate-hero-ken-burns,
+  .motion-safe\:animate-gradient-flow,
+  .motion-safe\:animate-float-slow,
+  .motion-safe\:animate-float-slow-reverse,
+  .motion-safe\:animate-scroll-cue,
+  .motion-safe\:animate-home-globe-spin,
+  .motion-safe\:animate-home-orbit-ring,
+  .motion-safe\:animate-home-tern-orbit,
+  .motion-safe\:animate-hero-globe-drift,
+  .motion-safe\:animate-hero-tern-pass,
+  .motion-safe\:before\:animate-shimmer-y,
+  .animate-hero-ken-burns,
+  .animate-gradient-flow,
+  .animate-float-slow,
+  .animate-float-slow-reverse,
+  .animate-scroll-cue,
+  .animate-home-globe-spin,
+  .animate-home-orbit-ring,
+  .animate-home-tern-orbit,
+  .animate-hero-globe-drift,
+  .animate-hero-tern-pass,
+  .motion-safe\:hover\:-translate-y-0\.5,
+  .animate-tern-wing-left,
+  .animate-tern-wing-right,
+  .animate-tern-tail,
+  .animate-tern-tail-alt,
+  .animate-ternigo-loader-screen,
+  .animate-ternigo-loader-wordmark,
+  .animate-loader-route-reveal,
+  .animate-loader-progress-fill,
+  .animate-splash-progress,
+  .animate-splash-compass-needle,
+  .animate-tern-globe-spin,
+  .animate-tern-globe-orbit,
+  .tern-orbit-arm {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .destination-card:hover .destination-card-image,
+  .destination-card:hover::after {
+    animation: none !important;
+  }
+
+  .destination-card:hover .destination-card-image {
+    transform: none !important;
+  }
+
+  .animate-ternigo-loader-screen-reduced {
+    animation: ternigo-loader-screen-reduced 0.9s ease-out forwards !important;
+  }
+}
+
+/* INR / price emphasis — sans at optical size of former display-serif `text-lg` / `text-xl` */
+.price-amount-lg {
+  font-family: var(--font-sans);
+  font-size: 1.375rem;
+  line-height: 1.2;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-amount-xl {
+  font-family: var(--font-sans);
+  font-size: 1.5rem;
+  line-height: 1.35;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Admin rich text (Tiptap) */
+.admin-rich-text-prose {
+  min-height: 1.5em;
+}
+
+.admin-rich-text-prose p {
+  margin: 0.35em 0;
+}
+
+.admin-rich-text-prose p:first-child {
+  margin-top: 0;
+}
+
+.admin-rich-text-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.admin-rich-text-prose h2 {
+  margin: 0.6em 0 0.25em;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-ocean);
+}
+
+.admin-rich-text-prose h3 {
+  margin: 0.5em 0 0.2em;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-ocean-light);
+}
+
+.admin-rich-text-prose ul,
+.admin-rich-text-prose ol,
+.rich-html ul,
+.rich-html ol {
+  margin: 0.35em 0;
+  padding-left: 1.35rem;
+}
+
+.admin-rich-text-prose ul,
+.rich-html ul {
+  list-style-type: disc;
+}
+
+.admin-rich-text-prose ol,
+.rich-html ol {
+  list-style-type: decimal;
+}
+
+.admin-rich-text-prose li,
+.rich-html li {
+  display: list-item;
+  margin: 0.15em 0;
+}
+
+.admin-rich-text-prose ul ul,
+.rich-html ul ul {
+  list-style-type: circle;
+}
+
+.admin-rich-text-prose a {
+  color: #0369a1;
+  text-decoration: underline;
+}
+
+.admin-rich-text-prose p.is-editor-empty:first-child::before {
+  color: #94a3b8;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
 }

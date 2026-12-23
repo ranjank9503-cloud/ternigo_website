@@ -1,0 +1,2538 @@
+{
+  "items": [
+    {
+      "id": "hotel-airport-transfer",
+      "type": "transport",
+      "name": "Private airport transfer to hotel",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Meet-and-greet with luggage assistance.",
+      "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "activity-street-food",
+      "type": "activity",
+      "name": "Street-food walk with local guide",
+      "location": "Bangkok",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Tasting tour through night markets and alley vendors.",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "restaurant-riverside",
+      "type": "restaurant",
+      "name": "Riverside dinner with live music",
+      "location": "Chao Phraya, Bangkok",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "mealType": "dinner",
+      "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "th-transport-bkk-phuket",
+      "type": "transport",
+      "name": "Domestic flight Bangkok → Phuket",
+      "location": "Thailand",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Economy seats with 20 kg checked bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "th-restaurant-rooftop-bkk",
+      "type": "restaurant",
+      "name": "Rooftop tasting menu — Bangkok skyline",
+      "location": "Bangkok",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "mealType": "dinner",
+      "price": 14500,
+      "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "optional"
+    },
+    {
+      "id": "in-hotel-taj-lake",
+      "type": "hotel",
+      "name": "Taj Lake Palace Udaipur",
+      "location": "Udaipur, India",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon",
+      "stayTier": "Heritage Luxury — Lake Pichola",
+      "upgradeTitle": "Upgrade to grand royal suite",
+      "upgradePrice": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "in-activity-amber-fort",
+      "type": "place",
+      "name": "Amber Fort & Jaipur old city walk",
+      "location": "Jaipur",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "imageUrl": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "ae-hotel-burj-al-arab",
+      "type": "hotel",
+      "name": "Burj Al Arab stay",
+      "location": "Dubai, UAE",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon",
+      "stayTier": "Iconic 7-Star Suite",
+      "upgradeTitle": "Upgrade to panoramic suite",
+      "upgradePrice": 120000,
+      "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "mealType": "breakfast"
+    },
+    {
+      "id": "ae-activity-desert-safari",
+      "type": "activity",
+      "name": "Desert safari with dune bashing",
+      "location": "Dubai",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "price": 6500,
+      "inclusion": "optional",
+      "mealType": "dinner"
+    },
+    {
+      "id": "jp-place-fushimi-inari",
+      "type": "place",
+      "name": "Fushimi Inari shrine & Kyoto tea ceremony",
+      "location": "Kyoto, Japan",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "inclusion": "included"
+    },
+    {
+      "id": "jp-hotel-ryokan",
+      "type": "hotel",
+      "name": "Traditional ryokan with onsen",
+      "location": "Hakone, Japan",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "stayTier": "4-Star Ryokan — Tatami & kaiseki",
+      "mealType": "dinner",
+      "inclusion": "included"
+    },
+    {
+      "id": "eu-transport-paris-arrival",
+      "type": "transport",
+      "name": "Private CDG/ORY transfer to Paris hotel",
+      "location": "Paris",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Meet-and-greet arrivals with luggage assistance.",
+      "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "eu-hotel-paris-marais",
+      "type": "hotel",
+      "name": "Le Marais boutique stay",
+      "location": "Paris",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "description": "4★ central room with daily breakfast.",
+      "stayTier": "4-Star Boutique — Le Marais",
+      "upgradeTitle": "Upgrade to Left Bank 5★ with Eiffel view",
+      "upgradePrice": 28500,
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "eu-place-eiffel",
+      "type": "place",
+      "name": "Eiffel Tower summit with host",
+      "location": "Paris",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "imageUrl": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "eu-activity-seine-cruise",
+      "type": "activity",
+      "name": "Seine dinner cruise with live music",
+      "location": "Paris",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "price": 12500,
+      "imageUrl": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "optional",
+      "mealType": "dinner"
+    },
+    {
+      "id": "eu-transport-thalys",
+      "type": "transport",
+      "name": "High-speed rail Paris → Amsterdam",
+      "location": "Gare du Nord — Amsterdam Centraal",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Standard premier seats, 1 checked bag per person.",
+      "imageUrl": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "eu-hotel-amsterdam-canal",
+      "type": "hotel",
+      "name": "Canal-ring hotel Amsterdam",
+      "location": "Amsterdam",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "stayTier": "4-Star Canal View",
+      "upgradeTitle": "Upgrade to luxury suite on Herengracht",
+      "upgradePrice": 22000,
+      "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "eu-activity-zaanse-schans",
+      "type": "activity",
+      "name": "Zaanse Schans windmills half-day",
+      "location": "North Holland",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "price": 11200,
+      "imageUrl": "https://images.unsplash.com/photo-1587330979470-3595ac045ab0?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "optional"
+    },
+    {
+      "id": "eu-restaurant-bistro-paris",
+      "type": "restaurant",
+      "name": "Bistro lunch near Les Invalides",
+      "location": "Paris",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "mealType": "lunch",
+      "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included"
+    },
+    {
+      "id": "sg-place-gardens-by-bay",
+      "type": "place",
+      "name": "Gardens by the Bay & Cloud Forest",
+      "location": "Singapore",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "inclusion": "included"
+    },
+    {
+      "id": "sg-hotel-marina-bay",
+      "type": "hotel",
+      "name": "Marina Bay skyline hotel",
+      "location": "Singapore",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "stayTier": "5-Star City View",
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "np-place-everest-flight",
+      "type": "activity",
+      "name": "Everest scenic mountain flight",
+      "location": "Kathmandu, Nepal",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "price": 22000,
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "optional"
+    },
+    {
+      "id": "sri-lanka-hotel-01",
+      "type": "hotel",
+      "name": "Ceylon Tea Trails — Castlereagh Bungalow",
+      "location": "Hatton, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Colonial bungalows amid working tea estates with butler service.\n\nRoom category: Deluxe Room. 38–45 sqm, king bed, garden or city view, rain shower, minibar, daily housekeeping.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Hatton • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Ceylon Tea Trails — Castlereagh Bungalow",
+      "stayTier": "5-Star Heritage — Tea Country",
+      "upgradeTitle": "Upgrade to Premier Room with balcony",
+      "upgradePrice": 12500,
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-02",
+      "type": "hotel",
+      "name": "Amangalla",
+      "location": "Galle Fort, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Restored Dutch colonial mansion inside the UNESCO fort.\n\nRoom category: Premier Room. 48–55 sqm, king or twin, partial sea or valley view, bathtub + shower, Nespresso.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Galle Fort • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Amangalla",
+      "stayTier": "5-Star Heritage — Galle Fort",
+      "upgradeTitle": "Upgrade to Suite with lounge access",
+      "upgradePrice": 18500,
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-03",
+      "type": "hotel",
+      "name": "Cape Weligama",
+      "location": "Weligama, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Ocean-view villas and crescent-shaped infinity pool.\n\nRoom category: Junior Suite. 60–72 sqm, separate sitting area, king bed, premium linens, twice-daily turndown.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Weligama • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Cape Weligama",
+      "stayTier": "5-Star Cliff & Cove",
+      "upgradeTitle": "Upgrade to One-Bedroom Suite with pool access",
+      "upgradePrice": 24000,
+      "imageUrl": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-04",
+      "type": "hotel",
+      "name": "Wild Coast Tented Lodge",
+      "location": "Yala, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Cocoon tents near leopard country with curated safaris.\n\nRoom category: Pool Villa. 90–110 sqm, private plunge pool, outdoor sala, king bed, butler on call.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Yala • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Wild Coast Tented Lodge",
+      "stayTier": "Luxury Safari Lodge — Yala",
+      "upgradeTitle": "Upgrade to Beachfront Pool Villa",
+      "upgradePrice": 42000,
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-05",
+      "type": "hotel",
+      "name": "Uga Ulagalla",
+      "location": "Anuradhapura, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Restored chieftain's manor with pool villas and bicycles.\n\nRoom category: Overwater Villa. 120–140 sqm, direct lagoon access, glass floor panel, outdoor shower, sunset deck.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Anuradhapura • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Uga Ulagalla",
+      "stayTier": "Boutique Manor — Cultural Triangle",
+      "upgradeTitle": "Upgrade to Overwater Villa with private pool",
+      "upgradePrice": 68000,
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-06",
+      "type": "hotel",
+      "name": "Heritance Kandalama",
+      "location": "Dambulla, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Geoffrey Bawa–designed hotel built into the hillside.\n\nRoom category: Garden Pavilion. 75 sqm standalone pavilion, king bed, veranda, outdoor bathtub, forest views.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Dambulla • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Heritance Kandalama",
+      "stayTier": "Architectural Icon — Sigiriya region",
+      "upgradeTitle": "Upgrade to Cliff Pavilion with infinity pool",
+      "upgradePrice": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-07",
+      "type": "hotel",
+      "name": "Jetwing Lighthouse",
+      "location": "Galle, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Bawa-designed beach resort below the fort ramparts.\n\nRoom category: Heritage Chamber. 42 sqm in restored wing, antique furnishings, courtyard or fort view, heritage breakfast.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Galle • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Jetwing Lighthouse",
+      "stayTier": "5-Star Beach — Galle",
+      "upgradeTitle": "Upgrade to Grand Chamber with private terrace",
+      "upgradePrice": 16500,
+      "imageUrl": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-08",
+      "type": "hotel",
+      "name": "Paradise Road Tintagel Colombo",
+      "location": "Colombo, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Ten-suite townhouse with art-filled interiors.\n\nRoom category: Boutique Studio. 32 sqm designer studio, queen/king, walk-in shower, curated local art.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Colombo • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Paradise Road Tintagel Colombo",
+      "stayTier": "Boutique Urban — Colombo 7",
+      "upgradeTitle": "Upgrade to Loft Suite with rooftop access",
+      "upgradePrice": 9800,
+      "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-09",
+      "type": "hotel",
+      "name": "Gal Oya Lodge",
+      "location": "Gal Oya, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Lake safaris and Vedda community experiences.\n\nRoom category: Safari Tent. 52 sqm luxury cocoon tent, king bed, en-suite, teak deck, star-bed option.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Gal Oya • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Gal Oya Lodge",
+      "stayTier": "Eco Lodge — Offbeat East",
+      "upgradeTitle": "Upgrade to Family Cocoon with plunge pool",
+      "upgradePrice": 32000,
+      "imageUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-hotel-10",
+      "type": "hotel",
+      "name": "Anantara Peace Haven Tangalle",
+      "location": "Tangalle, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Clifftop resort with Ayurveda and surf-friendly bays.\n\nRoom category: Wellness Retreat Room. 50 sqm, yoga mat & meditation corner, organic amenities, sunrise-facing balcony.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Tangalle • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Anantara Peace Haven Tangalle",
+      "stayTier": "5-Star Beach — South Coast",
+      "upgradeTitle": "Upgrade to Wellness Suite with in-room treatment sala",
+      "upgradePrice": 21000,
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-01",
+      "type": "activity",
+      "name": "Sigiriya Rock Fortress guided ascent",
+      "location": "Sigiriya, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Summit the Lion Rock with historian guide and frescoes stop.\n\nDuration: 3 hours.\n\nIncludes: Licensed English-speaking guide • Hotel pickup & drop-off • Bottled water • Entrance fees\n\nDuration: 3 hours • Includes: Licensed English-speaking guide, Hotel pickup & drop-off, Bottled water",
+      "imageUrl": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-02",
+      "type": "activity",
+      "name": "Yala National Park private jeep safari",
+      "location": "Yala, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Leopard-focused game drive with picnic breakfast.\n\nDuration: 4 hours.\n\nIncludes: Private air-conditioned vehicle • Guide • Snacks • Insurance\n\nDuration: 4 hours • Includes: Private air-conditioned vehicle, Guide, Snacks",
+      "gallery": [
+        "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-03",
+      "type": "activity",
+      "name": "Scenic train ride Kandy to Ella",
+      "location": "Central Highlands, Sri Lanka",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Reserved seats through tea hills and Nine Arch Bridge photo stop.\n\nDuration: 5 hours.\n\nIncludes: Boat transfers • Snorkeling gear • Life jackets • Light lunch\n\nDuration: 5 hours • Includes: Boat transfers, Snorkeling gear, Life jackets",
+      "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-04",
+      "type": "activity",
+      "name": "Galle Fort heritage walking tour",
+      "location": "Galle, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Ramparts, Dutch churches, and artisan boutiques with local host.\n\nDuration: 6 hours.\n\nIncludes: Expert naturalist • Park permits • Jeep safari • Picnic breakfast\n\nDuration: 6 hours • Includes: Expert naturalist, Park permits, Jeep safari",
+      "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-05",
+      "type": "activity",
+      "name": "Ceylon tea plantation tour & tasting",
+      "location": "Nuwara Eliya, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Factory visit, cupping session, and high-tea lunch.\n\nDuration: 7 hours.\n\nIncludes: Cooking ingredients • Recipe booklet • Lunch • Market tour\n\nDuration: 7 hours • Includes: Cooking ingredients, Recipe booklet, Lunch",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included",
+      "mealType": "lunch"
+    },
+    {
+      "id": "sri-lanka-activity-06",
+      "type": "activity",
+      "name": "Mirissa whale watching cruise",
+      "location": "Mirissa, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Blue whale season boat trip with marine naturalist.\n\nDuration: 8 hours.\n\nIncludes: Temple sarong/cover • Guide • Drinking water • Tips for local staff pooled\n\nDuration: 8 hours • Includes: Temple sarong/cover, Guide, Drinking water",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-07",
+      "type": "activity",
+      "name": "Polonnaruwa ancient city cycling tour",
+      "location": "Polonnaruwa, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "UNESCO ruins by bicycle with cold towel stops.\n\nDuration: Full day (9–10 hours).\n\nIncludes: Bicycle rental • Helmet • Support vehicle • Refreshments\n\nDuration: Full day (9–10 hours) • Includes: Bicycle rental, Helmet, Support vehicle",
+      "imageUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-08",
+      "type": "activity",
+      "name": "Colombo street-food evening walk",
+      "location": "Colombo, Sri Lanka",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Kottu, hoppers, and spice market tastings.\n\nDuration: Half day (4–5 hours).\n\nIncludes: Speedboat crew • National park fees • Beach BBQ • Towels\n\nDuration: Half day (4–5 hours) • Includes: Speedboat crew, National park fees, Beach BBQ",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-09",
+      "type": "activity",
+      "name": "Udawalawe elephant safari",
+      "location": "Udawalawe, Sri Lanka",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "Elephant-rich park drive with transit home visit.\n\nDuration: 2.5 hours.\n\nIncludes: Spa amenities • Herbal drinks • Locker • Couples treatment room\n\nDuration: 2.5 hours • Includes: Spa amenities, Herbal drinks, Locker",
+      "imageUrl": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-activity-10",
+      "type": "activity",
+      "name": "Adam's Peak sunrise pilgrimage hike",
+      "location": "Dalhousie, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Pre-dawn trek with guide, tea stops, and summit views.\n\nDuration: 10 hours.\n\nIncludes: Train tickets (reserved) • Guide at stations • Packed breakfast • Photo stops\n\nDuration: 10 hours • Includes: Train tickets (reserved), Guide at stations, Packed breakfast",
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 9800
+    },
+    {
+      "id": "maldives-hotel-01",
+      "type": "hotel",
+      "name": "Soneva Fushi",
+      "location": "Baa Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Large villas, observatory, and overwater dining.\n\nRoom category: Deluxe Room. 38–45 sqm, king bed, garden or city view, rain shower, minibar, daily housekeeping.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Baa Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Soneva Fushi",
+      "stayTier": "5-Star Barefoot Luxury",
+      "upgradeTitle": "Upgrade to Premier Room with balcony",
+      "upgradePrice": 12500,
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-02",
+      "type": "hotel",
+      "name": "COMO Maalifushi",
+      "location": "Thaa Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Japanese-COMO spa and house reef snorkeling.\n\nRoom category: Premier Room. 48–55 sqm, king or twin, partial sea or valley view, bathtub + shower, Nespresso.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Thaa Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: COMO Maalifushi",
+      "stayTier": "5-Star Island Resort",
+      "upgradeTitle": "Upgrade to Suite with lounge access",
+      "upgradePrice": 18500,
+      "imageUrl": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-03",
+      "type": "hotel",
+      "name": "One&Only Reethi Rah",
+      "location": "North Malé Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Designer villas with personal butler and dive center.\n\nRoom category: Junior Suite. 60–72 sqm, separate sitting area, king bed, premium linens, twice-daily turndown.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at North Malé Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: One&Only Reethi Rah",
+      "stayTier": "5-Star Beach & Water Villas",
+      "upgradeTitle": "Upgrade to One-Bedroom Suite with pool access",
+      "upgradePrice": 24000,
+      "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-04",
+      "type": "hotel",
+      "name": "Gili Lankanfushi",
+      "location": "North Malé Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "No news, no shoes — lagoon villas linked by jetties.\n\nRoom category: Pool Villa. 90–110 sqm, private plunge pool, outdoor sala, king bed, butler on call.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at North Malé Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Gili Lankanfushi",
+      "stayTier": "Overwater Eco Luxury",
+      "upgradeTitle": "Upgrade to Beachfront Pool Villa",
+      "upgradePrice": 42000,
+      "gallery": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-05",
+      "type": "hotel",
+      "name": "Four Seasons Landaa Giraavaru",
+      "location": "Baa Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Manta ray season and Ayurvedic retreat pavilion.\n\nRoom category: Overwater Villa. 120–140 sqm, direct lagoon access, glass floor panel, outdoor shower, sunset deck.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Baa Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Four Seasons Landaa Giraavaru",
+      "stayTier": "5-Star Marine Discovery",
+      "upgradeTitle": "Upgrade to Overwater Villa with private pool",
+      "upgradePrice": 68000,
+      "gallery": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-06",
+      "type": "hotel",
+      "name": "Conrad Maldives Rangali Island",
+      "location": "South Ari Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Twin islands with underwater restaurant access.\n\nRoom category: Garden Pavilion. 75 sqm standalone pavilion, king bed, veranda, outdoor bathtub, forest views.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at South Ari Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Conrad Maldives Rangali Island",
+      "stayTier": "Iconic Overwater Villas",
+      "upgradeTitle": "Upgrade to Cliff Pavilion with infinity pool",
+      "upgradePrice": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-07",
+      "type": "hotel",
+      "name": "Anantara Veli Maldives Resort",
+      "location": "South Malé Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Lagoon bungalows steps from dive and surf breaks.\n\nRoom category: Heritage Chamber. 42 sqm in restored wing, antique furnishings, courtyard or fort view, heritage breakfast.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at South Malé Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Anantara Veli Maldives Resort",
+      "stayTier": "Adults-Only Overwater",
+      "upgradeTitle": "Upgrade to Grand Chamber with private terrace",
+      "upgradePrice": 16500,
+      "gallery": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-08",
+      "type": "hotel",
+      "name": "Kurumba Maldives",
+      "location": "North Malé Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Close to airport with lively house reef.\n\nRoom category: Boutique Studio. 32 sqm designer studio, queen/king, walk-in shower, curated local art.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at North Malé Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Kurumba Maldives",
+      "stayTier": "4-Star Classic Island",
+      "upgradeTitle": "Upgrade to Loft Suite with rooftop access",
+      "upgradePrice": 9800,
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-09",
+      "type": "hotel",
+      "name": "Hard Rock Hotel Maldives",
+      "location": "Emboodhoo Lagoon, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Music-themed villas linked to dining and marina.\n\nRoom category: Safari Tent. 52 sqm luxury cocoon tent, king bed, en-suite, teak deck, star-bed option.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Emboodhoo Lagoon • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Hard Rock Hotel Maldives",
+      "stayTier": "5-Star Crossroads Island",
+      "upgradeTitle": "Upgrade to Family Cocoon with plunge pool",
+      "upgradePrice": 32000,
+      "gallery": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-hotel-10",
+      "type": "hotel",
+      "name": "Adaaran Select Hudhuranfushi",
+      "location": "North Malé Atoll, Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Long sandbank and surf point access.\n\nRoom category: Wellness Retreat Room. 50 sqm, yoga mat & meditation corner, organic amenities, sunrise-facing balcony.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at North Malé Atoll • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Adaaran Select Hudhuranfushi",
+      "stayTier": "4-Star Surf & Beach",
+      "upgradeTitle": "Upgrade to Wellness Suite with in-room treatment sala",
+      "upgradePrice": 21000,
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-activity-01",
+      "type": "activity",
+      "name": "House reef snorkeling with marine biologist",
+      "location": "Maldives",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Guided reef swim identifying turtles and reef fish.\n\nDuration: 3 hours.\n\nIncludes: Licensed English-speaking guide • Hotel pickup & drop-off • Bottled water • Entrance fees\n\nDuration: 3 hours • Includes: Licensed English-speaking guide, Hotel pickup & drop-off, Bottled water",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-activity-02",
+      "type": "activity",
+      "name": "Sunset dolphin cruise",
+      "location": "Maldives",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Spinner dolphin spotting with canapés on board.\n\nDuration: 4 hours.\n\nIncludes: Private air-conditioned vehicle • Guide • Snacks • Insurance\n\nDuration: 4 hours • Includes: Private air-conditioned vehicle, Guide, Snacks",
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-activity-03",
+      "type": "activity",
+      "name": "Private sandbank picnic",
+      "location": "Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "Chef-prepared lunch on a deserted sandbank.\n\nDuration: 5 hours.\n\nIncludes: Boat transfers • Snorkeling gear • Life jackets • Light lunch\n\nDuration: 5 hours • Includes: Boat transfers, Snorkeling gear, Life jackets",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-activity-04",
+      "type": "activity",
+      "name": "Malé heritage & fish market tour",
+      "location": "Malé, Maldives",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Mosque, markets, and local café stops.\n\nDuration: 6 hours.\n\nIncludes: Expert naturalist • Park permits • Jeep safari • Picnic breakfast\n\nDuration: 6 hours • Includes: Expert naturalist, Park permits, Jeep safari",
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-activity-05",
+      "type": "activity",
+      "name": "Whale submarine dive experience",
+      "location": "Maldives",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Submersible descent to reef walls without getting wet.\n\nDuration: 7 hours.\n\nIncludes: Cooking ingredients • Recipe booklet • Lunch • Market tour\n\nDuration: 7 hours • Includes: Cooking ingredients, Recipe booklet, Lunch",
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 14200
+    },
+    {
+      "id": "maldives-activity-06",
+      "type": "activity",
+      "name": "Jet ski island hopping",
+      "location": "Maldives",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Guided jet ski circuit with snorkel break.\n\nDuration: 8 hours.\n\nIncludes: Temple sarong/cover • Guide • Drinking water • Tips for local staff pooled\n\nDuration: 8 hours • Includes: Temple sarong/cover, Guide, Drinking water",
+      "gallery": [
+        "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 11500
+    },
+    {
+      "id": "maldives-activity-07",
+      "type": "activity",
+      "name": "Local island cultural visit",
+      "location": "Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "Community walk, crafts, and coconut processing demo.\n\nDuration: Full day (9–10 hours).\n\nIncludes: Bicycle rental • Helmet • Support vehicle • Refreshments\n\nDuration: Full day (9–10 hours) • Includes: Bicycle rental, Helmet, Support vehicle",
+      "imageUrl": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "maldives-activity-08",
+      "type": "activity",
+      "name": "Traditional night fishing",
+      "location": "Maldives",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Hand-line fishing with grill-your-catch dinner.\n\nDuration: Half day (4–5 hours).\n\nIncludes: Speedboat crew • National park fees • Beach BBQ • Towels\n\nDuration: Half day (4–5 hours) • Includes: Speedboat crew, National park fees, Beach BBQ",
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included",
+      "mealType": "dinner"
+    },
+    {
+      "id": "maldives-activity-09",
+      "type": "activity",
+      "name": "Seaplane scenic atoll flight",
+      "location": "Maldives",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Aerial views of lagoons, reefs, and resort islands.\n\nDuration: 2.5 hours.\n\nIncludes: Spa amenities • Herbal drinks • Locker • Couples treatment room\n\nDuration: 2.5 hours • Includes: Spa amenities, Herbal drinks, Locker",
+      "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 28500
+    },
+    {
+      "id": "maldives-activity-10",
+      "type": "activity",
+      "name": "Couples overwater spa ritual",
+      "location": "Maldives",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "Maldivian coconut scrub and lagoon-view treatment.\n\nDuration: 10 hours.\n\nIncludes: Train tickets (reserved) • Guide at stations • Packed breakfast • Photo stops\n\nDuration: 10 hours • Includes: Train tickets (reserved), Guide at stations, Packed breakfast",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 16800
+    },
+    {
+      "id": "bali-hotel-01",
+      "type": "hotel",
+      "name": "Four Seasons Resort Bali at Sayan",
+      "location": "Ubud, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Riverside villas with yoga pavilion and sacred valley views.\n\nRoom category: Deluxe Room. 38–45 sqm, king bed, garden or city view, rain shower, minibar, daily housekeeping.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Ubud • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Four Seasons Resort Bali at Sayan",
+      "stayTier": "5-Star River Valley — Ubud",
+      "upgradeTitle": "Upgrade to Premier Room with balcony",
+      "upgradePrice": 12500,
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-02",
+      "type": "hotel",
+      "name": "Mandapa, a Ritz-Carlton Reserve",
+      "location": "Ubud, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Private pool villas and kids' sangha program.\n\nRoom category: Premier Room. 48–55 sqm, king or twin, partial sea or valley view, bathtub + shower, Nespresso.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Ubud • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Mandapa, a Ritz-Carlton Reserve",
+      "stayTier": "5-Star Reserve — Ayung River",
+      "upgradeTitle": "Upgrade to Suite with lounge access",
+      "upgradePrice": 18500,
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-03",
+      "type": "hotel",
+      "name": "Capella Ubud",
+      "location": "Keliki, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Bill Bensley–designed tents without TVs for digital detox.\n\nRoom category: Junior Suite. 60–72 sqm, separate sitting area, king bed, premium linens, twice-daily turndown.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Keliki • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Capella Ubud",
+      "stayTier": "Tented Luxury — Rainforest",
+      "upgradeTitle": "Upgrade to One-Bedroom Suite with pool access",
+      "upgradePrice": 24000,
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-04",
+      "type": "hotel",
+      "name": "COMO Uma Ubud",
+      "location": "Ubud, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "COMO Shambhala spa and healthy Indonesian cuisine.\n\nRoom category: Pool Villa. 90–110 sqm, private plunge pool, outdoor sala, king bed, butler on call.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Ubud • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: COMO Uma Ubud",
+      "stayTier": "4-Star Wellness — Ubud",
+      "upgradeTitle": "Upgrade to Beachfront Pool Villa",
+      "upgradePrice": 42000,
+      "imageUrl": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-05",
+      "type": "hotel",
+      "name": "Alila Seminyak",
+      "location": "Seminyak, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Rooftop bar and walkable to beach clubs.\n\nRoom category: Overwater Villa. 120–140 sqm, direct lagoon access, glass floor panel, outdoor shower, sunset deck.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Seminyak • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Alila Seminyak",
+      "stayTier": "5-Star Beach — Seminyak",
+      "upgradeTitle": "Upgrade to Overwater Villa with private pool",
+      "upgradePrice": 68000,
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-06",
+      "type": "hotel",
+      "name": "AYANA Resort and Spa Bali",
+      "location": "Jimbaran, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Rock Bar sunsets and multiple pools.\n\nRoom category: Garden Pavilion. 75 sqm standalone pavilion, king bed, veranda, outdoor bathtub, forest views.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Jimbaran • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: AYANA Resort and Spa Bali",
+      "stayTier": "5-Star Clifftop — Jimbaran",
+      "upgradeTitle": "Upgrade to Cliff Pavilion with infinity pool",
+      "upgradePrice": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-07",
+      "type": "hotel",
+      "name": "Hanging Gardens of Bali",
+      "location": "Ubud, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Split-level villa famous for jungle pool photos.\n\nRoom category: Heritage Chamber. 42 sqm in restored wing, antique furnishings, courtyard or fort view, heritage breakfast.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Ubud • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Hanging Gardens of Bali",
+      "stayTier": "Iconic Infinity Pool Villa",
+      "upgradeTitle": "Upgrade to Grand Chamber with private terrace",
+      "upgradePrice": 16500,
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-08",
+      "type": "hotel",
+      "name": "Bvlgari Resort Bali",
+      "location": "Uluwatu, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Italian design on limestone cliffs above the Indian Ocean.\n\nRoom category: Boutique Studio. 32 sqm designer studio, queen/king, walk-in shower, curated local art.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Uluwatu • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Bvlgari Resort Bali",
+      "stayTier": "5-Star Cliff — Uluwatu",
+      "upgradeTitle": "Upgrade to Loft Suite with rooftop access",
+      "upgradePrice": 9800,
+      "imageUrl": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-09",
+      "type": "hotel",
+      "name": "W Bali — Seminyak",
+      "location": "Seminyak, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Vibrant lobby scene steps from shopping street.\n\nRoom category: Safari Tent. 52 sqm luxury cocoon tent, king bed, en-suite, teak deck, star-bed option.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Seminyak • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: W Bali — Seminyak",
+      "stayTier": "5-Star Lifestyle — Seminyak",
+      "upgradeTitle": "Upgrade to Family Cocoon with plunge pool",
+      "upgradePrice": 32000,
+      "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-hotel-10",
+      "type": "hotel",
+      "name": "Viceroy Bali",
+      "location": "Ubud, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Valley-view villas with private pools and fine dining.\n\nRoom category: Wellness Retreat Room. 50 sqm, yoga mat & meditation corner, organic amenities, sunrise-facing balcony.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Ubud • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Viceroy Bali",
+      "stayTier": "5-Star Boutique — Lembah",
+      "upgradeTitle": "Upgrade to Wellness Suite with in-room treatment sala",
+      "upgradePrice": 21000,
+      "imageUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-01",
+      "type": "activity",
+      "name": "Ubud rice terraces & temple highlights",
+      "location": "Ubud, Bali",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Tegallalang terraces, Tirta Empul, and coffee plantation.\n\nDuration: 3 hours.\n\nIncludes: Licensed English-speaking guide • Hotel pickup & drop-off • Bottled water • Entrance fees\n\nDuration: 3 hours • Includes: Licensed English-speaking guide, Hotel pickup & drop-off, Bottled water",
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-02",
+      "type": "activity",
+      "name": "Uluwatu sunset & Kecak fire dance",
+      "location": "Uluwatu, Bali",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Clifftop temple visit followed by traditional performance.\n\nDuration: 4 hours.\n\nIncludes: Private air-conditioned vehicle • Guide • Snacks • Insurance\n\nDuration: 4 hours • Includes: Private air-conditioned vehicle, Guide, Snacks",
+      "gallery": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-03",
+      "type": "activity",
+      "name": "Nusa Penida west coast day trip",
+      "location": "Nusa Penida, Bali",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Kelingking Beach, Angel's Billabong, and snorkeling.\n\nDuration: 5 hours.\n\nIncludes: Boat transfers • Snorkeling gear • Life jackets • Light lunch\n\nDuration: 5 hours • Includes: Boat transfers, Snorkeling gear, Life jackets",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-04",
+      "type": "activity",
+      "name": "Mount Batur sunrise trek",
+      "location": "Kintamani, Bali",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Pre-dawn hike with volcano breakfast and hot springs option.\n\nDuration: 6 hours.\n\nIncludes: Expert naturalist • Park permits • Jeep safari • Picnic breakfast\n\nDuration: 6 hours • Includes: Expert naturalist, Park permits, Jeep safari",
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-05",
+      "type": "activity",
+      "name": "Balinese farm-to-table cooking class",
+      "location": "Ubud, Bali",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Market visit and spice paste lesson in village kitchen.\n\nDuration: 7 hours.\n\nIncludes: Cooking ingredients • Recipe booklet • Lunch • Market tour\n\nDuration: 7 hours • Includes: Cooking ingredients, Recipe booklet, Lunch",
+      "inclusion": "included",
+      "mealType": "lunch"
+    },
+    {
+      "id": "bali-activity-06",
+      "type": "activity",
+      "name": "Sekumpul waterfall jungle hike",
+      "location": "North Bali",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Multi-tier falls trek with local guide and lunch.\n\nDuration: 8 hours.\n\nIncludes: Temple sarong/cover • Guide • Drinking water • Tips for local staff pooled\n\nDuration: 8 hours • Includes: Temple sarong/cover, Guide, Drinking water",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-07",
+      "type": "activity",
+      "name": "Tanah Lot temple & coastal drive",
+      "location": "Tabanan, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "Sea temple at golden hour with seafood dinner nearby.\n\nDuration: Full day (9–10 hours).\n\nIncludes: Bicycle rental • Helmet • Support vehicle • Refreshments\n\nDuration: Full day (9–10 hours) • Includes: Bicycle rental, Helmet, Support vehicle",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-08",
+      "type": "activity",
+      "name": "Blue Lagoon snorkeling trip",
+      "location": "Padangbai, Bali",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Clear-water reef swim with equipment and boat crew.\n\nDuration: Half day (4–5 hours).\n\nIncludes: Speedboat crew • National park fees • Beach BBQ • Towels\n\nDuration: Half day (4–5 hours) • Includes: Speedboat crew, National park fees, Beach BBQ",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "bali-activity-09",
+      "type": "activity",
+      "name": "Traditional spa & flower bath ritual",
+      "location": "Ubud, Bali",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "Balinese massage, scrub, and floral soak.\n\nDuration: 2.5 hours.\n\nIncludes: Spa amenities • Herbal drinks • Locker • Couples treatment room\n\nDuration: 2.5 hours • Includes: Spa amenities, Herbal drinks, Locker",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 7200
+    },
+    {
+      "id": "bali-activity-10",
+      "type": "activity",
+      "name": "Ayung River white-water rafting",
+      "location": "Ubud, Bali",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Grade II–III rapids through jungle gorges.\n\nDuration: 10 hours.\n\nIncludes: Train tickets (reserved) • Guide at stations • Packed breakfast • Photo stops\n\nDuration: 10 hours • Includes: Train tickets (reserved), Guide at stations, Packed breakfast",
+      "imageUrl": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 8900
+    },
+    {
+      "id": "vietnam-hotel-01",
+      "type": "hotel",
+      "name": "Sofitel Legend Metropole Hanoi",
+      "location": "Hanoi, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Colonial grande dame with courtyard pool and history tours.\n\nRoom category: Deluxe Room. 38–45 sqm, king bed, garden or city view, rain shower, minibar, daily housekeeping.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Hanoi • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Sofitel Legend Metropole Hanoi",
+      "stayTier": "5-Star Heritage — French Quarter",
+      "upgradeTitle": "Upgrade to Premier Room with balcony",
+      "upgradePrice": 12500,
+      "imageUrl": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-02",
+      "type": "hotel",
+      "name": "Hotel des Arts Saigon",
+      "location": "Ho Chi Minh City, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Rooftop pool and art-deco interiors near Notre-Dame.\n\nRoom category: Premier Room. 48–55 sqm, king or twin, partial sea or valley view, bathtub + shower, Nespresso.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Ho Chi Minh City • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Hotel des Arts Saigon",
+      "stayTier": "5-Star Boutique — District 3",
+      "upgradeTitle": "Upgrade to Suite with lounge access",
+      "upgradePrice": 18500,
+      "gallery": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-03",
+      "type": "hotel",
+      "name": "Anantara Hoi An Resort",
+      "location": "Hoi An, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "River shuttles to lantern-lit old town.\n\nRoom category: Junior Suite. 60–72 sqm, separate sitting area, king bed, premium linens, twice-daily turndown.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Hoi An • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Anantara Hoi An Resort",
+      "stayTier": "5-Star Riverside — Hoi An",
+      "upgradeTitle": "Upgrade to One-Bedroom Suite with pool access",
+      "upgradePrice": 24000,
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-04",
+      "type": "hotel",
+      "name": "Azerai La Residence Hue",
+      "location": "Hue, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "1930s mansion with riverfront pool.\n\nRoom category: Pool Villa. 90–110 sqm, private plunge pool, outdoor sala, king bed, butler on call.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Hue • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Azerai La Residence Hue",
+      "stayTier": "Art Deco Boutique — Perfume River",
+      "upgradeTitle": "Upgrade to Beachfront Pool Villa",
+      "upgradePrice": 42000,
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-05",
+      "type": "hotel",
+      "name": "Vinpearl Resort & Spa Phu Quoc",
+      "location": "Phu Quoc, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Long beachfront with cable-car access to VinWonders.\n\nRoom category: Overwater Villa. 120–140 sqm, direct lagoon access, glass floor panel, outdoor shower, sunset deck.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Phu Quoc • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Vinpearl Resort & Spa Phu Quoc",
+      "stayTier": "5-Star Beach — Phu Quoc",
+      "upgradeTitle": "Upgrade to Overwater Villa with private pool",
+      "upgradePrice": 68000,
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-06",
+      "type": "hotel",
+      "name": "InterContinental Danang Sun Peninsula Resort",
+      "location": "Danang, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Bill Bensley design with funicular to private beach.\n\nRoom category: Garden Pavilion. 75 sqm standalone pavilion, king bed, veranda, outdoor bathtub, forest views.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Danang • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: InterContinental Danang Sun Peninsula Resort",
+      "stayTier": "5-Star Peninsula — Monkey Mountain",
+      "upgradeTitle": "Upgrade to Cliff Pavilion with infinity pool",
+      "upgradePrice": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-07",
+      "type": "hotel",
+      "name": "Pilgrimage Village Boutique Resort Hue",
+      "location": "Hue, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Village-style villas and Reaching Out spa.\n\nRoom category: Heritage Chamber. 42 sqm in restored wing, antique furnishings, courtyard or fort view, heritage breakfast.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Hue • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Pilgrimage Village Boutique Resort Hue",
+      "stayTier": "4-Star Wellness — Hue",
+      "upgradeTitle": "Upgrade to Grand Chamber with private terrace",
+      "upgradePrice": 16500,
+      "imageUrl": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-08",
+      "type": "hotel",
+      "name": "La Siesta Premium Hang Be",
+      "location": "Hanoi, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Hidden courtyard rooms near Hoàn Kiếm Lake.\n\nRoom category: Boutique Studio. 32 sqm designer studio, queen/king, walk-in shower, curated local art.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Hanoi • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: La Siesta Premium Hang Be",
+      "stayTier": "4-Star Boutique — Old Quarter",
+      "upgradeTitle": "Upgrade to Loft Suite with rooftop access",
+      "upgradePrice": 9800,
+      "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-09",
+      "type": "hotel",
+      "name": "Mia Resort Nha Trang",
+      "location": "Nha Trang, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Hillside suites with beach shuttle.\n\nRoom category: Safari Tent. 52 sqm luxury cocoon tent, king bed, en-suite, teak deck, star-bed option.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Nha Trang • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Mia Resort Nha Trang",
+      "stayTier": "5-Star Cliff — Nha Trang",
+      "upgradeTitle": "Upgrade to Family Cocoon with plunge pool",
+      "upgradePrice": 32000,
+      "imageUrl": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-hotel-10",
+      "type": "hotel",
+      "name": "Avana Retreat Mai Chau",
+      "location": "Mai Chau, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Valley views, stilt houses, and ethnic minority experiences.\n\nRoom category: Wellness Retreat Room. 50 sqm, yoga mat & meditation corner, organic amenities, sunrise-facing balcony.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Mai Chau • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Avana Retreat Mai Chau",
+      "stayTier": "Eco Retreat — Northwest",
+      "upgradeTitle": "Upgrade to Wellness Suite with in-room treatment sala",
+      "upgradePrice": 21000,
+      "imageUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-01",
+      "type": "activity",
+      "name": "Halong Bay overnight cruise",
+      "location": "Quang Ninh, Vietnam",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Limestone karsts, kayak stops, and seafood on board.\n\nDuration: 3 hours.\n\nIncludes: Licensed English-speaking guide • Hotel pickup & drop-off • Bottled water • Entrance fees\n\nDuration: 3 hours • Includes: Licensed English-speaking guide, Hotel pickup & drop-off, Bottled water",
+      "imageUrl": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-02",
+      "type": "activity",
+      "name": "Hanoi street-food evening tour",
+      "location": "Hanoi, Vietnam",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Pho, bún chả, and egg coffee with local foodie guide.\n\nDuration: 4 hours.\n\nIncludes: Private air-conditioned vehicle • Guide • Snacks • Insurance\n\nDuration: 4 hours • Includes: Private air-conditioned vehicle, Guide, Snacks",
+      "gallery": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-03",
+      "type": "activity",
+      "name": "Hoi An lantern-making workshop",
+      "location": "Hoi An, Vietnam",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "Craft your own silk lantern with artisan family.\n\nDuration: 5 hours.\n\nIncludes: Boat transfers • Snorkeling gear • Life jackets • Light lunch\n\nDuration: 5 hours • Includes: Boat transfers, Snorkeling gear, Life jackets",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-04",
+      "type": "activity",
+      "name": "Cu Chi Tunnels & Mekong Delta day",
+      "location": "Ho Chi Minh City, Vietnam",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "War history site plus sampan ride and tropical fruit tasting.\n\nDuration: 6 hours.\n\nIncludes: Expert naturalist • Park permits • Jeep safari • Picnic breakfast\n\nDuration: 6 hours • Includes: Expert naturalist, Park permits, Jeep safari",
+      "imageUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-05",
+      "type": "activity",
+      "name": "Sapa trekking & homestay experience",
+      "location": "Sapa, Vietnam",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Rice terrace hike with Red Dao or Hmong host family.\n\nDuration: 7 hours.\n\nIncludes: Cooking ingredients • Recipe booklet • Lunch • Market tour\n\nDuration: 7 hours • Includes: Cooking ingredients, Recipe booklet, Lunch",
+      "imageUrl": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-06",
+      "type": "activity",
+      "name": "Hue imperial citadel guided tour",
+      "location": "Hue, Vietnam",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Forbidden Purple City and royal tombs overview.\n\nDuration: 8 hours.\n\nIncludes: Temple sarong/cover • Guide • Drinking water • Tips for local staff pooled\n\nDuration: 8 hours • Includes: Temple sarong/cover, Guide, Drinking water",
+      "imageUrl": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-07",
+      "type": "activity",
+      "name": "Marble Mountains & Monkey Mountain drive",
+      "location": "Danang, Vietnam",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Cave temples, viewpoints, and coastal photo stops.\n\nDuration: Full day (9–10 hours).\n\nIncludes: Bicycle rental • Helmet • Support vehicle • Refreshments\n\nDuration: Full day (9–10 hours) • Includes: Bicycle rental, Helmet, Support vehicle",
+      "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-08",
+      "type": "activity",
+      "name": "Phong Nha cave expedition",
+      "location": "Quang Binh, Vietnam",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "UNESCO karst river cave with kayak segment.\n\nDuration: Half day (4–5 hours).\n\nIncludes: Speedboat crew • National park fees • Beach BBQ • Towels\n\nDuration: Half day (4–5 hours) • Includes: Speedboat crew, National park fees, Beach BBQ",
+      "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 18500
+    },
+    {
+      "id": "vietnam-activity-09",
+      "type": "activity",
+      "name": "Hoi An countryside cycling",
+      "location": "Hoi An, Vietnam",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Water buffalo fields, vegetable villages, and boat crossing.\n\nDuration: 2.5 hours.\n\nIncludes: Spa amenities • Herbal drinks • Locker • Couples treatment room\n\nDuration: 2.5 hours • Includes: Spa amenities, Herbal drinks, Locker",
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "vietnam-activity-10",
+      "type": "activity",
+      "name": "Golden Bridge & Ba Na Hills day trip",
+      "location": "Danang, Vietnam",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Cable car, French village, and iconic hand bridge.\n\nDuration: 10 hours.\n\nIncludes: Train tickets (reserved) • Guide at stations • Packed breakfast • Photo stops\n\nDuration: 10 hours • Includes: Train tickets (reserved), Guide at stations, Packed breakfast",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 12800
+    },
+    {
+      "id": "thailand-hotel-01",
+      "type": "hotel",
+      "name": "Amanpuri",
+      "location": "Phuket, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Clifftop pavilions overlooking the Andaman Sea.\n\nRoom category: Deluxe Room. 38–45 sqm, king bed, garden or city view, rain shower, minibar, daily housekeeping.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Phuket • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Amanpuri",
+      "stayTier": "5-Star Luxury — Pansea Beach",
+      "upgradeTitle": "Upgrade to Premier Room with balcony",
+      "upgradePrice": 12500,
+      "imageUrl": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-02",
+      "type": "hotel",
+      "name": "Banyan Tree Phuket",
+      "location": "Laguna, Phuket",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Private pool villas in a tropical lagoon setting.\n\nRoom category: Premier Room. 48–55 sqm, king or twin, partial sea or valley view, bathtub + shower, Nespresso.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Laguna • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Banyan Tree Phuket",
+      "stayTier": "5-Star Pool Villa",
+      "upgradeTitle": "Upgrade to Suite with lounge access",
+      "upgradePrice": 18500,
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-03",
+      "type": "hotel",
+      "name": "Rayavadee",
+      "location": "Krabi, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Pavilions between limestone cliffs and Andaman waters.\n\nRoom category: Junior Suite. 60–72 sqm, separate sitting area, king bed, premium linens, twice-daily turndown.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Krabi • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Rayavadee",
+      "stayTier": "5-Star Beach — Railay",
+      "upgradeTitle": "Upgrade to One-Bedroom Suite with pool access",
+      "upgradePrice": 24000,
+      "gallery": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-04",
+      "type": "hotel",
+      "name": "Rosewood Phuket",
+      "location": "Phuket, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Hillside pavilions on a secluded cove.\n\nRoom category: Pool Villa. 90–110 sqm, private plunge pool, outdoor sala, king bed, butler on call.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Phuket • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Rosewood Phuket",
+      "stayTier": "5-Star Beachfront — Emerald Bay",
+      "upgradeTitle": "Upgrade to Beachfront Pool Villa",
+      "upgradePrice": 42000,
+      "imageUrl": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-05",
+      "type": "hotel",
+      "name": "Anantara Chiang Mai Resort",
+      "location": "Chiang Mai, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Colonial-style suites along the Ping River.\n\nRoom category: Overwater Villa. 120–140 sqm, direct lagoon access, glass floor panel, outdoor shower, sunset deck.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Chiang Mai • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Anantara Chiang Mai Resort",
+      "stayTier": "5-Star Riverside — Chiang Mai",
+      "upgradeTitle": "Upgrade to Overwater Villa with private pool",
+      "upgradePrice": 68000,
+      "imageUrl": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-06",
+      "type": "hotel",
+      "name": "Mandarin Oriental Bangkok",
+      "location": "Bangkok, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Heritage rooms with river shuttle and Authors' Lounge.\n\nRoom category: Garden Pavilion. 75 sqm standalone pavilion, king bed, veranda, outdoor bathtub, forest views.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Bangkok • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Mandarin Oriental Bangkok",
+      "stayTier": "Legendary 5-Star — Chao Phraya",
+      "upgradeTitle": "Upgrade to Cliff Pavilion with infinity pool",
+      "upgradePrice": 55000,
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-07",
+      "type": "hotel",
+      "name": "Keemala",
+      "location": "Phuket, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Fantasy-themed pool villas in rainforest hills.\n\nRoom category: Heritage Chamber. 42 sqm in restored wing, antique furnishings, courtyard or fort view, heritage breakfast.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Phuket • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Keemala",
+      "stayTier": "5-Star Treehouse Villas",
+      "upgradeTitle": "Upgrade to Grand Chamber with private terrace",
+      "upgradePrice": 16500,
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-08",
+      "type": "hotel",
+      "name": "Six Senses Yao Noi",
+      "location": "Phang Nga, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Villas facing James Bond Island vistas.\n\nRoom category: Boutique Studio. 32 sqm designer studio, queen/king, walk-in shower, curated local art.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Phang Nga • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Six Senses Yao Noi",
+      "stayTier": "5-Star Island — Phang Nga Bay",
+      "upgradeTitle": "Upgrade to Loft Suite with rooftop access",
+      "upgradePrice": 9800,
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-09",
+      "type": "hotel",
+      "name": "Four Seasons Resort Chiang Mai",
+      "location": "Chiang Mai, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Rice paddy setting with cooking school.\n\nRoom category: Safari Tent. 52 sqm luxury cocoon tent, king bed, en-suite, teak deck, star-bed option.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Chiang Mai • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Four Seasons Resort Chiang Mai",
+      "stayTier": "5-Star Countryside — Mae Rim",
+      "upgradeTitle": "Upgrade to Family Cocoon with plunge pool",
+      "upgradePrice": 32000,
+      "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-hotel-10",
+      "type": "hotel",
+      "name": "Cape Kudu Hotel",
+      "location": "Koh Yao Noi, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Hip island escape with long-tail boat transfers.\n\nRoom category: Wellness Retreat Room. 50 sqm, yoga mat & meditation corner, organic amenities, sunrise-facing balcony.\n\nMeal plan: breakfast.\n\nHighlights: Check-in from 2:00 PM at Koh Yao Noi • Daily breakfast included unless noted • Wi‑Fi and resort taxes as per property policy • Representative stay: Cape Kudu Hotel",
+      "stayTier": "Boutique Island — Koh Yao Noi",
+      "upgradeTitle": "Upgrade to Wellness Suite with in-room treatment sala",
+      "upgradePrice": 21000,
+      "imageUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "mealType": "breakfast",
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-activity-01",
+      "type": "activity",
+      "name": "Phi Phi Islands speedboat day trip",
+      "location": "Phuket, Thailand",
+      "defaultTime": "Morning to evening",
+      "defaultTimeSlot": "morning_to_evening",
+      "description": "Maya Bay, snorkeling, and beach BBQ lunch.\n\nDuration: 3 hours.\n\nIncludes: Licensed English-speaking guide • Hotel pickup & drop-off • Bottled water • Entrance fees\n\nDuration: 3 hours • Includes: Licensed English-speaking guide, Hotel pickup & drop-off, Bottled water",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-activity-02",
+      "type": "activity",
+      "name": "Thai cooking class on organic farm",
+      "location": "Chiang Mai, Thailand",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Market tour, curry paste, and five-dish lunch.\n\nDuration: 4 hours.\n\nIncludes: Private air-conditioned vehicle • Guide • Snacks • Insurance\n\nDuration: 4 hours • Includes: Private air-conditioned vehicle, Guide, Snacks",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included",
+      "mealType": "lunch"
+    },
+    {
+      "id": "thailand-activity-03",
+      "type": "activity",
+      "name": "Sunset catamaran cruise",
+      "location": "Phuket, Thailand",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Andaman sunset sail with light dinner.\n\nDuration: 5 hours.\n\nIncludes: Boat transfers • Snorkeling gear • Life jackets • Light lunch\n\nDuration: 5 hours • Includes: Boat transfers, Snorkeling gear, Life jackets",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "mealType": "dinner",
+      "price": 8900
+    },
+    {
+      "id": "thailand-activity-04",
+      "type": "activity",
+      "name": "Grand Palace & Wat Phra Kaew guided tour",
+      "location": "Bangkok, Thailand",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Skip-the-line routing with licensed guide.\n\nDuration: 6 hours.\n\nIncludes: Expert naturalist • Park permits • Jeep safari • Picnic breakfast\n\nDuration: 6 hours • Includes: Expert naturalist, Park permits, Jeep safari",
+      "gallery": [
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-activity-05",
+      "type": "activity",
+      "name": "Ethical elephant sanctuary visit",
+      "location": "Chiang Mai, Thailand",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Observe and feed rescued elephants — no riding.\n\nDuration: 7 hours.\n\nIncludes: Cooking ingredients • Recipe booklet • Lunch • Market tour\n\nDuration: 7 hours • Includes: Cooking ingredients, Recipe booklet, Lunch",
+      "imageUrl": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-activity-06",
+      "type": "activity",
+      "name": "Ayutthaya historical park day trip",
+      "location": "Ayutthaya, Thailand",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "UNESCO temple ruins by boat and tuk-tuk.\n\nDuration: 8 hours.\n\nIncludes: Temple sarong/cover • Guide • Drinking water • Tips for local staff pooled\n\nDuration: 8 hours • Includes: Temple sarong/cover, Guide, Drinking water",
+      "imageUrl": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-activity-07",
+      "type": "activity",
+      "name": "Damnoen Saduak floating market tour",
+      "location": "Ratchaburi, Thailand",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Long-tail boat through vendor canals.\n\nDuration: Full day (9–10 hours).\n\nIncludes: Bicycle rental • Helmet • Support vehicle • Refreshments\n\nDuration: Full day (9–10 hours) • Includes: Bicycle rental, Helmet, Support vehicle",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-activity-08",
+      "type": "activity",
+      "name": "Thai massage masterclass",
+      "location": "Bangkok, Thailand",
+      "defaultTime": "Afternoon",
+      "defaultTimeSlot": "afternoon",
+      "description": "90-minute workshop at respected massage school.\n\nDuration: Half day (4–5 hours).\n\nIncludes: Speedboat crew • National park fees • Beach BBQ • Towels\n\nDuration: Half day (4–5 hours) • Includes: Speedboat crew, National park fees, Beach BBQ",
+      "gallery": [
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "optional",
+      "price": 5400
+    },
+    {
+      "id": "thailand-activity-09",
+      "type": "activity",
+      "name": "James Bond Island longtail boat tour",
+      "location": "Phang Nga, Thailand",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Limestone karsts, sea canoe, and Muslim fishing village lunch.\n\nDuration: 2.5 hours.\n\nIncludes: Spa amenities • Herbal drinks • Locker • Couples treatment room\n\nDuration: 2.5 hours • Includes: Spa amenities, Herbal drinks, Locker",
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "thailand-activity-10",
+      "type": "activity",
+      "name": "Chiang Rai White Temple & Golden Triangle",
+      "location": "Chiang Rai, Thailand",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Wat Rong Khun, Opium Museum, and Mekong viewpoints.\n\nDuration: 10 hours.\n\nIncludes: Train tickets (reserved) • Guide at stations • Packed breakfast • Photo stops\n\nDuration: 10 hours • Includes: Train tickets (reserved), Guide at stations, Packed breakfast",
+      "imageUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+      "gallery": [
+        "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200"
+      ],
+      "inclusion": "included"
+    },
+    {
+      "id": "sri-lanka-amazing-act-airport-kandy",
+      "type": "activity",
+      "name": "Airport meet & greet · transfer to Kandy via Pinnawala",
+      "location": "Colombo Airport → Kandy",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Arrival assistance at Bandaranaike International Airport and private transfer toward Kandy with a stop at Pinnawala en route.",
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-pinnawala",
+      "type": "activity",
+      "name": "Pinnawala Elephant Orphanage",
+      "location": "Pinnawala, Sri Lanka",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "description": "Visit the 24-acre orphanage and breeding centre — among the largest captive elephant herds in the world. Entrance fees payable locally unless quoted.",
+      "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-cultural-dance",
+      "type": "activity",
+      "name": "Kandyan cultural dance performance",
+      "location": "Kandy, Sri Lanka",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Traditional dance, drumming, costumes, and fire-walking. Complimentary show ticket with gem gallery visit (per package inclusions).",
+      "imageUrl": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-temple-tooth",
+      "type": "activity",
+      "name": "Temple of the Tooth Relic (Sri Dalada Maligawa)",
+      "location": "Kandy, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Sri Lanka's most sacred Buddhist temple. Dress modestly (shoulders & knees covered). Entrance fee payable locally.",
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-kandy-city",
+      "type": "activity",
+      "name": "Kandy city tour",
+      "location": "Kandy, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Lake drive, gem museum, silk & batik shop, and Kandy viewpoint.",
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-ramboda-tea",
+      "type": "activity",
+      "name": "Ramboda Falls · tea factory · Gregory Lake",
+      "location": "Nuwara Eliya, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Scenic transfer from Kandy to Nuwara Eliya via Ramboda Falls, Ceylon tea factory visit with tasting, and time at Gregory Lake.",
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-ella-excursion",
+      "type": "activity",
+      "name": "Ella day excursion",
+      "location": "Ella, Sri Lanka",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Scenic drive through hill country to Ella for Nine Arch Bridge, Little Adam's Peak hike, Ravana zip line, and Ravana Falls — return to Nuwara Eliya.",
+      "imageUrl": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Full day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-hakgala-spice",
+      "type": "activity",
+      "name": "Hakgala Botanical Gardens · spice garden",
+      "location": "Nuwara Eliya → Bentota",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Cool-climate botanical gardens linked to the Ramayana legend, then a spice garden visit with complimentary head massage (per package).",
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-bentota-leisure",
+      "type": "activity",
+      "name": "Leisure at Bentota beach",
+      "location": "Bentota, Sri Lanka",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Unwind on the coast after your transfer (per tour highlights).",
+      "imageUrl": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-coastal-day",
+      "type": "activity",
+      "name": "Water sports · turtle hatchery · Madu River · Galle Fort",
+      "location": "Bentota & Galle, Sri Lanka",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Bentota water sports, Kosgoda sea turtle conservation project, Madu Ganga river safari, and UNESCO-listed Galle Fort. Dinner at hotel (HB).",
+      "imageUrl": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Full day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-colombo",
+      "type": "activity",
+      "name": "Gangaramaya Temple · Colombo city tour",
+      "location": "Colombo, Sri Lanka",
+      "defaultTime": "Full day",
+      "defaultTimeSlot": "full_day",
+      "description": "Transfer from Bentota to Colombo, Gangaramaya Temple, and city highlights with shopping stops.",
+      "imageUrl": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Full day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-departure",
+      "type": "activity",
+      "name": "Airport departure transfer",
+      "location": "Colombo → CMB",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Checkout and private transfer to Bandaranaike International Airport for your onward flight.",
+      "imageUrl": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-airport-greet",
+      "type": "activity",
+      "name": "Airport meet & greet",
+      "location": "Bandaranaike International Airport (CMB)",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Meeting and greeting at the airport by your holiday representative.",
+      "imageUrl": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-transfer-kandy-via-pinnawala",
+      "type": "activity",
+      "name": "Transfer to Kandy via Pinnawala",
+      "location": "CMB → Kandy",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Private transfer from the airport toward Kandy with en-route stop at Pinnawala.",
+      "imageUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-transfer-nuwara-eliya",
+      "type": "activity",
+      "name": "Transfer Kandy to Nuwara Eliya",
+      "location": "Kandy → Nuwara Eliya",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "description": "Scenic hill-country drive to Nuwara Eliya.",
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-ramboda-falls",
+      "type": "activity",
+      "name": "Ramboda Falls",
+      "location": "Ramboda Pass, Sri Lanka",
+      "defaultTime": "Noon to evening",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "109 m waterfall on the A5 at Ramboda Pass — photo stop en route to the tea country.",
+      "imageUrl": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-tea-factory",
+      "type": "activity",
+      "name": "Tea factory visit & tasting",
+      "location": "Central Highlands, Sri Lanka",
+      "defaultTime": "Noon to evening",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Ceylon tea production tour with complimentary tasting experience (per package inclusions).",
+      "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-gregory-lake",
+      "type": "activity",
+      "name": "Gregory Lake",
+      "location": "Nuwara Eliya, Sri Lanka",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Lake park walk, optional boat rides and leisure time at Nuwara Eliya's landmark lake.",
+      "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-transfer-ella",
+      "type": "activity",
+      "name": "Transfer to Ella (scenic hill country)",
+      "location": "Nuwara Eliya → Ella",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Day excursion drive through tea plantations toward Ella.",
+      "imageUrl": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-nine-arch",
+      "type": "activity",
+      "name": "Nine Arch Bridge",
+      "location": "Ella, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Iconic colonial-era railway bridge — photography and optional train viewing.",
+      "imageUrl": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-little-adams-peak",
+      "type": "activity",
+      "name": "Little Adam's Peak",
+      "location": "Ella, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Short scenic hike to a panoramic viewpoint over valleys and tea estates.",
+      "imageUrl": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-ravana-zipline",
+      "type": "activity",
+      "name": "Ravana zip line",
+      "location": "Ella, Sri Lanka",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "description": "Zip line over Ella’s hill country with valley views (activity fee may apply locally).",
+      "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-ravana-falls",
+      "type": "activity",
+      "name": "Ravana Falls",
+      "location": "Near Ella, Sri Lanka",
+      "defaultTime": "Noon to evening",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Spectacular waterfall linked to the Ramayana legend.",
+      "imageUrl": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-return-nuwara-eliya",
+      "type": "activity",
+      "name": "Return to Nuwara Eliya",
+      "location": "Ella → Nuwara Eliya",
+      "defaultTime": "Evening",
+      "defaultTimeSlot": "evening",
+      "description": "Drive back to your Nuwara Eliya hotel after the Ella excursion.",
+      "imageUrl": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-hakgala",
+      "type": "activity",
+      "name": "Hakgala Botanical Gardens",
+      "location": "Nuwara Eliya, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Second-largest botanical garden in Sri Lanka — cool climate, exotic plants, Ramayana legend.",
+      "imageUrl": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-transfer-bentota",
+      "type": "activity",
+      "name": "Transfer to Bentota (coastal route)",
+      "location": "Nuwara Eliya → Bentota",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Descent from the hills to Sri Lanka's south-west coast.",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-spice-garden",
+      "type": "activity",
+      "name": "Spice garden visit",
+      "location": "En route to Bentota, Sri Lanka",
+      "defaultTime": "Noon to evening",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Cinnamon, cardamom, pepper and medicinal plants — complimentary head massage (per package).",
+      "imageUrl": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-water-sports",
+      "type": "activity",
+      "name": "Bentota water sports",
+      "location": "Bentota, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Jet ski, banana boat, kayaking, windsurfing and river experiences — fees for activities may apply locally.",
+      "imageUrl": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-turtle-hatchery",
+      "type": "activity",
+      "name": "Kosgoda sea turtle hatchery (KSTCP)",
+      "location": "Kosgoda, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "Sea turtle conservation project — life cycle and release programmes. Entrance payable locally.",
+      "imageUrl": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-madu-river",
+      "type": "activity",
+      "name": "Madu Ganga river safari",
+      "location": "Balapitiya, Sri Lanka",
+      "defaultTime": "Noon",
+      "defaultTimeSlot": "noon",
+      "description": "Mangrove islands and village life on the Madu River. Boat safari entrance payable locally.",
+      "imageUrl": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-galle-fort",
+      "type": "activity",
+      "name": "Galle Fort",
+      "location": "Galle, Sri Lanka",
+      "defaultTime": "Noon to evening",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "UNESCO-listed Dutch fort and ramparts — heritage walk with your chauffeur guide.",
+      "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-transfer-colombo",
+      "type": "activity",
+      "name": "Transfer Bentota to Colombo",
+      "location": "Bentota → Colombo",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Coastal highway transfer to the capital.",
+      "imageUrl": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-colombo-city",
+      "type": "activity",
+      "name": "Colombo city tour & shopping",
+      "location": "Colombo, Sri Lanka",
+      "defaultTime": "Morning to noon",
+      "defaultTimeSlot": "morning_to_noon",
+      "description": "National Museum area, Galle Face Green, commercial districts and shopping stops.",
+      "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "Half day",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-gangaramaya",
+      "type": "activity",
+      "name": "Gangaramaya Temple",
+      "location": "Colombo, Sri Lanka",
+      "defaultTime": "Noon to evening",
+      "defaultTimeSlot": "noon_to_evening",
+      "description": "Blend of Sri Lankan, Thai, Indian and Chinese architecture near Beira Lake.",
+      "imageUrl": "https://images.unsplash.com/photo-1587330979470-3595ac045ab0?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    },
+    {
+      "id": "sri-lanka-amazing-act-departure-free-time",
+      "type": "activity",
+      "name": "Free time · final shopping",
+      "location": "Colombo, Sri Lanka",
+      "defaultTime": "Morning",
+      "defaultTimeSlot": "morning",
+      "description": "Flexible time at the hotel or last-minute shopping before checkout (per departure day plan).",
+      "imageUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+      "inclusion": "included",
+      "activityDetails": {
+        "destinationSlug": "sri-lanka",
+        "durationLabel": "2–3 hours",
+        "includes": "Private A/C vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance"
+      }
+    }
+  ]
+}

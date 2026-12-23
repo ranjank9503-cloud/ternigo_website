@@ -5,14 +5,52 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch src/index.js",
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "deploy": "bash ../scripts/vercel-prod-deploy.sh",
+    "deploy:wait": "NODE_OPTIONS=--dns-result-order=ipv4first vercel deploy --prod --yes --scope ternigo",
+    "deploy:preview": "NODE_OPTIONS=--dns-result-order=ipv4first vercel deploy --yes --scope ternigo",
+    "deploy:staging": "NODE_OPTIONS=--dns-result-order=ipv4first vercel deploy --prod --yes --scope ternigo --no-wait --project ternigo-api-staging",
+    "seed:sample-thailand": "node scripts/seed-sample-thailand.mjs",
+    "seed:sample-thailand:api": "node scripts/seed-sample-thailand-via-api.mjs",
+    "seed:sample-europe": "node scripts/seed-sample-europe.mjs",
+    "seed:sample-europe:api": "node scripts/seed-sample-europe-via-api.mjs",
+    "tag:package-themes": "node scripts/tag-package-themes.mjs",
+    "tag:package-themes:api": "node scripts/tag-package-themes-via-api.mjs",
+    "generate:library": "node scripts/generate-itinerary-library.mjs",
+    "enrich:destination-seed": "node scripts/enrich-destination-library-seed.mjs",
+    "export:destination-csv": "node scripts/export-destination-library-csv.mjs",
+    "seed:library": "node scripts/seed-itinerary-library.mjs",
+    "seed:library:api": "node scripts/seed-itinerary-library-via-api.mjs",
+    "seed:bali-properties": "node scripts/seed-property-profiles-from-library.mjs --destination=bali",
+    "seed:bali-properties:api": "node scripts/seed-bali-properties-via-api.mjs",
+    "seed:destination-profiles:api": "node scripts/seed-destination-profiles-via-api.mjs",
+    "seed:sri-lanka-amazing:api": "node scripts/seed-sri-lanka-amazing-via-api.mjs",
+    "seed:bali-romantic-honeymoon:api": "node scripts/seed-bali-romantic-honeymoon-via-api.mjs",
+    "smoke:crm": "NODE_OPTIONS=--dns-result-order=ipv4first node scripts/smoke-crm-auto-assign.mjs && node scripts/smoke-crm-v1-regression.mjs && node scripts/smoke-incentive-acceptance.mjs && node scripts/smoke-crm-v1-api.mjs",
+    "smoke:crm:api": "NODE_OPTIONS=--dns-result-order=ipv4first node scripts/smoke-crm-v1-api.mjs",
+    "smoke:crm:skip-closure": "NODE_OPTIONS=--dns-result-order=ipv4first node scripts/smoke-crm-v1-api.mjs --skip-closure-only",
+    "smoke:api:sweep": "NODE_OPTIONS=--dns-result-order=ipv4first node scripts/smoke-api-production-sweep.mjs",
+    "test:crm:remaining": "NODE_OPTIONS=--dns-result-order=ipv4first node scripts/run-all-remaining-crm-tests.mjs && node scripts/merge-prod-test-csv.mjs"
   },
   "engines": {
-    "node": ">=20.9.0"
+    "node": ">=18.17.0"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "^3.758.0",
+    "@aws-sdk/s3-request-presigner": "^3.758.0",
+    "@sparticuz/chromium": "^131.0.1",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
-    "express": "^4.21.2"
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.2",
+    "pdf-parse": "^1.1.1",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.13.1",
+    "puppeteer-core": "^23.11.1",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "puppeteer": "23.11.1",
+    "vercel": "^65.4.0"
   }
 }

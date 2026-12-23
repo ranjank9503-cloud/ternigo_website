@@ -1,0 +1,174 @@
+{
+  "places": [
+    {
+      "slug": "vietnam",
+      "inquiryName": "Vietnam",
+      "destinationSlug": "vietnam",
+      "featured": true,
+      "live": true,
+      "title": "Vietnam Discovery",
+      "region": "Southeast Asia",
+      "highlights": "Halong Bay • Hanoi Street Food • Hoi An Lanterns",
+      "duration": "Tailored 7 - 10 Days",
+      "image": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80",
+      "alt": "Vietnam Travelling",
+      "themes": [
+        "First-Time International",
+        "Experience Seeker"
+      ]
+    },
+    {
+      "slug": "bali",
+      "inquiryName": "Bali / Indonesia",
+      "destinationSlug": "bali",
+      "featured": true,
+      "live": true,
+      "title": "Bali & Nusa Penida",
+      "region": "Island Escapes",
+      "highlights": "Ubud Culture • Beach Clubs • Island Hopping",
+      "duration": "Tailored 6 - 9 Days",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80",
+      "alt": "Bali Escapes",
+      "themes": [
+        "Couple / Honeymoon",
+        "Experience Seeker"
+      ]
+    },
+    {
+      "slug": "thailand",
+      "inquiryName": "Thailand",
+      "destinationSlug": "thailand",
+      "featured": true,
+      "live": true,
+      "title": "Thailand Island & City Trail",
+      "region": "Phuket · Phi Phi · Krabi · Bangkok",
+      "highlights": "Sample detailed itinerary • Optional add-ons • Multi-city route",
+      "duration": "Tailored 8 - 12 Days",
+      "image": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80",
+      "alt": "Thailand islands and Bangkok",
+      "description": "Our showcase package: location blocks, timed day grid, leisure slots, optional add-ons, route sidebar, and trip inclusions — exactly as travelers see in booking.",
+      "packagePrice": 124999,
+      "themes": [
+        "Experience Seeker",
+        "Young Professional"
+      ]
+    },
+    {
+      "slug": "sri-lanka",
+      "inquiryName": "Sri Lanka",
+      "destinationSlug": "sri-lanka",
+      "featured": false,
+      "live": false,
+      "title": "Amazing Sri Lanka",
+      "region": "Kandy · Nuwara Eliya · Ella · Bentota · Galle · Colombo",
+      "highlights": "PDF day plan · 16 tiered hotels · Pinnawala to Galle Fort",
+      "duration": "6 Nights / 7 Days",
+      "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+      "alt": "Sri Lanka tea country and coast",
+      "description": "Culture, tea country, mountains, and beaches — day-by-day plan matches the Amazing Sri Lanka PDF. All PDF hotel tiers (3★–5★) are in Hotels; default package uses 4★ Premium (Radisson Kandy, Araliya Red, Earl's Regent, Radisson Colombo).",
+      "packagePrice": 89999,
+      "themes": [
+        "Family Vacation",
+        "Experience Seeker"
+      ]
+    },
+    {
+      "slug": "maldives",
+      "inquiryName": "Maldives",
+      "destinationSlug": "maldives",
+      "featured": false,
+      "live": true,
+      "themes": [
+        "Couple / Honeymoon",
+        "Family Vacation"
+      ]
+    },
+    {
+      "slug": "singapore",
+      "inquiryName": "Singapore",
+      "destinationSlug": "singapore",
+      "featured": false,
+      "live": true,
+      "themes": [
+        "First-Time International",
+        "Family Vacation"
+      ]
+    },
+    {
+      "slug": "goa",
+      "inquiryName": "Goa",
+      "destinationSlug": "goa",
+      "featured": true,
+      "live": true,
+      "title": "Goa Beaches & Nightlife",
+      "region": "India · North & South Goa",
+      "highlights": "Beach shacks • Nightlife • Water sports • Portuguese heritage",
+      "duration": "Tailored 4 - 6 Days",
+      "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80",
+      "alt": "Goa beach",
+      "packagePrice": 45999,
+      "priceCurrency": "INR",
+      "themes": [
+        "Young Professional",
+        "Experience Seeker"
+      ]
+    },
+    {
+      "slug": "europe",
+      "inquiryName": "Europe",
+      "destinationSlug": "europe",
+      "featured": true,
+      "live": true,
+      "title": "Classic Europe Express",
+      "region": "Paris · Amsterdam · High-speed rail",
+      "highlights": "5 days · Paris & Amsterdam · Hotels with upgrades · Optional experiences",
+      "duration": "5 Days",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80"
+      ],
+      "alt": "Eiffel Tower at golden hour, Paris",
+      "description": "Five days across Paris and Amsterdam — a day-by-day plan with morning, afternoon, and evening activities, hand-picked hotels (with upgrade options), free time to wander, and optional experiences you can add. Your route, stays, and inclusions are spelled out clearly before you book.",
+      "packagePrice": 319999,
+      "priceCurrency": "INR",
+      "themes": [
+        "Young Professional",
+        "First-Time International"
+      ]
+    },
+    {
+      "slug": "bali-romantic-honeymoon",
+      "inquiryName": "Bali Romantic Honeymoon",
+      "destinationSlug": "bali",
+      "featured": false,
+      "live": false,
+      "title": "Bali Romantic Honeymoon Escape",
+      "region": "Ubud · Gili Trawangan · Kuta",
+      "highlights": "PDF Version 2 · Freddie's Villas · Ombak Sunset · The One Legian · day-trip Nusa Penida",
+      "duration": "11 Days",
+      "packagePriceBasis": "single",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+      "alt": "Bali honeymoon",
+      "description": "Matches partner PDF: 10 nights / 11 days, Version 2 hotels, Ubud–Gili–Kuta routing, full-day Nusa Penida from Kuta.",
+      "packagePrice": 50000,
+      "priceCurrency": "INR",
+      "themes": [
+        "Couple / Honeymoon"
+      ]
+    }
+  ],
+  "travelStyles": [
+    "Couple / Honeymoon",
+    "Young Professional",
+    "Family Vacation",
+    "First-Time International",
+    "Experience Seeker"
+  ],
+  "durations": [
+    "5 - 7 Days",
+    "8 - 12 Days",
+    "14+ Days"
+  ]
+}

@@ -1,0 +1,867 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1240,
+      "title": "01 · My Day",
+      "expand": "fill"
+    },
+    {
+      "file": "Dashboard.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1024,
+      "title": "02 · Dashboard (manager)",
+      "expand": "fill"
+    },
+    {
+      "file": "Leads-board.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1024,
+      "title": "03 · Leads board",
+      "expand": "fill"
+    },
+    {
+      "file": "Leads-list.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1024,
+      "title": "04 · Leads list",
+      "expand": "fill"
+    },
+    {
+      "file": "New-lead.dc.html",
+      "x": 0,
+      "y": 1500,
+      "w": 1440,
+      "h": 1024,
+      "title": "05 · New lead drawer",
+      "expand": "fill"
+    },
+    {
+      "file": "Disposition.dc.html",
+      "x": 1520,
+      "y": 1500,
+      "w": 1440,
+      "h": 1024,
+      "title": "06 · Disposition sheet",
+      "expand": "fill"
+    },
+    {
+      "file": "Profile.dc.html",
+      "x": 3040,
+      "y": 1500,
+      "w": 1440,
+      "h": 1400,
+      "title": "07 · Lead / Traveller profile",
+      "expand": "fill"
+    },
+    {
+      "file": "Tasks.dc.html",
+      "x": 4560,
+      "y": 1500,
+      "w": 1440,
+      "h": 1024,
+      "title": "08 · Tasks",
+      "expand": "fill"
+    },
+    {
+      "file": "Quote-builder.dc.html",
+      "x": 0,
+      "y": 3200,
+      "w": 1440,
+      "h": 1220,
+      "title": "09 · Journey: itinerary & quote",
+      "expand": "fill"
+    },
+    {
+      "file": "Booking-payments.dc.html",
+      "x": 1520,
+      "y": 3200,
+      "w": 1440,
+      "h": 1024,
+      "title": "10 · Bookings: every Journey by status",
+      "expand": "fill"
+    },
+    {
+      "file": "Partners.dc.html",
+      "x": 3040,
+      "y": 3200,
+      "w": 1440,
+      "h": 1024,
+      "title": "11 · Travel Partners",
+      "expand": "fill"
+    },
+    {
+      "file": "Dash-Admin.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1024,
+      "title": "R1 · Admin dashboard",
+      "expand": "fill",
+      "page": "roles"
+    },
+    {
+      "file": "Dash-TeamLead.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1220,
+      "title": "R2 · Team Lead dashboard",
+      "expand": "fill",
+      "page": "roles"
+    },
+    {
+      "file": "Dash-LQE.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1024,
+      "title": "R3 · Lead Qualification Expert dashboard",
+      "expand": "fill",
+      "page": "roles"
+    },
+    {
+      "file": "Dash-TravelExpert.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1280,
+      "title": "R4 · Travel Expert dashboard",
+      "expand": "fill",
+      "page": "roles"
+    },
+    {
+      "file": "Handoff-Assign.dc.html",
+      "x": 0,
+      "y": 1400,
+      "w": 1440,
+      "h": 1260,
+      "title": "R5 · Qualified → assign to Travel Expert",
+      "expand": "fill",
+      "page": "roles"
+    },
+    {
+      "file": "Admin-Users.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1100,
+      "title": "A1 · Users, roles & teams",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "Admin-Scoring.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1080,
+      "title": "A2 · Lead scoring & stage definitions",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "Admin-Assignment.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1200,
+      "title": "A3 · Assignment rules",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "Admin-SLA.dc.html",
+      "x": 0,
+      "y": 1450,
+      "w": 1440,
+      "h": 1024,
+      "title": "A4 · SLA & escalations",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "Admin-Pipeline.dc.html",
+      "x": 1520,
+      "y": 1450,
+      "w": 1440,
+      "h": 1500,
+      "title": "A5 · Pipeline, statuses & dispositions",
+      "expand": "fill",
+      "page": "admin"
+    },
+    {
+      "file": "Quote-Flow.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1840,
+      "h": 860,
+      "title": "Q0 · Quote flow, end to end",
+      "page": "quotes"
+    },
+    {
+      "file": "Quote-Options.dc.html",
+      "x": 0,
+      "y": 1180,
+      "w": 1440,
+      "h": 1024,
+      "title": "Q1 · Create quote with options",
+      "expand": "fill",
+      "page": "quotes"
+    },
+    {
+      "file": "Quote-Send.dc.html",
+      "x": 1520,
+      "y": 1180,
+      "w": 1440,
+      "h": 1024,
+      "title": "Q2 · Review & send",
+      "expand": "fill",
+      "page": "quotes"
+    },
+    {
+      "file": "Quote-Traveller.dc.html",
+      "x": 3040,
+      "y": 1180,
+      "w": 1440,
+      "h": 1380,
+      "title": "Q3 · Traveller's quote page",
+      "expand": "fill",
+      "page": "quotes"
+    },
+    {
+      "file": "Quote-Traveller-Mobile.dc.html",
+      "x": 3040,
+      "y": 2700,
+      "w": 390,
+      "h": 1980,
+      "title": "Q3 · phone 390",
+      "expand": "fill",
+      "page": "quotes"
+    },
+    {
+      "file": "Quote-Revise.dc.html",
+      "x": 4560,
+      "y": 1180,
+      "w": 1440,
+      "h": 1024,
+      "title": "Q4 · Change request → edit v2",
+      "expand": "fill",
+      "page": "quotes"
+    },
+    {
+      "file": "Quote-Compare.dc.html",
+      "x": 6080,
+      "y": 1180,
+      "w": 1440,
+      "h": 1024,
+      "title": "Q5 · Versions & compare",
+      "expand": "fill",
+      "page": "quotes"
+    },
+    {
+      "file": "Lifecycle-Map.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 2400,
+      "h": 1260,
+      "title": "L0 · Lifecycle map: enquiry → trip → next trip",
+      "page": "life"
+    },
+    {
+      "file": "Journey-Hub.dc.html",
+      "x": 0,
+      "y": 1560,
+      "w": 1440,
+      "h": 1100,
+      "title": "L1 · Journey hub & ready-to-travel gate",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Journey-Payments.dc.html",
+      "x": 1520,
+      "y": 1560,
+      "w": 1440,
+      "h": 1260,
+      "title": "L2 · Payments: deposit, balance, TCS, partners",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Journey-Documents.dc.html",
+      "x": 3040,
+      "y": 1560,
+      "w": 1440,
+      "h": 1024,
+      "title": "L3 · Documents: request, verify, re-request",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Journey-Vouchers.dc.html",
+      "x": 4560,
+      "y": 1560,
+      "w": 1440,
+      "h": 1024,
+      "title": "L4 · Partner confirmations & travel kit",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Trip-Portal.dc.html",
+      "x": 0,
+      "y": 3100,
+      "w": 1440,
+      "h": 4680,
+      "title": "L5 · Traveller portal: all trips, to-do, documents, payments, itinerary, travel kit",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Trip-Portal-Mobile.dc.html",
+      "x": 3040,
+      "y": 4400,
+      "w": 390,
+      "h": 8000,
+      "title": "L5 · phone 390",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Trip-Portal-Upload.dc.html",
+      "x": 1520,
+      "y": 4400,
+      "w": 1440,
+      "h": 1180,
+      "title": "L5b · Portal: upload a document (editable until accepted)",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Trip-Portal-Upload-Mobile.dc.html",
+      "x": 3510,
+      "y": 4400,
+      "w": 390,
+      "h": 1240,
+      "title": "L5b · phone 390",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Departures.dc.html",
+      "x": 1520,
+      "y": 3100,
+      "w": 1440,
+      "h": 1024,
+      "title": "L6 · Departures, travelling now & issues",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Post-Trip.dc.html",
+      "x": 3040,
+      "y": 3100,
+      "w": 1440,
+      "h": 1024,
+      "title": "L7 · Feedback, close & next trip",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Journey-Change.dc.html",
+      "x": 4560,
+      "y": 3100,
+      "w": 1440,
+      "h": 1024,
+      "title": "L8 · Changes & cancellation after booking",
+      "expand": "fill",
+      "page": "life"
+    },
+    {
+      "file": "Quote-Approval.dc.html",
+      "x": 7600,
+      "y": 1180,
+      "w": 1440,
+      "h": 1024,
+      "title": "Q6 · Team Lead approval (discount / margin)",
+      "expand": "fill",
+      "page": "quotes"
+    },
+    {
+      "file": "Admin-Automations.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 2540,
+      "title": "AU1 · Automations: all 77 by stage",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Admin-AutoBuilder.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1960,
+      "title": "AU2 · Automation builder · balance reminders",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Admin-Runs.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1420,
+      "title": "AU3 · Run log · failures become tasks",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Admin-Templates.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 1520,
+      "title": "AU4 · Message templates · WhatsApp approval",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Auto-Surfaces.dc.html",
+      "x": 0,
+      "y": 2900,
+      "w": 1440,
+      "h": 1560,
+      "title": "AU5 · Automation in everyday screens",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Admin-Availability.dc.html",
+      "x": 1520,
+      "y": 2900,
+      "w": 1440,
+      "h": 1700,
+      "title": "AU6 · Availability, shifts, leave & on-call",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "My-Availability.dc.html",
+      "x": 3040,
+      "y": 2900,
+      "w": 1440,
+      "h": 1220,
+      "title": "AU7 · Travel Expert: status & leave request",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Admin-Hours.dc.html",
+      "x": 4560,
+      "y": 2900,
+      "w": 1440,
+      "h": 1080,
+      "title": "AU8 · Hours, holidays & quiet hours",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Admin-Policies.dc.html",
+      "x": 0,
+      "y": 4980,
+      "w": 1440,
+      "h": 1240,
+      "title": "AU9 · Payment, cancellation & document rules",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Admin-Integrations.dc.html",
+      "x": 1520,
+      "y": 4980,
+      "w": 1440,
+      "h": 1350,
+      "title": "AU10 · Integrations & channels",
+      "expand": "fill",
+      "page": "auto"
+    },
+    {
+      "file": "Form-Patterns.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 2300,
+      "title": "FM0 · Form patterns & where each form lives",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-Task.dc.html",
+      "x": 0,
+      "y": 2600,
+      "w": 1440,
+      "h": 1024,
+      "title": "FM1 · New task or follow-up (dialog)",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-User.dc.html",
+      "x": 1520,
+      "y": 2600,
+      "w": 1440,
+      "h": 1720,
+      "title": "FM2 · Invite a team member",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-Partner.dc.html",
+      "x": 3040,
+      "y": 2600,
+      "w": 1440,
+      "h": 1660,
+      "title": "FM3 · Add Travel Partner",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-Issue.dc.html",
+      "x": 4560,
+      "y": 2600,
+      "w": 1440,
+      "h": 1320,
+      "title": "FM4 · Log a trip issue",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-Absent.dc.html",
+      "x": 0,
+      "y": 4600,
+      "w": 1440,
+      "h": 1024,
+      "title": "FM5 · Mark someone absent today",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-DestRule.dc.html",
+      "x": 1520,
+      "y": 4600,
+      "w": 1440,
+      "h": 1480,
+      "title": "FM6 · Destination document rules",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-Traveller.dc.html",
+      "x": 3040,
+      "y": 4600,
+      "w": 390,
+      "h": 1480,
+      "title": "FM7 · Traveller details · phone",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "Form-Feedback.dc.html",
+      "x": 3510,
+      "y": 4600,
+      "w": 390,
+      "h": 1300,
+      "title": "FM8 · Trip feedback · phone",
+      "expand": "fill",
+      "page": "forms"
+    },
+    {
+      "file": "TE-Performance.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 3100,
+      "title": "G1 · Travel Expert · My performance",
+      "expand": "fill",
+      "page": "gami"
+    },
+    {
+      "file": "LQE-Performance.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 2780,
+      "title": "G2 · Lead Qualification Expert · My performance",
+      "expand": "fill",
+      "page": "gami"
+    },
+    {
+      "file": "Gamify-Options.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 3330,
+      "title": "G3 · Gamification options (catalogue)",
+      "expand": "fill",
+      "page": "gami"
+    },
+    {
+      "file": "Admin-Gamification.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 2920,
+      "title": "G4 · Admin · Goals & recognition",
+      "expand": "fill",
+      "page": "gami"
+    },
+    {
+      "file": "PT-Performance.dc.html",
+      "x": 0,
+      "y": 3900,
+      "w": 1440,
+      "h": 2740,
+      "title": "G5 · Part-time Travel Expert · My performance (margin share)",
+      "expand": "fill",
+      "page": "gami"
+    },
+    {
+      "file": "Admin-Incentives.dc.html",
+      "x": 1520,
+      "y": 3900,
+      "w": 1440,
+      "h": 2020,
+      "title": "G6 · Admin only · Incentive plans",
+      "expand": "fill",
+      "page": "gami"
+    },
+    {
+      "file": "Admin-IncentivePlan.dc.html",
+      "x": 3040,
+      "y": 3900,
+      "w": 1440,
+      "h": 3290,
+      "title": "G7 · Admin only · Edit plan logic (threshold + rates by lead source)",
+      "expand": "fill",
+      "page": "gami"
+    }
+  ],
+  "annotations": [
+    {
+      "id": "row1",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 5960,
+      "text": "Daily work & pipeline",
+      "kind": "title1"
+    },
+    {
+      "id": "row2",
+      "x": 0,
+      "y": 1200,
+      "w": 240,
+      "maxW": 5960,
+      "text": "Lead actions & traveller record",
+      "kind": "title1"
+    },
+    {
+      "id": "row3",
+      "x": 0,
+      "y": 2900,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Journeys, payments & partners",
+      "kind": "title1"
+    },
+    {
+      "id": "rolesT",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 5960,
+      "text": "One dashboard per role",
+      "kind": "title1",
+      "page": "roles"
+    },
+    {
+      "id": "rolesH",
+      "x": 0,
+      "y": 1100,
+      "w": 240,
+      "maxW": 1440,
+      "text": "Qualification handoff",
+      "kind": "title1",
+      "page": "roles"
+    },
+    {
+      "id": "adminT",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Admin settings",
+      "kind": "title1",
+      "page": "admin"
+    },
+    {
+      "id": "quoteT",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 1840,
+      "text": "Quote: create, send, revise, resend",
+      "kind": "title1",
+      "page": "quotes"
+    },
+    {
+      "id": "quoteS",
+      "x": 0,
+      "y": 880,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Screens in flow order",
+      "kind": "title1",
+      "page": "quotes"
+    },
+    {
+      "id": "lifeT",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 2400,
+      "text": "Full lifecycle, no dead ends",
+      "kind": "title1",
+      "page": "life"
+    },
+    {
+      "id": "lifeA",
+      "x": 0,
+      "y": 1360,
+      "w": 240,
+      "maxW": 5960,
+      "text": "After acceptance: one Journey, one checklist",
+      "kind": "title1",
+      "page": "life"
+    },
+    {
+      "id": "lifeB",
+      "x": 0,
+      "y": 2900,
+      "w": 240,
+      "maxW": 5960,
+      "text": "Traveller side, travel, exceptions and after the trip",
+      "kind": "title1",
+      "page": "life"
+    },
+    {
+      "id": "autoT",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 5960,
+      "text": "Automation: what runs, how it’s built, what it did",
+      "kind": "title1",
+      "page": "auto"
+    },
+    {
+      "id": "autoA",
+      "x": 0,
+      "y": 2700,
+      "w": 240,
+      "maxW": 5960,
+      "text": "What automations depend on: people, time, rules, connections",
+      "kind": "title1",
+      "page": "auto"
+    },
+    {
+      "id": "formT",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 5960,
+      "text": "Forms: fewer questions, smart defaults, clear consequences",
+      "kind": "title1",
+      "page": "forms"
+    },
+    {
+      "id": "formA",
+      "x": 0,
+      "y": 2400,
+      "w": 240,
+      "maxW": 5960,
+      "text": "Team-side forms (drawers and dialogs) and traveller forms on a phone",
+      "kind": "title1",
+      "page": "forms"
+    },
+    {
+      "id": "gamiT",
+      "x": 0,
+      "y": -300,
+      "w": 240,
+      "maxW": 5960,
+      "text": "Performance dashboards and gamification",
+      "kind": "title1",
+      "page": "gami"
+    },
+    {
+      "id": "gamiI",
+      "x": 0,
+      "y": 3600,
+      "w": 240,
+      "maxW": 4480,
+      "text": "Incentives: full-time slabs, part-time margin share, Admin-only plan logic",
+      "kind": "title1",
+      "page": "gami"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "pages": [
+    {
+      "id": "core",
+      "name": "Core screens"
+    },
+    {
+      "id": "roles",
+      "name": "Role dashboards"
+    },
+    {
+      "id": "gami",
+      "name": "Performance & gamification"
+    },
+    {
+      "id": "admin",
+      "name": "Admin settings"
+    },
+    {
+      "id": "quotes",
+      "name": "Quote flow"
+    },
+    {
+      "id": "life",
+      "name": "Booking → trip → rebook"
+    },
+    {
+      "id": "auto",
+      "name": "Automation"
+    },
+    {
+      "id": "forms",
+      "name": "Forms"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Your Bali quote · Ternigo Trips</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.muted{color:#4B5B6E}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-up{background:#E8F4FC;color:#051C33}.c-ok{background:#E3F4F2;color:#0F6E66}.c-gold{background:#FFB547;color:#051C33}
+.opt{display:flex;flex-direction:column;gap:14px;padding:24px;border-radius:20px;background:#fff;border:1.5px solid #DCE3EA}
+.opt.on{border:2px solid #051C33}
+.opt ul{margin:0;padding-left:20px;font-size:15px;line-height:26px}
+.day{display:flex;gap:14px;font-size:15px;padding:10px 0;border-bottom:1px solid #DCE3EA}
+.day b{flex:0 0 70px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+@media (max-width:760px){header > div{padding:12px 16px!important}header img{width:112px!important}main{padding:20px 16px 32px!important;gap:16px!important}main h1.h{font-size:26px!important;line-height:34px!important}main > div:first-child p{font-size:16px!important;line-height:24px}.opt{padding:18px!important}.opt b{font-size:26px!important;line-height:34px!important}.opt > span:first-child{flex-wrap:wrap}section[aria-label="Decide"]{flex-direction:column;align-items:stretch!important;padding:18px!important}section[aria-label="Decide"] > div:last-child{flex-direction:column-reverse;align-items:stretch!important}section[aria-label="Decide"] .tt-btn{width:100%;justify-content:center}section.card{padding:18px!important}[role="radiogroup"]{flex-wrap:wrap}}
+/*resp-end*/
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #F8FAFC">
+  <header style="background: #fff; border-bottom: 1px solid #DCE3EA">
+    <div style="max-width: 1080px; margin: 0 auto; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px">
+      <img src="./assets/b1fbdd7870b688f3be20b34adaf17ea3.png" alt="Ternigo Trips" style="width: 140px; height: auto">
+      <span style="display: flex; gap: 10px; align-items: center; font-size: 14px"><span style="width: 36px; height: 36px; border-radius: 999px; background: #E8F4FC; display: grid; place-items: center; font-weight: 700; font-size: 13px">MI</span><span>Your Travel Expert <b>Meera Iyer</b><br><a href="#">Chat on WhatsApp</a></span></span>
+    </div>
+  </header>
+
+  <main style="max-width: 1080px; margin: 0 auto; padding: 32px 24px 48px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <span class="muted" style="font-size: 14px">Quote Q-2027-009 · version 1 · valid until 7 Dec 2026</span>
+      <h1 class="h" style="font-size: 36px; line-height: 44px">Your Bali honeymoon, Aarav</h1>
+      <p class="muted" style="margin: 0; font-size: 18px">12–18 March 2027 · 6 nights · 2 adults. Two ways to do it: pick one, or tell us what to change.</p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px">
+      <section class="opt" aria-labelledby="oa">
+        <span class="chip c-up" style="align-self: flex-start">Option A</span>
+        <h2 id="oa" class="h" style="font-size: 22px; line-height: 30px">Classic Bali</h2>
+        <div style="display: flex; align-items: baseline; gap: 6px"><b style="font-size: 30px; line-height: 38px; font-family: 'Plus Jakarta Sans', Inter, sans-serif">₹1,42,000</b><span class="muted" style="font-size: 14px">per person</span></div>
+        <ul><li>Ubud · Komaneka at Bisma · 3 nights</li><li>Seminyak · Katamama · 3 nights</li><li>Return flights from Bengaluru</li><li>Private transfers · Mount Batur sunrise</li></ul>
+        <x-import component-from-global-scope="Ternigo.Button" variant="secondary">Select option A</x-import>
+      </section>
+      <section class="opt on" aria-labelledby="ob">
+        <span style="display: flex; gap: 8px"><span class="chip c-up">Option B</span><span class="chip c-gold">★ Most chosen for honeymoons</span></span>
+        <h2 id="ob" class="h" style="font-size: 22px; line-height: 30px">Private-pool villas</h2>
+        <div style="display: flex; align-items: baseline; gap: 6px"><b style="font-size: 30px; line-height: 38px; font-family: 'Plus Jakarta Sans', Inter, sans-serif">₹1,96,000</b><span class="muted" style="font-size: 14px">per person</span></div>
+        <ul><li>Ubud · Alila Ubud, pool villa · 3 nights</li><li>Seminyak · The Layar, 1-bed villa · 3 nights</li><li>Return flights · honeymoon dinner</li><li>Private transfers · Nusa Penida + Batur sunrise</li></ul>
+        <span class="chip c-ok" style="align-self: flex-start; height: 36px; padding: 0 14px">✓ Selected</span>
+      </section>
+    </div>
+
+    <section class="card" style="padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px" aria-label="Decide">
+      <div><b style="font-size: 18px">Happy with option B?</b><br><span class="muted" style="font-size: 14px">Accepting holds the prices. Pay a 25% deposit (₹98,000) within 48 hours to confirm.</span></div>
+      <div style="display: flex; gap: 12px; align-items: center"><a href="#changes" style="font-weight: 600">Ask for changes</a><x-import component-from-global-scope="Ternigo.Button" variant="primary" size="lg">Accept option B</x-import></div>
+    </section>
+
+    <section id="changes" class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 14px" aria-labelledby="rc">
+      <h2 id="rc" class="h" style="font-size: 20px; line-height: 28px">Ask for changes</h2>
+      <span class="muted" style="font-size: 14px">Tell Meera what you'd like different. You'll get an updated quote (version 2), usually within 12 hours.</span>
+      <div style="display: flex; gap: 8px" role="radiogroup" aria-label="Which option"><span class="chip c-up" style="height: 34px">Option A</span><span class="chip" style="height: 34px; background: #051C33; color: #fff">✓ Option B</span><span class="chip c-up" style="height: 34px">Both</span></div>
+      <label for="msg" style="font-size: 14px; font-weight: 600">What should change?</label>
+      <textarea id="msg" rows="3" style="font: inherit; font-size: 15px; border: 1.5px solid #7A8899; border-radius: 12px; padding: 12px; color: #051C33">Can we swap Seminyak for Nusa Dua? And add one more night at the end if possible.</textarea>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap"><span class="chip c-up">+ Change hotel</span><span class="chip c-up">+ Change dates</span><span class="chip c-up">+ Add / remove nights</span><span class="chip c-up">+ Lower the budget</span></div>
+      <div><x-import component-from-global-scope="Ternigo.Button" variant="secondary">Send request to Meera</x-import></div>
+    </section>
+
+    <section class="card" style="padding: 24px" aria-labelledby="dd">
+      <h2 id="dd" class="h" style="font-size: 20px; line-height: 28px; margin-bottom: 8px">Day by day · option B</h2>
+      <div class="day"><b>Day 1</b><span>Land in Denpasar, private car to Ubud, evening at leisure</span></div>
+      <div class="day"><b>Day 2</b><span>Mount Batur sunrise trek, coffee plantation</span></div>
+      <div class="day" style="border-bottom: 0"><b>Day 3–7</b><span class="muted">… full plan, inclusions, exclusions, payment terms and cancellation policy</span></div>
+    </section>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1380}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

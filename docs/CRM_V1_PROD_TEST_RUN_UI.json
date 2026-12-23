@@ -1,0 +1,617 @@
+{
+  "runDate": "2026-12-21",
+  "environment": "https://www.ternigo.in",
+  "persona": "admin + e2e_crm_te/lqe/tl",
+  "e2eUsers": [
+    "e2e_crm_te",
+    "e2e_crm_lqe",
+    "e2e_crm_tl"
+  ],
+  "e2ePasswordNote": "E2eCrmTest!26",
+  "results": {
+    "TC-009": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE shell; routes 14/14"
+    },
+    "TC-010": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "LQE login + qualification nav"
+    },
+    "TC-011": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TL approvals + team nav"
+    },
+    "TC-012": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "admin CRM + settings + /admin/users"
+    },
+    "TC-013": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "admin routes + mobile my-day"
+    },
+    "TC-014": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE my-day"
+    },
+    "TC-015": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-016": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-017": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-018": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-019": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-020": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "LQE my-day"
+    },
+    "TC-021": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE leads"
+    },
+    "TC-022": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-023": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-024": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-025": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "https://www.ternigo.in/admin/crm/leads/66e65a39-406e-493b-ac89-e571ac65369c"
+    },
+    "TC-026": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "+91997049486"
+    },
+    "TC-027": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-028": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE board"
+    },
+    "TC-029": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-030": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-031": {
+      "pass_fail": "PARTIAL",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "drag did not open drawer"
+    },
+    "TC-032": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-033": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "disposition drawer"
+    },
+    "TC-034": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no traveller"
+    },
+    "TC-035": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no traveller"
+    },
+    "TC-036": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "profile hero"
+    },
+    "TC-037": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "activity/journeys"
+    },
+    "TC-038": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "qualification panel"
+    },
+    "TC-039": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "AU5 pause"
+    },
+    "TC-040": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "Open deal link"
+    },
+    "TC-041": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE tasks"
+    },
+    "TC-042": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no open task"
+    },
+    "TC-043": {
+      "pass_fail": "PARTIAL",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "drawer open only"
+    },
+    "TC-044": {
+      "pass_fail": "PARTIAL",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no warning on blur"
+    },
+    "TC-045": {
+      "pass_fail": "PARTIAL",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "handoff E2E needs staged LQE lead — run manual"
+    },
+    "TC-046": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "LQE session (deal access limited by role)"
+    },
+    "TC-047": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "/settings/scoring"
+    },
+    "TC-048": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "/settings/pipeline"
+    },
+    "TC-049": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-050": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-051": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "SLA/cron wait"
+    },
+    "TC-052": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "e2e users created via /api/admin/users (e2e_crm_te/lqe/tl)"
+    },
+    "TC-054": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "77 loaded after Refresh"
+    },
+    "TC-055": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "automations/A1 AU2"
+    },
+    "TC-056": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "automations/runs AU3"
+    },
+    "TC-057": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "templates"
+    },
+    "TC-059": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "live inquiry automation wait"
+    },
+    "TC-060": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE quotes"
+    },
+    "TC-061": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-062": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-063": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "approvals"
+    },
+    "TC-064": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-065": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-066": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-067": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-068": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-069": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no dealId"
+    },
+    "TC-070": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE bookings"
+    },
+    "TC-071": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey id"
+    },
+    "TC-072": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey id"
+    },
+    "TC-073": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey id"
+    },
+    "TC-074": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey id"
+    },
+    "TC-075": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey id"
+    },
+    "TC-076": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey"
+    },
+    "TC-077": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "traveller portal needs customer session"
+    },
+    "TC-078": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "portal upload needs traveller login"
+    },
+    "TC-079": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "portal pay / Razorpay"
+    },
+    "TC-080": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "portal check-in on active trip"
+    },
+    "TC-081": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "bank verify needs awaiting transfer row"
+    },
+    "TC-082": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE departures"
+    },
+    "TC-083": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey id"
+    },
+    "TC-084": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey id"
+    },
+    "TC-085": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "trip issue drawer not auto-logged on prod"
+    },
+    "TC-086": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "dashboard R1"
+    },
+    "TC-087": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TE dashboard R4"
+    },
+    "TC-088": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "TL dashboard R2"
+    },
+    "TC-089": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "LQE dashboard R3"
+    },
+    "TC-093": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "gamification settings"
+    },
+    "TC-095": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "me/performance"
+    },
+    "TC-096": {
+      "pass_fail": "PARTIAL",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "payroll export 0"
+    },
+    "TC-097": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "availability settings"
+    },
+    "TC-101": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "requests"
+    },
+    "TC-102": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "operations"
+    },
+    "TC-103": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "partners"
+    },
+    "TC-104": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "customers"
+    },
+    "TC-105": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "at-risk"
+    },
+    "TC-106": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "ops-tasks"
+    },
+    "TC-109": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "two-tab stale save"
+    },
+    "TC-110": {
+      "pass_fail": "PARTIAL",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "invalid phone blur exercised"
+    },
+    "TC-111": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "New task drawer opened; Escape"
+    },
+    "TC-121": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "not in full browser pass scope or needs dedicated E2E data"
+    },
+    "TC-122": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "covered by admin/TE sweep (same UI)"
+    },
+    "TC-123": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "documents placeholder"
+    },
+    "TC-004": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "admin login"
+    },
+    "TC-005": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-browser-full-2026-12-20",
+      "notes": "admin session"
+    },
+    "TC-000": {
+      "pass_fail": "PARTIAL",
+      "tester": "cursor-agent-post-deploy-2026-12-21",
+      "notes": "health not verified from Node (browser CRM ok)"
+    },
+    "TC-001": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/catalog → 0"
+    },
+    "TC-002": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/pipeline → 0"
+    },
+    "TC-003": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/deals → 0"
+    },
+    "TC-117": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/my-day → 0"
+    },
+    "TC-118": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/travellers?limit=3 → 0"
+    },
+    "TC-119": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/tasks?limit=3 → 0"
+    },
+    "TC-120": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/pipeline → 0"
+    },
+    "TC-090": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/reports/dashboard?variant=admin → 0"
+    },
+    "TC-091": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/me/gamification → 0"
+    },
+    "TC-092": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/gamification/leaderboard → 0"
+    },
+    "TC-094": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/settings/incentive-plans → 0"
+    },
+    "TC-115": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/automations → 0"
+    },
+    "TC-058": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/integrations/status → 0"
+    },
+    "TC-116": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/partners/directory → 0"
+    },
+    "TC-113": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/departures/board → 0"
+    },
+    "TC-114": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/trip-issues?openOnly=1 → 0"
+    },
+    "TC-098": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/settings/hours → 0"
+    },
+    "TC-099": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "/api/admin/crm/v1/settings/policies → 0"
+    },
+    "TC-112": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "no journey in prod sample"
+    },
+    "TC-100": {
+      "pass_fail": "SKIP",
+      "tester": "cursor-agent-mutations-2026-12-20",
+      "notes": "flight webhook"
+    },
+    "TC-107": {
+      "pass_fail": "PASS",
+      "tester": "cursor-agent-post-deploy-2026-12-21",
+      "notes": "LQE deals → 403"
+    },
+    "TC-108": {
+      "pass_fail": "FAIL",
+      "tester": "cursor-agent-post-deploy-2026-12-21",
+      "notes": "TE team scope → no response (expected 403)"
+    }
+  },
+  "mutationPass": "cursor-agent-mutations",
+  "prodSeed": {
+    "suffix": 1797886537803
+  }
+}

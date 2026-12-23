@@ -1,0 +1,285 @@
+{
+  "destinations": [
+    {
+      "slug": "bali",
+      "name": "Bali / Indonesia",
+      "inquiryName": "Bali / Indonesia",
+      "featured": true,
+      "live": true,
+      "destinationType": "International",
+      "description": "Bali is Indonesia’s most visited island — a place where volcano hikes at dawn, temple ceremonies at dusk, and beach-club sunsets can all happen in the same day. Beyond the crowded south, you’ll find quiet rice-terrace villages, artisan workshops, and boutique stays that feel worlds away from package-tour Bali.\n\nTernigo builds Bali trips around how you actually travel: private drivers with buffer time, hand-picked hotels (with clear upgrade paths), and day-by-day plans you can tweak before you book. We surface visa rules, local etiquette, and realistic daily budgets so there are no surprises — only the good kind, like your first view of Tegallalang or the Kecak fire dance at Uluwatu.\n\nWhether you want honeymoon calm in Ubud, surf and cafés in Canggu, or a multi-base route (Ubud → Uluwatu → Nusa islands), this destination profile is your single source of truth before you pick a package.",
+      "thumbnailImage": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=800",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1600"
+      ],
+      "destinationVideo": "https://www.youtube.com/watch?v=1La4QzGeaaQ",
+      "recommendedDuration": "6 to 9 Days",
+      "vibes": [
+        "Romantic",
+        "Nightlife",
+        "Nature",
+        "Slow Travel",
+        "First-Time International",
+        "Experience Seeker",
+        "Couple / Honeymoon"
+      ],
+      "visaFree": true,
+      "visaPolicy": [
+        "Visa on Arrival (VOA) available for Indian passport holders at DPS",
+        "VOA fee payable on arrival (USD or IDR — confirm latest rate before travel)",
+        "Initial stay up to 30 days; extension possible via local immigration office",
+        "Return/onward ticket may be requested at immigration",
+        "VOA is for tourism — not for paid employment"
+      ],
+      "passportPolicy": [
+        "Passport valid at least 6 months beyond entry date",
+        "At least two blank pages recommended",
+        "Carry printed hotel bookings and return flight for immigration",
+        "Damaged or torn passports can be refused entry — renew if in doubt"
+      ],
+      "timezone": "Asia/Makassar",
+      "bestTimeToVisit": [
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October"
+      ],
+      "season": "Tropical — dry season Apr–Oct; wetter Nov–Mar with short tropical showers",
+      "averageDailyBudget": "₹3,500 – ₹6,500 per person per day (meals, local transport, activities; excluding accommodation & flights)",
+      "currency": "IDR",
+      "currencyConversionCalculator": true,
+      "powerPlugType": "Type C & F (230V) — universal adapter recommended",
+      "simConnectivity": "Buy an e-SIM before you fly (Airalo, Holafly, etc.) or pick up Telkomsel / XL at Ngurah Rai airport. 4G is strong in south Bali and Ubud; patchy in remote north/west. Most cafés and villas have Wi‑Fi.",
+      "spokenLanguages": "Indonesian (Bahasa Indonesia) and Balinese; English widely spoken in Seminyak, Canggu, Ubud, and at hotels.",
+      "dietaryFoodInfo": "Balinese cuisine is rice-centric with sambal, satay, and fresh seafood. Seminyak, Canggu, and Ubud have excellent pure-veg, vegan, and Indian restaurants (e.g. near Petitenget and Ubud centre).\n\nStreet food is delicious but choose busy stalls. Tap water is not drinkable — stick to sealed bottled water and avoid ice if you have a sensitive stomach. Alcohol is available at licensed venues; arak (local spirit) quality varies — stick to known bars.",
+      "mustTryDishes": [
+        {
+          "name": "Nasi Goreng",
+          "desc": "Wok-fried rice with kecap manis, egg, and sambal — Indonesia’s comfort dish"
+        },
+        {
+          "name": "Mie Goreng",
+          "desc": "Stir-fried noodles, often with chicken or seafood"
+        },
+        {
+          "name": "Babi Guling",
+          "desc": "Spit-roast suckling pig with crackling — Bali’s celebratory feast (non-veg)"
+        },
+        {
+          "name": "Lawar",
+          "desc": "Traditional mix of minced meat, coconut, and spices (ask for veg versions in Ubud)"
+        },
+        {
+          "name": "Sate Lilit",
+          "desc": "Minced fish or chicken wrapped around lemongrass sticks, grilled"
+        },
+        {
+          "name": "Es Campur / Es Cendol",
+          "desc": "Shaved ice desserts — perfect after a temple morning"
+        }
+      ],
+      "placeRules": {
+        "dos": [
+          "Wear a sarong and sash at temples (often provided or rented at entrance)",
+          "Use Grab or Gojek for transparent fares; share trip with a friend",
+          "Bargain politely at markets — smile and walk away if unsure",
+          "Remove shoes before entering temple inner courtyards and homestays",
+          "Carry small IDR notes for temple donations and parking",
+          "Respect local ceremonies — roads may close for processions"
+        ],
+        "donts": [
+          "Do not drink tap water or brush teeth with it",
+          "Do not touch people’s heads or point feet at shrines",
+          "Do not fly drones near temples without permission",
+          "Do not step on offerings (canang sari) on pavements",
+          "Avoid illegal taxi touts at the airport arrival hall",
+          "Do not swim outside flagged areas — rips are common on south coast"
+        ]
+      },
+      "packingEssentials": [
+        "Light breathable clothing + one modest outfit for temples",
+        "Reef-safe sunscreen and after-sun gel",
+        "Insect repellent (dengue present — cover up at dusk)",
+        "Universal power adapter (Type C/F)",
+        "Rain jacket or compact umbrella (year-round showers)",
+        "Comfortable walking shoes for terraces and temple steps",
+        "Dry bag for boat days to Nusa Penida / Lembongan",
+        "Basic meds: ORS, anti-diarrhoeal, personal prescriptions"
+      ],
+      "safetyIndex": "Very safe for couples and solo travellers in tourist areas; exercise normal caution at night and secure valuables on scooters",
+      "scamsToAvoid": [
+        "Unmetered “airport taxi” offers — use Blue Bird, Grab, or pre-booked transfer",
+        "Fake “temple ticket” sellers away from official counters",
+        "Money-changers with sleight-of-hand counting — use banks or ATMs",
+        "“Today only” tour deals with hidden shopping stops",
+        "Jet-ski or water-sport operators without clear pricing upfront"
+      ],
+      "emergencyNumbers": {
+        "Police": "110",
+        "Ambulance / Medical": "118",
+        "Fire": "113",
+        "Search & Rescue (BASARNAS)": "115",
+        "Tourist Police (Bali)": "+62 361 224111",
+        "Sanglah Hospital (Denpasar)": "+62 361 227911"
+      },
+      "importantNotes": [
+        "Nyepi (Day of Silence) — airport closes and no outdoor activity; verify dates before booking",
+        "Mount Agung / Batur treks may close briefly for ceremonies or weather",
+        "IDR cash useful for temples, tips, and warungs; ATMs widely available",
+        "Travel insurance with medical evacuation recommended for scooter riders and dive trips",
+        "Respect dress codes at Uluwatu, Besakih, and Tanah Lot — shoulders and knees covered"
+      ],
+      "relatedBlogIds": [
+        "00000000-0000-4000-8000-000000000001",
+        "00000000-0000-4000-8000-000000000002"
+      ],
+      "relatedItinerarySlugs": [
+        "bali"
+      ],
+      "mapPin": {
+        "lat": -8.409518,
+        "lng": 115.188919,
+        "zoom": 10
+      },
+      "majorAttractions": [
+        {
+          "name": "Ubud & Tegallalang",
+          "desc": "Rice terraces, monkey forest, art markets, and yoga retreats — the cultural soul of Bali.",
+          "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "name": "Uluwatu Temple",
+          "desc": "Clifftop pura with Kecak dance at sunset and world-class surf below.",
+          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "name": "Tanah Lot",
+          "desc": "Iconic sea temple on a rock formation — best at sunset (tide-dependent access).",
+          "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "name": "Mount Batur Sunrise Trek",
+          "desc": "Pre-dawn hike to an active volcano crater with breakfast overlooking Lake Batur.",
+          "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "name": "Nusa Penida",
+          "desc": "Dramatic cliffs (Kelingking), crystal bays, and manta snorkel day trips from Sanur.",
+          "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "name": "Seminyak & Canggu",
+          "desc": "Beach clubs, boutique shopping, cafés, and sunset strips — Bali’s social coast.",
+          "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200"
+        }
+      ],
+      "airports": [
+        {
+          "code": "DPS",
+          "name": "Ngurah Rai International (Denpasar)"
+        }
+      ],
+      "localTransport": [
+        "Grab / Gojek (ride-hail)",
+        "Blue Bird taxi (metered)",
+        "Private chauffeur (full-day — Ternigo default)",
+        "Scooter rental (experienced riders only; IDP recommended)",
+        "Speedboat to Nusa islands (pre-booked transfers)",
+        "Inter-area hotel transfers included in packages"
+      ]
+    },
+    {
+      "slug": "europe",
+      "name": "Europe",
+      "inquiryName": "Europe",
+      "featured": true,
+      "destinationType": "International",
+      "description": "Five days across Paris and Amsterdam — a day-by-day plan with morning, afternoon, and evening activities, hand-picked hotels (with upgrade options), free time to wander, and optional experiences you can add. Your route, stays, and inclusions are spelled out clearly before you book.",
+      "thumbnailImage": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80",
+      "heroImages": [
+        "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80"
+      ],
+      "recommendedDuration": "5 Days",
+      "vibes": [],
+      "visaFree": false,
+      "visaPolicy": [],
+      "passportPolicy": []
+    },
+    {
+      "slug": "maldives",
+      "name": "Maldives",
+      "inquiryName": "Maldives",
+      "featured": false,
+      "destinationType": "International",
+      "description": "",
+      "thumbnailImage": "",
+      "recommendedDuration": "",
+      "vibes": [],
+      "visaFree": false,
+      "visaPolicy": [],
+      "passportPolicy": []
+    },
+    {
+      "slug": "singapore",
+      "name": "Singapore",
+      "inquiryName": "Singapore",
+      "featured": false,
+      "destinationType": "International",
+      "description": "",
+      "thumbnailImage": "",
+      "recommendedDuration": "",
+      "vibes": [],
+      "visaFree": false,
+      "visaPolicy": [],
+      "passportPolicy": []
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "inquiryName": "Sri Lanka",
+      "featured": false,
+      "relatedItinerarySlugs": [],
+      "destinationType": "International",
+      "description": "",
+      "thumbnailImage": "",
+      "recommendedDuration": "",
+      "vibes": [],
+      "visaFree": false,
+      "visaPolicy": [],
+      "passportPolicy": []
+    },
+    {
+      "slug": "thailand",
+      "name": "Thailand",
+      "inquiryName": "Thailand",
+      "featured": true,
+      "destinationType": "International",
+      "description": "Our showcase package: location blocks, timed day grid, leisure slots, optional add-ons, route sidebar, and trip inclusions — exactly as travelers see in booking.",
+      "thumbnailImage": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80",
+      "recommendedDuration": "Tailored 8 - 12 Days",
+      "vibes": [],
+      "visaFree": false,
+      "visaPolicy": [],
+      "passportPolicy": []
+    },
+    {
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "inquiryName": "Vietnam",
+      "featured": true,
+      "destinationType": "International",
+      "description": "",
+      "thumbnailImage": "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80",
+      "recommendedDuration": "Tailored 7 - 10 Days",
+      "vibes": [],
+      "visaFree": false,
+      "visaPolicy": [],
+      "passportPolicy": []
+    }
+  ]
+}

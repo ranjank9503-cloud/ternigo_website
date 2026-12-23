@@ -1,0 +1,258 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lifecycle map · Ternigo CRM</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.muted{color:#4B5B6E}
+.col{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #DCE3EA;border-radius:20px;padding:18px 16px}
+.num{width:30px;height:30px;border-radius:999px;background:#051C33;color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
+.own{font-size:12px;font-weight:600;color:#4B5B6E}
+.lbl{font-size: 12px;font-weight:700;letter-spacing:.08em;color:#4B5B6E;margin-top:6px}
+.st{display:flex;gap:8px;font-size:13px;line-height:18px;padding:8px 10px;border-radius:10px;background:#F8FAFC}
+.st b{font-weight:600}
+.st .k{font-size: 12px;font-weight:700;color:#0B5CAD;flex:none;min-width:22px}
+.gate{font-size:13px;line-height:18px;padding:10px 12px;border-radius:12px;background:#E3F4F2;color:#0A4F49;border:1.5px solid #0F6E66}
+.ex{font-size: 12px;line-height:17px;padding:7px 10px;border-radius:10px;background:#FDECEA;color:#8F1C13}
+.ex b{font-weight:700}
+.re{flex:1;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #DCE3EA;border-radius:16px;padding:14px 16px;font-size:14px;line-height:20px}
+.re .a{font-size:22px;line-height:20px;color:#0F6E66;font-weight:700}
+.rule{display:flex;gap:10px;font-size: 13px;line-height:19px}
+.rule b{flex:none;width:22px;height:22px;border-radius:999px;background:#E8F4FC;display:grid;place-items:center;font-size:12px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+
+/*resp-end*/
+</style>
+</helmet>
+<div style="width: 2400px; box-sizing: border-box; padding: 36px 40px 40px; display: flex; flex-direction: column; gap: 18px; background: #F8FAFC">
+  <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
+    <div>
+      <h1 class="h" style="font-size: 32px; line-height: 40px">Traveller lifecycle: first enquiry → trip → next trip</h1>
+      <p class="muted" style="margin: 4px 0 0; font-size: 15px">Seven phases. Each one has an owner, an exit gate that must be met before moving on, timers on every waiting state, and a defined path for every exception. Nothing is left open-ended.</p>
+    </div>
+    <div style="display: flex; gap: 14px; font-size: 13px; flex: none">
+      <span style="display: flex; gap: 6px; align-items: center"><span style="width: 14px; height: 14px; border-radius: 4px; background: #F8FAFC; border: 1px solid #DCE3EA"></span>Step</span>
+      <span style="display: flex; gap: 6px; align-items: center"><span style="width: 14px; height: 14px; border-radius: 4px; background: #E3F4F2; border: 1.5px solid #0F6E66"></span>Exit gate</span>
+      <span style="display: flex; gap: 6px; align-items: center"><span style="width: 14px; height: 14px; border-radius: 4px; background: #FDECEA"></span>Exception path</span>
+    </div>
+  </div>
+
+  <div style="display: flex; gap: 14px; align-items: stretch">
+    <section class="col" aria-labelledby="p1">
+      <div style="display: flex; gap: 10px; align-items: center"><span class="num">1</span><div><h2 id="p1" class="h" style="font-size: 18px">Capture</h2><span class="own">System · Lead Qualification Expert</span></div></div>
+      <span class="lbl">STEPS</span>
+      <div class="st"><span class="k">05</span><span><b>Lead arrives</b> from web form, WhatsApp, call, ads, referral, walk-in or partner</span></div>
+      <div class="st"><span class="k"></span><span><b>Duplicate check</b> on phone and email; merge into the existing Traveller</span></div>
+      <div class="st"><span class="k">A2</span><span><b>Auto-score</b> 0–100 from the lead parameters</span></div>
+      <div class="st"><span class="k">A3</span><span><b>Assignment rules</b> set the owner and start the 30-minute first-contact timer</span></div>
+      <span class="lbl">EXIT GATE</span>
+      <div class="gate">Owner assigned and first follow-up scheduled</div>
+      <span class="lbl">EXCEPTIONS</span>
+      <div class="ex"><b>Matches a Customer</b> → goes to their previous Travel Expert</div>
+      <div class="ex"><b>No rule matched</b> → Team Lead queue, alert after 30 min</div>
+      <div class="ex"><b>Spam or invalid</b> → Lost · reason “Invalid”</div>
+    </section>
+
+    <section class="col" aria-labelledby="p2">
+      <div style="display: flex; gap: 10px; align-items: center"><span class="num">2</span><div><h2 id="p2" class="h" style="font-size: 18px">Qualify</h2><span class="own">Lead Qualification Expert</span></div></div>
+      <span class="lbl">STEPS</span>
+      <div class="st"><span class="k">R3</span><span><b>Contact attempts</b>, each with a disposition and next follow-up</span></div>
+      <div class="st"><span class="k">R3</span><span><b>Fill the 6 required fields</b>; score updates live</span></div>
+      <div class="st"><span class="k">R5</span><span><b>Qualify and hand over</b> to the suggested Travel Expert with a note</span></div>
+      <span class="lbl">EXIT GATE</span>
+      <div class="gate">Qualified (50+ and all fields) · Travel Expert assigned · quote timer running (24 h)</div>
+      <span class="lbl">EXCEPTIONS</span>
+      <div class="ex"><b>5 no-answers in 14 days</b> → Lost automatically, nurture in 90 days</div>
+      <div class="ex"><b>Not interested</b> → reason required, optional nurture date</div>
+      <div class="ex"><b>Genuine but below 50</b> → manual qualify with reason, seen by Team Lead</div>
+      <div class="ex"><b>Not decided in 48 h</b> → SLA breach, Team Lead alerted</div>
+    </section>
+
+    <section class="col" aria-labelledby="p3">
+      <div style="display: flex; gap: 10px; align-items: center"><span class="num">3</span><div><h2 id="p3" class="h" style="font-size: 18px">Plan &amp; quote</h2><span class="own">Travel Expert</span></div></div>
+      <span class="lbl">STEPS</span>
+      <div class="st"><span class="k">07</span><span><b>Discovery call</b>; preferences saved on the profile</span></div>
+      <div class="st"><span class="k">Q1</span><span><b>Build options</b> A/B with cost, sell and margin</span></div>
+      <div class="st"><span class="k">Q6</span><span><b>Approval</b> if discount is above 10% or margin is below 8%</span></div>
+      <div class="st"><span class="k">Q2</span><span><b>Send v1</b> by WhatsApp and email; v1 is locked</span></div>
+      <div class="st"><span class="k">Q4</span><span><b>Change request</b> → v2; the old version is Superseded</span></div>
+      <span class="lbl">EXIT GATE</span>
+      <div class="gate">Traveller accepts one version and option on the quote page (Q3)</div>
+      <span class="lbl">EXCEPTIONS</span>
+      <div class="ex"><b>Not viewed in 48 h</b> → call task; second nudge at 96 h</div>
+      <div class="ex"><b>Validity ends</b> → Expired → “Refresh prices” makes the next version</div>
+      <div class="ex"><b>Declined</b> → reason → Lost or nurture date</div>
+      <div class="ex"><b>Approval rejected</b> → back to the draft with the Team Lead's comment</div>
+    </section>
+
+    <section class="col" aria-labelledby="p4">
+      <div style="display: flex; gap: 10px; align-items: center"><span class="num">4</span><div><h2 id="p4" class="h" style="font-size: 18px">Confirm &amp; pay</h2><span class="own">Travel Expert · verifier</span></div></div>
+      <span class="lbl">STEPS</span>
+      <div class="st"><span class="k">Q5</span><span><b>Convert to booking</b>; prices held for 48 h</span></div>
+      <div class="st"><span class="k">L2</span><span><b>Deposit link</b> (25%): UPI, card, net banking or bank transfer</span></div>
+      <div class="st"><span class="k">L2</span><span><b>Payment verified</b> → receipt sent automatically</span></div>
+      <div class="st"><span class="k">L1</span><span><b>Journey Booked</b>; Traveller becomes a Customer</span></div>
+      <span class="lbl">EXIT GATE</span>
+      <div class="gate">Deposit verified and receipt sent</div>
+      <span class="lbl">EXCEPTIONS</span>
+      <div class="ex"><b>Unpaid at 24 h</b> → reminder; <b>at 48 h</b> hold expires → re-quote</div>
+      <div class="ex"><b>Payment failed</b> → new link, same amount; logged</div>
+      <div class="ex"><b>Partial payment</b> → balance stays due; gate stays closed</div>
+      <div class="ex"><b>Bank transfer</b> → proof uploaded → verified by Team Lead within 4 h</div>
+    </section>
+
+    <section class="col" aria-labelledby="p5">
+      <div style="display: flex; gap: 10px; align-items: center"><span class="num">5</span><div><h2 id="p5" class="h" style="font-size: 18px">Prepare</h2><span class="own">Travel Expert</span></div></div>
+      <span class="lbl">STEPS</span>
+      <div class="st"><span class="k">L4</span><span><b>Book with Travel Partners</b>; record each confirmation number</span></div>
+      <div class="st"><span class="k">L3</span><span><b>Collect documents</b> per traveller: passport, PAN, photo, visa</span></div>
+      <div class="st"><span class="k">L2</span><span><b>Balance + TCS</b> due 30 days before travel; reminders at T-37 and T-32</span></div>
+      <div class="st"><span class="k">L4</span><span><b>Vouchers and travel kit</b> generated and sent</span></div>
+      <span class="lbl">EXIT GATE</span>
+      <div class="gate"><b>Ready to travel</b>: all items confirmed · documents verified · paid in full · kit sent</div>
+      <span class="lbl">EXCEPTIONS</span>
+      <div class="ex"><b>Partner can't confirm in 72 h</b> → alternative → amendment the traveller approves (L8)</div>
+      <div class="ex"><b>Document rejected or passport expiring</b> → re-request; blocks the gate</div>
+      <div class="ex"><b>Balance overdue</b> → T-21 Team Lead · T-14 cancellation by policy</div>
+      <div class="ex"><b>Visa refused</b> → cancellation by policy, insurance claim</div>
+    </section>
+
+    <section class="col" aria-labelledby="p6">
+      <div style="display: flex; gap: 10px; align-items: center"><span class="num">6</span><div><h2 id="p6" class="h" style="font-size: 18px">Travel</h2><span class="own">Travel Expert · on-call</span></div></div>
+      <span class="lbl">STEPS</span>
+      <div class="st"><span class="k">L6</span><span><b>T-3 briefing call</b>; kit re-sent</span></div>
+      <div class="st"><span class="k">L6</span><span><b>T-1 reminder</b> with emergency numbers</span></div>
+      <div class="st"><span class="k">L6</span><span><b>Departure check-in</b>, then the Journey is Travelling</span></div>
+      <div class="st"><span class="k">L6</span><span><b>Issue log</b>: every problem is a ticket with an owner</span></div>
+      <span class="lbl">EXIT GATE</span>
+      <div class="gate">Return date passed and no open issues</div>
+      <span class="lbl">EXCEPTIONS</span>
+      <div class="ex"><b>Delay or hotel problem</b> → ticket, 1 h response, partner contacted</div>
+      <div class="ex"><b>Emergency</b> → on-call Team Lead + insurer contact</div>
+      <div class="ex"><b>Trip cut short</b> → amendment and refund review (L8)</div>
+    </section>
+
+    <section class="col" aria-labelledby="p7">
+      <div style="display: flex; gap: 10px; align-items: center"><span class="num">7</span><div><h2 id="p7" class="h" style="font-size: 18px">After trip &amp; rebook</h2><span class="own">Travel Expert</span></div></div>
+      <span class="lbl">STEPS</span>
+      <div class="st"><span class="k">L7</span><span><b>Welcome back</b> the day after return</span></div>
+      <div class="st"><span class="k">L7</span><span><b>Feedback and NPS</b>; review request if NPS is 9+</span></div>
+      <div class="st"><span class="k">L7</span><span><b>Referral ask</b> and a <b>next-trip reminder</b> (occasion, season)</span></div>
+      <span class="lbl">EXIT GATE</span>
+      <div class="gate">Journey Closed · Customer → Repeat potential, or Dormant after 12 months</div>
+      <span class="lbl">EXCEPTIONS</span>
+      <div class="ex"><b>NPS 6 or below</b> → Team Lead recovery task within 24 h</div>
+      <div class="ex"><b>Refund or claim pending</b> → Journey stays open</div>
+      <div class="ex"><b>No feedback</b> → 2 reminders, then closes without it</div>
+    </section>
+  </div>
+
+  <section aria-labelledby="loops" style="display: flex; flex-direction: column; gap: 10px">
+    <h2 id="loops" class="h" style="font-size: 18px">Re-entry paths (no dead ends)</h2>
+    <div style="display: flex; gap: 14px">
+      <div class="re"><span class="a">↺</span><span><b>Customer asks for a new trip</b> → new Journey on the same record, skips qualification, goes to their previous Travel Expert → phase 3</span></div>
+      <div class="re"><span class="a">↺</span><span><b>Lost or Not interested with a nurture date</b> → re-engagement message → if they reply, back to phase 2 with full history</span></div>
+      <div class="re"><span class="a">↺</span><span><b>Cancelled</b> → refund or credit note valid 12 months → credit offered on their next quote → phase 3</span></div>
+      <div class="re"><span class="a">↺</span><span><b>Occasion reminders</b> (anniversary, birthdays, school holidays) → Repeat potential → phase 3</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="rules" style="background: #fff; border: 1px solid #DCE3EA; border-radius: 20px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px">
+    <h2 id="rules" class="h" style="font-size: 18px">Loop-closure rules, enforced by the system</h2>
+    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px 28px">
+      <div class="rule"><b>1</b><span><b style="all: unset; font-weight: 700">One owner, always.</b> Every lead, Journey, task and issue has an owner. If they leave, their work goes to the Team Lead.</span></div>
+      <div class="rule"><b>2</b><span><b style="all: unset; font-weight: 700">One next step, always.</b> No open record can be saved without a follow-up or due date.</span></div>
+      <div class="rule"><b>3</b><span><b style="all: unset; font-weight: 700">Every wait has a timer.</b> Quote, payment, document and partner waits each have a reminder and an escalation.</span></div>
+      <div class="rule"><b>4</b><span><b style="all: unset; font-weight: 700">Every exit has a reason.</b> Lost, declined, cancelled and closed all ask why.</span></div>
+      <div class="rule"><b>5</b><span><b style="all: unset; font-weight: 700">Gates, not trust.</b> No booking without a deposit; no vouchers without full payment and verified documents.</span></div>
+      <div class="rule"><b>6</b><span><b style="all: unset; font-weight: 700">Money is traceable.</b> Every payment and refund is tied to a Journey, has a receipt, and refunds need approval.</span></div>
+      <div class="rule"><b>7</b><span><b style="all: unset; font-weight: 700">One link for the traveller.</b> Quote, payments, documents, vouchers and feedback all live in the trip portal (L5).</span></div>
+      <div class="rule"><b>8</b><span><b style="all: unset; font-weight: 700">Nothing changes silently.</b> Changes after booking become amendments the traveller approves, with history.</span></div>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":2400,"height":1260}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

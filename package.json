@@ -1,0 +1,25 @@
+{
+  "name": "terningo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "db:up": "docker compose up -d db",
+    "aws:deploy": "bash scripts/aws-deploy.sh",
+    "deploy": "npm run deploy:backend && npm run deploy:frontend",
+    "deploy:backend": "npm run deploy --prefix backend",
+    "deploy:frontend": "npm run deploy --prefix frontend",
+    "deploy:api": "npm run deploy:backend",
+    "deploy:web": "npm run deploy:frontend",
+    "deploy:prod": "bash scripts/deploy-production.sh",
+    "deploy:staging": "bash scripts/deploy-staging.sh",
+    "staging:env": "bash scripts/setup-staging-vercel-env.sh",
+    "neon": "neon"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "neon": "^8.2.0"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "crons": [
+    {
+      "path": "/api/internal/crm/sla-tick",
+      "schedule": "*/10 * * * *"
+    },
+    {
+      "path": "/api/internal/crm/ops-sla-tick",
+      "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/internal/crm/on-hold-wake-up-tick",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/internal/crm/automation-tick",
+      "schedule": "*/30 * * * *"
+    }
+  ],
+  "rewrites": [{ "source": "/(.*)", "destination": "/api" }]
+}

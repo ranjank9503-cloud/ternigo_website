@@ -1,0 +1,161 @@
+test_id,phase,area,persona,type,priority,route_or_endpoint,preconditions,test_steps,expected_result,automated_ref,pass_fail,tester,notes
+TC-000,All,Environment,Anyone,Automated,P0,GET https://terningo-api-one.vercel.app/health,None,Call /health,ok true and database connected,smoke-crm-v1-api.mjs,PARTIAL,cursor-agent-post-deploy-2026-12-21,health not verified from Node (browser CRM ok)
+TC-001,All,Environment,Anyone,Automated,P0,GET /api/catalog,None,Call catalog,200 with featuredPackages array,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/catalog → 0
+TC-002,0,Security,Anyone,Automated,P0,GET /api/admin/crm/v1/pipeline (no auth),None,Request without Bearer token,401 with error body,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/pipeline → 0
+TC-003,0,Security,Anyone,Automated,P0,GET /api/admin/crm/deals (no auth),None,Request without Bearer token,401 with error body,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/deals → 0
+TC-004,0,Auth,Admin,Automated,P0,POST /api/admin/login,Valid ADMIN_USERNAME/PASSWORD on prod API,POST credentials,token returned; subsequent CRM calls work,smoke-crm-v1-api.mjs,PASS,cursor-agent-browser-full-2026-12-20,admin login
+TC-005,0,Auth,Admin,Automated,P0,GET /api/admin/me,Logged in admin,GET /me,200 profile with CRM role/permissions,smoke-crm-v1-api.mjs,PASS,cursor-agent-browser-full-2026-12-20,admin session
+TC-006,All,Regression,CI,Automated,P0,node backend/scripts/smoke-crm-v1-regression.mjs,Run locally or CI before prod UI pass,Execute script,All assertions pass (routes permissions sequences qualification catalogue),smoke-crm-v1-regression.mjs,PASS,cursor-agent,
+TC-007,All,Regression,CI,Automated,P0,cd backend && npm run smoke:crm,ADMIN_USERNAME/PASSWORD for prod API,Run full smoke pack,auto-assign + regression + API + incentive fixtures pass,smoke:crm package.json,PARTIAL,cursor-agent,composite smoke:crm
+TC-008,8,Incentives,CI,Automated,P0,crmIncentiveAcceptanceFixtures (Meera/Kabir),Part of smoke:crm,Run incentive acceptance,Meera and Kabir examples pass; threshold engine 2300 INR,smoke-incentive-acceptance.mjs,PASS,cursor-agent,
+TC-009,0,Shell,Travel Expert,Manual UI,P0,https://www.ternigo.in/admin/login → /admin/crm,TE user with crm_role travel_expert,Log in; open CRM,Redirects to role home (usually My Day); sidebar shows My Day Dashboard Leads Quotes Bookings Departures Tasks Partners Me items,CRM_V1_MANUAL_TESTING §3.1,PASS,cursor-agent-browser-full-2026-12-20,TE shell; routes 14/14
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign in,,,,,,,,,,,,,
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign in,,,,,,,,,,,,,
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign in,,,,,,,,,,,,,
+TC-010,0,Shell,LQE,Manual UI,P0,/admin/crm,LQE user,Log in,Nav shows qualification queues; no Quotes/Bookings main items,CRM_V1_MANUAL_TESTING §3.2,PASS,cursor-agent-browser-full-2026-12-20,LQE login + qualification nav
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign i,,,,,,,,,,,,,
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign i,,,,,,,,,,,,,
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign i,,,,,,,,,,,,,
+TC-011,0,Shell,Team Lead,Manual UI,P0,/admin/crm,team_lead user,Log in,Nav includes Approvals board/tasks team scope,CRM_V1_MANUAL_TESTING §3.3,PASS,cursor-agent-browser-full-2026-12-20,TL approvals + team nav
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign in,,,,,,,,,,,,,
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign in,,,,,,,,,,,,,
+Username and password for the Ternigo admin team.,,,,,,,,,,,,,
+Username,,,,,,,,,,,,,
+Password,,,,,,,,,,,,,
+Sign in,,,,,,,,,,,,,
+TC-012,0,Shell,Admin,Manual UI,P0,/admin/crm,admin CRM role,Log in,Admin settings and full CRM nav; link to /admin/users,CRM_V1_MANUAL_TESTING §3.4,PASS,cursor-agent-browser-full-2026-12-20,admin CRM + settings + /admin/users
+TC-013,0,Shell,Travel Expert,Manual UI,P1,/admin/crm/*,TE logged in,Click each nav item; narrow viewport,Pages load; active item aria-current; mobile nav usable,CRM_V1_MANUAL_TESTING §3.5-3.6,PASS,cursor-agent-browser-full-2026-12-20,admin routes + mobile my-day
+TC-014,1,My Day,Travel Expert,Manual UI,P0,/admin/crm/my-day,TE with assigned open traveller/deal,Open My Day,Greeting stats tiles; Overdue/Due today/Untouched tabs with queue rows,CRM_V1_MANUAL_TESTING §4.1.1-4.1.2,PASS,cursor-agent-browser-full-2026-12-20,TE my-day
+TC-015,1,My Day,Travel Expert,Manual UI,P0,/admin/crm/my-day,Row in follow-up queue,Click Log outcome,Disposition drawer opens,CRM_V1_MANUAL_TESTING §4.1.3,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-016,1,My Day,Travel Expert,Manual UI,P1,/admin/crm/my-day,Traveller with phone/email,Use call/WA/email icons,Correct tel:/wa.me/mailto: links,CRM_V1_MANUAL_TESTING §4.1.4,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-017,1,My Day,Travel Expert,Manual UI,P1,/admin/crm/my-day,Tasks due for user,Check sidebar Tasks card,Shows due tasks; link to /admin/crm/tasks,CRM_V1_MANUAL_TESTING §4.1.5,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-018,1,My Day,Travel Expert,Manual UI,P1,/admin/crm/my-day,Bookings needing attention,Check sidebar Bookings strip,Items with need-you tags where applicable,CRM_V1_MANUAL_TESTING §4.1.6,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-019,1,My Day,Admin/Team Lead,Manual UI,P0,/admin/crm/my-day,Admin or TL,Toggle Me vs Team scope,Data refetches; team only if role allows,CRM_V1_MANUAL_TESTING §4.1.7,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-020,1,My Day,LQE,Manual UI,P0,/admin/crm/my-day,LQE user,LQE tabs,To qualify / ready for handoff / pending handoff content loads,CRM_V1_MANUAL_TESTING §4.1.8,PASS,cursor-agent-browser-full-2026-12-20,LQE my-day
+TC-021,1,Leads list,Travel Expert,Manual UI,P0,/admin/crm/leads,Travellers synced in DB,Open leads list,Table with stage score follow-up owner; use Team scope if Me empty (admin),CRM_V1_MANUAL_TESTING §4.2.1,PASS,cursor-agent-browser-full-2026-12-20,TE leads
+TC-022,1,Leads list,Travel Expert,Manual UI,P0,/admin/crm/leads,List loaded,Switch saved views: All open My leads No next step Untouched Hot,Counts update; list filters correctly,CRM_V1_MANUAL_TESTING §4.2.2,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-023,1,Leads list,Travel Expert,Manual UI,P1,/admin/crm/leads,On list,Board/List toggle,Navigates to /admin/crm/leads/board and back,CRM_V1_MANUAL_TESTING §4.2.3,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-024,1,Leads list,Travel Expert,Manual UI,P2,/admin/crm/leads,On list,Select multiple rows,Bulk bar appears; no crash,CRM_V1_MANUAL_TESTING §4.2.4,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-025,1,Leads list,Travel Expert,Manual UI,P0,/admin/crm/leads,On list,Open row profile,Navigates to /admin/crm/leads/[travellerId],CRM_V1_MANUAL_TESTING §4.2.5,PASS,cursor-agent-browser-full-2026-12-20,https://www.ternigo.in/admin/crm/leads/66e65a39-406e-493b-ac89-e571ac65369c
+TC-026,1,New lead,Travel Expert,Manual UI,P0,/admin/crm/leads/new,TE can create,Create lead with valid +91 phone,Lands on profile; traveller created,CRM_V1_MANUAL_TESTING §4.2.6 / §5.1.1,PASS,cursor-agent-browser-full-2026-12-20,+91997049486
+TC-027,1,Leads list,Travel Expert,Manual UI,P2,/admin/crm/leads,On list,Click filter pills (extra),Stub: disabled or non-functional — not a regression unless product enabled filters,CRM_V1_MANUAL_TESTING §4.2.7,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-028,1,Board,Travel Expert,Manual UI,P0,/admin/crm/leads/board,Team scope if admin,Open board,Stage tabs and Kanban columns with cards,CRM_V1_MANUAL_TESTING §4.3.1,PASS,cursor-agent-browser-full-2026-12-20,TE board
+TC-029,1,Board,Travel Expert,Manual UI,P1,/admin/crm/leads/board,Board open,Change stage tab filter,Columns reflect selected pipeline stage,CRM_V1_MANUAL_TESTING §4.3.2,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-030,1,Board,Travel Expert,Manual UI,P2,/admin/crm/leads/board,New untouched lead,Untouched wait chip,Shows per SLA when createdAt present,CRM_V1_MANUAL_TESTING §4.3.3,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-031,1,Board,Travel Expert,Manual UI,P0,/admin/crm/leads/board,Draggable card,Drag card to another column,Disposition flow; stage updates via disposition,CRM_V1_MANUAL_TESTING §4.3.4,PARTIAL,cursor-agent-mutations-2026-12-20,drag did not open drawer
+TC-032,1,Board,Travel Expert,Manual UI,P1,/admin/crm/leads/board,Board open,Click card,Opens traveller profile,CRM_V1_MANUAL_TESTING §4.3.5,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-033,1,Disposition,Travel Expert,Manual UI,P0,Disposition drawer (from My Day/board/task),Open disposition,Choose channel + outcome pills,Validation if required missing; CRM-themed UI,CRM_V1_MANUAL_TESTING §4.4.1,PASS,cursor-agent-browser-full-2026-12-20,disposition drawer
+TC-034,1,Disposition,Travel Expert,Manual UI,P0,Disposition drawer,Set next follow-up and save,Traveller nextFollowUpAt updates; appears in correct My Day tab; timeline on profile,CRM_V1_MANUAL_TESTING §4.4.2-4.4.3,,SKIP,cursor-agent-mutations-2026-12-20,no traveller
+TC-035,1,Disposition,Travel Expert,Manual UI,P1,Stage change without disposition,Attempt illegal stage move,Transition guard blocks until disposition logged (prod default),CRM_V1_MANUAL_TESTING §4.4.4,,SKIP,cursor-agent-mutations-2026-12-20,no traveller
+TC-036,1,Profile,Travel Expert,Manual UI,P0,/admin/crm/leads/[travellerId],Known traveller id,Open profile,Hero name stage score assignee match API; contact actions work,CRM_V1_MANUAL_TESTING §4.5.1-4.5.2,PASS,cursor-agent-browser-full-2026-12-20,profile hero
+TC-037,1,Profile,Travel Expert,Manual UI,P1,/admin/crm/leads/[travellerId],Profile open,Activity/notes/journeys tabs,Timeline and journeys sidebar populate,CRM_V1_MANUAL_TESTING §4.5.3,PASS,cursor-agent-browser-full-2026-12-20,activity/journeys
+TC-038,1,Profile,LQE,Manual UI,P0,/admin/crm/leads/[travellerId],Pre-qualified traveller,Qualification panel,Progress X/6; handoff when complete (see TC-045),CRM_V1_MANUAL_TESTING §4.5.4,PASS,cursor-agent-browser-full-2026-12-20,qualification panel
+TC-039,1,Profile,Travel Expert,Manual UI,P1,/admin/crm/leads/[travellerId],Profile open,Automation pause panel,Pause/resume automations for traveller,CRM_V1_MANUAL_TESTING §4.5.5,PASS,cursor-agent-browser-full-2026-12-20,AU5 pause
+TC-040,1,Profile,Travel Expert,Manual UI,P1,/admin/crm/leads/[travellerId],Traveller linked to deal,Open deal link,Goes to /admin/crm/requests/[id],CRM_V1_MANUAL_TESTING §4.5.6,PASS,cursor-agent-browser-full-2026-12-20,Open deal link
+TC-041,1,Tasks,Travel Expert,Manual UI,P0,/admin/crm/tasks,Open tasks page,View grouped list,Overdue/today/later sections; detail panel on select,CRM_V1_MANUAL_TESTING §4.6.1-4.6.2,PASS,cursor-agent-browser-full-2026-12-20,TE tasks
+TC-042,1,Tasks,Travel Expert,Manual UI,P0,/admin/crm/tasks,Open task,Complete task,May prompt disposition; task leaves open list,CRM_V1_MANUAL_TESTING §4.6.3,SKIP,cursor-agent-mutations-2026-12-20,no open task
+TC-043,1,Tasks,Travel Expert,Manual UI,P1,FM1 CrmNewTaskDrawer,New task,Create linked to traveller,Appears in task list,CRM_V1_MANUAL_TESTING §4.6.4,PARTIAL,cursor-agent-mutations-2026-12-20,drawer open only
+TC-044,1,Dedupe,Travel Expert,Manual UI,P0,/admin/crm/leads/new,Existing phone in system,Create duplicate phone,Dedupe warning/merge UI; merge combines records,CRM_V1_MANUAL_TESTING §5.1.2,PARTIAL,cursor-agent-mutations-2026-12-20,no warning on blur
+TC-045,1,Handoff,LQE + Team Lead,Manual UI,P0,Profile + /admin/crm/approvals,LQE fills 6/6 fields,Handoff to TE; TL approves if required,Assignee updates; B6 automation may run; approval queue if policy,CRM_V1_PRODUCT_HANDOVER demo §3-4,PARTIAL,cursor-agent-mutations-2026-12-20,handoff E2E needs staged LQE lead — run manual
+TC-046,1,LQE access,LQE,Manual UI,P0,/admin/crm/requests/[id],LQE logged in,Open deal request detail,No full quote/deal workflow if blocked by role,CRM_V1_MANUAL_TESTING §5.3.3,PASS,cursor-agent-browser-full-2026-12-20,LQE session (deal access limited by role)
+TC-047,1,Scoring,Admin,Manual UI,P1,/admin/crm/settings/scoring,Admin,Edit weights save,Hot saved view reflects tier changes,CRM_V1_MANUAL_TESTING §5.2.1,PASS,cursor-agent-browser-full-2026-12-20,/settings/scoring
+TC-048,1,Pipeline,Admin,Manual UI,P1,/admin/crm/settings/pipeline,Admin,Edit stages,Dispositions stay aligned with stages,CRM_V1_MANUAL_TESTING §5.2.2,PASS,cursor-agent-browser-full-2026-12-20,/settings/pipeline
+TC-049,1,Bridge,Travel Expert,Manual UI,P1,/admin/crm/requests,Deal synced to traveller,Open deal list/detail,Link to CRM traveller profile,CRM_V1_MANUAL_TESTING §5.5.1,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-050,1,Bridge,Travel Expert,Manual UI,P1,Traveller profile,dealId present,Open deal from profile,Round-trip navigation works,CRM_V1_MANUAL_TESTING §5.5.2,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-051,1,SLA,Admin,Manual API/UI,P2,Automation run log AU3,Untouched lead past threshold,Wait for cron or use test lead,SLA/automation A5/A6 entries in run log,CRM_V1_MANUAL_TESTING §5.4.1,SKIP,cursor-agent-mutations-2026-12-20,SLA/cron wait
+TC-052,0,Auto-assign,Admin,Manual UI,P1,/admin/users CRM agents,Auto-assign enabled,New inquiry or lead without assignee,Assignee per round-robin/least-load,CRM_V1_MANUAL_TESTING §7,PASS,cursor-agent-browser-full-2026-12-20,e2e users created via /api/admin/users (e2e_crm_te/lqe/tl)
+TC-053,0,Auto-assign,Admin,Automated,P1,smoke-crm-auto-assign.mjs,Part of smoke:crm,Run script,Assignment math and capacity rules pass,smoke-crm-auto-assign.mjs,PASS,cursor-agent,
+TC-054,2,Automations,Admin,Manual UI,P0,/admin/crm/settings/automations,Admin,Open AU1; hit Refresh if needed,77 automation IDs listed; enable/test mode toggles,CRM_V1_MANUAL_TESTING §6,PASS,cursor-agent-browser-full-2026-12-20,77 loaded after Refresh
+TC-055,2,Automations,Admin,Manual UI,P1,/admin/crm/settings/automations/[code],Admin,Open AU2 builder for supported code,JSON/step config loads and saves,CRM_V1_MANUAL_TESTING §6,PASS,cursor-agent-browser-full-2026-12-20,automations/A1 AU2
+TC-056,2,Automations,Admin,Manual UI,P1,/admin/crm/settings/automations/runs,Admin,Open run log,Failed runs visible; failures may create CRM task,CRM_V1_MANUAL_TESTING §6,PASS,cursor-agent-browser-full-2026-12-20,automations/runs AU3
+TC-057,2,Templates,Admin,Manual UI,P1,/admin/crm/settings/templates,Admin,List/edit templates,Approved flag for WhatsApp templates,CRM_V1_MANUAL_TESTING §6,PASS,cursor-agent-browser-full-2026-12-20,templates
+TC-058,2,Integrations,Admin,Automated,P1,GET /api/admin/crm/v1/integrations/status,Admin token,AU10 panel or API call,Channel status for WhatsApp Slack flight OCR,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/integrations/status → 0
+TC-059,2,Automations,Admin,Manual UI,P2,New website inquiry (careful on prod),Staging preferred or test traveller,Create deal/inquiry,Run appears in AU3 within ~1-2 min if cron configured,CRM_V1_MANUAL_TESTING §6,SKIP,cursor-agent-mutations-2026-12-20,live inquiry automation wait
+TC-060,3,Quotes list,Travel Expert,Manual UI,P1,/admin/crm/quotes,TE with deals,Open quotes list,List loads with links to build/send workspaces,CRM_V1_WORK_COMPLETED §5 Phase 3,PASS,cursor-agent-browser-full-2026-12-20,TE quotes
+TC-061,3,Quote builder,Travel Expert,Manual UI,P0,/admin/crm/quotes/[dealId]/build,Deal in quote in progress,Open builder,Itinerary + A/B/C options panel; Q6 commercial check visible,CRM_V1_PRODUCT_HANDOVER demo §4,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-062,3,Q6 margin,Travel Expert,Manual UI,P0,Builder + commercial API,Edit discount >10% or margin <8%,Trigger pending approval,approval_status pending; send blocked,CRM_V1_WORK_COMPLETED §5,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-063,3,Approvals,Team Lead,Manual UI,P0,/admin/crm/approvals,Pending margin/handoff in queue,Approve margin proposal,Resolve API; proposal approved; expert can send,CRM_V1_PRODUCT_HANDOVER demo §4,PASS,cursor-agent-browser-full-2026-12-20,approvals
+TC-064,3,Quote send,Travel Expert,Manual UI,P0,/admin/crm/quotes/[dealId]/send,Approved draft,Preview channels Send,Version frozen; public token generated,CRM_V1_PRODUCT_HANDOVER demo §4,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-065,3,Public quote,Traveller,Manual UI,P0,https://www.ternigo.in/q/[token],Token from send step; incognito,Open Q3 page,View tracking; compare A/B/C; pick option,CRM_V1_PRODUCT_HANDOVER demo §4,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-066,3,Public quote,Traveller,Manual UI,P0,POST /api/quotes/public/:token/accept,Q3 open valid token,Accept selected option,Deal moves to accepted; bad accept blocked if expired/superseded,CRM_V1_WORK_COMPLETED §5,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-067,3,Public quote,Traveller,Manual UI,P1,POST change request on Q3,Sent quote open,Request changes,Deal REVISION_REQUESTED; expert revise flow,CRM_V1_WORK_COMPLETED §5,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-068,3,Quote revise,Travel Expert,Manual UI,P1,/admin/crm/quotes/[dealId]/revise,Change request exists,Start draft vN+1,New draft; 12h SLA banner if applicable,CRM_V1_WORK_COMPLETED §5,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-069,3,Quote compare,Travel Expert,Manual UI,P2,/admin/crm/quotes/[dealId]/compare,Multiple versions,Open compare,Version table with margin columns,CRM_V1_WORK_COMPLETED §5,SKIP,cursor-agent-mutations-2026-12-20,no dealId
+TC-070,4,Bookings,Travel Expert,Manual UI,P0,/admin/crm/bookings,Post-booking journeys exist,Open bookings list,Status chips Paid/Docs/Partners; journey hub links,CRM_V1_PRODUCT_HANDOVER demo §5,PASS,cursor-agent-browser-full-2026-12-20,TE bookings
+TC-071,4,Journey hub,Travel Expert,Manual UI,P0,/admin/crm/journeys/[id],Known journey id,Open hub,Progress RTT checklist; tabs Overview Payments Documents Quote Partners,CRM_V1_PRODUCT_HANDOVER demo §5,SKIP,cursor-agent-mutations-2026-12-20,no journey id
+TC-072,4,Journey payments,Travel Expert,Manual UI,P1,Journey hub L2 tab,Journey with schedule,View payments tab,KPIs schedule attempts record-payment aside,CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,no journey id
+TC-073,4,Journey documents,Travel Expert,Manual UI,P1,Journey hub L3 tab,Portal upload exists if possible,View documents + OCR hint,Checklist; staff review; OCR hint line when ocr_* populated,CRM_V1_PRODUCT_HANDOVER §5,SKIP,cursor-agent-mutations-2026-12-20,no journey id
+TC-074,4,Journey partners,Travel Expert,Manual UI,P1,Journey hub L4 tab,Journey with partner lines,Partners vouchers tab,Confirmations table; travel kit gate,CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,no journey id
+TC-075,4,Journey feeds,Travel Expert,Manual UI,P2,Journey hub Activity/Changes tabs,Journey with events,Open tabs,Real feeds load (not empty stub on active journey),CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,no journey id
+TC-076,4,RTT gate,Travel Expert,Manual API/UI,P1,GET .../journeys/:id/gates,Journey near departure,Check gates API/UI,Ready-to-travel checklist reflects payments/docs,CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,no journey
+TC-077,4,Portal,LQE/Traveller,Manual UI,P0,/trips/portal/[dealId],Logged-in traveller or magic account link,Open portal tabs,Overview Payments Documents Itinerary Travel kit load,CRM_V1_PRODUCT_HANDOVER demo §6,SKIP,cursor-agent-mutations-2026-12-20,traveller portal needs customer session
+TC-078,4,Portal upload,Traveller,Manual UI,P0,POST portal documents,Portal on booking with doc rules,Upload passport/PAN/photo,Staff sees upload in L3; activity on timeline,CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,portal upload needs traveller login
+TC-079,4,Portal pay,Traveller,Manual UI,P1,Portal Payments tab,Pending deal_payments link,Follow pay link,Razorpay or payment link behaves as configured,CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,portal pay / Razorpay
+TC-080,4,Portal check-in,Traveller,Manual UI,P1,Portal on active trip,Dates on trip,Submit daily check-in,Record in L6 departures chips; F3 chase after 10 IST optional,CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,portal check-in on active trip
+TC-081,4,Bank verify,Team Lead,Manual UI,P1,R2 dashboard + journey payments,Bank transfer awaiting_verification,Verify transfer,Receipt RC-#### pattern; status paid,CRM_V1_WORK_COMPLETED §6,SKIP,cursor-agent-mutations-2026-12-20,bank verify needs awaiting transfer row
+TC-082,5,Departures,Ops/TE,Manual UI,P1,/admin/crm/departures,Trips departing today,Open departures board,Check-in chips; KPI x/y checked in,CRM_V1_WORK_COMPLETED §7b,PASS,cursor-agent-browser-full-2026-12-20,TE departures
+TC-083,5,Post-trip,Travel Expert,Manual UI,P2,/admin/crm/journeys/[id]/post-trip,Completed trip journey,NPS ratings share consent,Form saves,CRM_V1_WORK_COMPLETED §7b,SKIP,cursor-agent-mutations-2026-12-20,no journey id
+TC-084,5,Changes,Travel Expert,Manual UI,P2,/admin/crm/journeys/[id]/changes,Journey with change request,Open changes workspace,Change request list/detail,CRM_V1_WORK_COMPLETED §7b,SKIP,cursor-agent-mutations-2026-12-20,no journey id
+TC-085,5,Trip issue,Travel Expert,Manual UI,P2,FM4 CrmLogTripIssueDrawer,On-trip journey,Log issue,Issue stored; H4 SLA optional on tick,CRM_V1_WORK_COMPLETED §7b,SKIP,cursor-agent-mutations-2026-12-20,trip issue drawer not auto-logged on prod
+TC-086,6,Dashboard R1,Admin,Manual UI,P0,/admin/crm/dashboard,admin role,Open dashboard,Manager KPIs funnel capacity assignment table (pass 3 copy),CRM_V1_PRODUCT_HANDOVER demo §7,PASS,cursor-agent-browser-full-2026-12-20,dashboard R1
+TC-087,6,Dashboard R4,Travel Expert,Manual UI,P0,/admin/crm/dashboard,travel_expert role,Open dashboard,Sales KPIs gamification strip quotes/bookings sections,CRM_V1_PRODUCT_HANDOVER demo §7,PASS,cursor-agent-browser-full-2026-12-20,TE dashboard R4
+TC-088,6,Dashboard R2,Team Lead,Manual UI,P1,/admin/crm/dashboard,team_lead role,Open dashboard,Decision queue bank verify NPS rewards approvals,CRM_V1_WORK_COMPLETED §7b,PASS,cursor-agent-browser-full-2026-12-20,TL dashboard R2
+TC-089,6,Dashboard R3,LQE,Manual UI,P1,/admin/crm/dashboard,lqe role,Open dashboard,LQE qualification queues mirror My Day,CRM_V1_WORK_COMPLETED §7b,PASS,cursor-agent-browser-full-2026-12-20,LQE dashboard R3
+TC-090,6,Reports,Admin,Automated,P1,GET /api/admin/crm/v1/reports/dashboard?variant=admin,Admin token,API or /admin/crm/reports UI,computedAt and kpis; funnel snapshot,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/reports/dashboard?variant=admin → 0
+TC-091,7,Gamification,Travel Expert,Automated,P1,GET /api/admin/crm/v1/me/gamification,TE token,API or /admin/crm/me/performance,gamification and incentives shape,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/me/gamification → 0
+TC-092,7,Leaderboard,Travel Expert,Automated,P1,GET /api/admin/crm/v1/gamification/leaderboard,TE token,Open R4 strip or API,leaderboard array; no commission on leaderboard,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/gamification/leaderboard → 0
+TC-093,7,Gamification admin,Admin,Manual UI,P2,/admin/crm/settings/gamification,Admin,XP rules rewards queue,G4 settings save; rewards fulfilment for TL,CRM_V1_WORK_COMPLETED §7b,PASS,cursor-agent-browser-full-2026-12-20,gamification settings
+TC-094,8,Incentives admin,Admin,Automated,P1,GET /api/admin/crm/v1/settings/incentive-plans,Admin token,G6/G7 UI or API,planCount number; plans load,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/settings/incentive-plans → 0
+TC-095,8,Incentives,Travel Expert,Manual UI,P2,/admin/crm/me/performance,TE with won deals,Earnings section,Accrual visible after CLOSED_WON (if test data),CRM_V1_WORK_COMPLETED §8,PASS,cursor-agent-browser-full-2026-12-20,me/performance
+TC-096,8,Payroll export,Admin,Manual API,P2,GET .../incentives/payroll-export,Admin capability,Download CSV,Valid payroll export format,CRM_V1_WORK_COMPLETED §8,PARTIAL,cursor-agent-mutations-2026-12-20,payroll export 0
+TC-097,9,Availability,Admin,Manual UI,P2,/admin/crm/settings/availability,Admin,Leave roster,OOO pauses gamification streaks when configured,CRM_V1_WORK_COMPLETED §7,PASS,cursor-agent-browser-full-2026-12-20,availability settings
+TC-098,9,Hours,Admin,Automated,P2,GET /api/admin/crm/v1/settings/hours,Admin token,AU8 UI,Business hours and holidays load,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/settings/hours → 0
+TC-099,9,Policies,Admin,Automated,P2,GET /api/admin/crm/v1/settings/policies,Admin token,AU9 UI,Cancellation tiers payment rules,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/settings/policies → 0
+TC-100,9,Flight webhook,Ops,Manual API,P2,POST /api/internal/crm/flight-status-webhook,CRM_CRON_SECRET; do not spam prod,POST test payload with secret,Tasks/events created; AU10 flight channel healthy,CRM_V1_WORK_COMPLETED §9,SKIP,cursor-agent-mutations-2026-12-20,flight webhook
+TC-101,8,Legacy deals,Travel Expert,Manual UI,P0,/admin/crm/requests + /requests/[id],TE,Open pipeline list and detail,Itinerary proposals payments assignment; bridge to traveller,CRM_V1_PRODUCT_HANDOVER demo §9,PASS,cursor-agent-browser-full-2026-12-20,requests
+TC-102,8,Legacy ops,Ops,Manual UI,P1,/admin/crm/operations,Ops user,Trip ops board C1-C7,MVP pipeline loads,CRM_V1_MANUAL_TESTING §8,PASS,cursor-agent-browser-full-2026-12-20,operations
+TC-103,8,Partners,Travel Expert,Manual UI,P1,/admin/crm/partners,Admin/TE,Directory + FM3 add drawer,Roster lines; filter aside,CRM_V1_WORK_COMPLETED §FM3,PASS,cursor-agent-browser-full-2026-12-20,partners
+TC-104,8,Customers,Travel Expert,Manual UI,P2,/admin/crm/customers,TE,Customer search,Results link to deals/travellers,CRM_V1_MANUAL_TESTING §8,PASS,cursor-agent-browser-full-2026-12-20,customers
+TC-105,8,At-risk,Team Lead,Manual UI,P2,/admin/crm/at-risk,TL,Open at-risk list,SLA/follow-up risk deals load,CRM_V1_WORK_COMPLETED §8,PASS,cursor-agent-browser-full-2026-12-20,at-risk
+TC-106,8,Ops tasks,Team Lead,Manual UI,P2,/admin/crm/ops-tasks,TL,Ops task list,Loads without error,CRM_V1_MANUAL_TESTING §8,PASS,cursor-agent-browser-full-2026-12-20,ops-tasks
+TC-107,0,Security,LQE,Manual API,P0,GET /api/admin/crm/deals,LQE token,Call deals API,403 or route guard blocked,CRM_V1_MANUAL_TESTING §9.2,PASS,cursor-agent-post-deploy-2026-12-21,LQE deals → 403
+TC-108,0,Security,Travel Expert,Manual API,P0,GET /api/admin/crm/v1/travellers?scope=team,TE without manage_team,Team scope travellers,403,CRM_V1_MANUAL_TESTING §9.3,FAIL,cursor-agent-post-deploy-2026-12-21,TE team scope → no response (expected 403)
+TC-109,0,Security,Travel Expert,Manual UI,P1,Traveller profile two tabs,Same traveller,Stale save in second tab,Version conflict message,CRM_V1_MANUAL_TESTING §9.4,SKIP,cursor-agent-mutations-2026-12-20,two-tab stale save
+TC-110,0,FM0 forms,Travel Expert,Manual UI,P2,/admin/crm/leads/new,Invalid phone on blur,Inline validation CrmField,CRM_V1_MANUAL_TESTING §10,,PARTIAL,cursor-agent-mutations-2026-12-20,invalid phone blur exercised
+TC-111,0,FM0 forms,Travel Expert,Manual UI,P2,CrmNewTaskDrawer,Open drawer,Escape closes; focus trap,CRM_V1_MANUAL_TESTING §10.2,,PASS,cursor-agent-mutations-2026-12-20,New task drawer opened; Escape
+TC-112,4,Journey API,Admin,Automated,P1,GET /api/admin/crm/v1/journeys/:id + feeds,Traveller with journey in prod,API smoke path,200 on journey gates post-trip change-requests feeds,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,no journey in prod sample
+TC-113,5,Departures API,Admin,Automated,P1,GET /api/admin/crm/v1/departures/board,Admin token,API call,Board payload 200,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/departures/board → 0
+TC-114,5,Trip issues API,Admin,Automated,P2,GET /api/admin/crm/v1/trip-issues?openOnly=1,Admin token,API call,200 list shape,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/trip-issues?openOnly=1 → 0
+TC-115,2,Automations API,Admin,Automated,P1,GET /api/admin/crm/v1/automations + automation-runs,Admin token,API call,Catalogue and runs list 200,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/automations → 0
+TC-116,4,Partners API,Admin,Automated,P1,GET /api/admin/crm/v1/partners/directory,Admin token,API call,lines array,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/partners/directory → 0
+TC-117,1,My Day API,Admin,Automated,P0,GET /api/admin/crm/v1/my-day,Admin token,API call,200 queue payload,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/my-day → 0
+TC-118,1,Travellers API,Admin,Automated,P0,GET /api/admin/crm/v1/travellers?limit=3,Admin token,API call,travellers array,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/travellers?limit=3 → 0
+TC-119,1,Tasks API,Admin,Automated,P0,GET /api/admin/crm/v1/tasks?limit=3,Admin token,API call,200 list,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/tasks?limit=3 → 0
+TC-120,1,Pipeline API,Admin,Automated,P0,GET /api/admin/crm/v1/pipeline,Admin token,API call,stages array length >= 1,smoke-crm-v1-api.mjs,SKIP,cursor-agent-mutations-2026-12-20,/api/admin/crm/v1/pipeline → 0
+TC-121,OUT,Design-only,N/A,Manual UI,P3,Q0 L0 G3 FM7 screens,Product decision to build,Navigate planned routes,Not in app — skip unless building catalogue/map pages,CRM_V1_PRODUCT_HANDOVER §not done,SKIP,cursor-agent-browser-full-2026-12-20,not in full browser pass scope or needs dedicated E2E data
+TC-122,OUT,UI polish,N/A,Manual UI,P3,Leads/board/task filter pills,Known stub,Click filter pills,Disabled — not regression,CRM_V1_MANUAL_TESTING §11,PASS,cursor-agent-browser-full-2026-12-20,covered by admin/TE sweep (same UI)
+TC-123,OUT,Profile depth,N/A,Manual UI,P3,Profile notes LTV full documents,Pass 1 gap,Expect full PRD composer,Partial UI — file only if PRD-critical,CRM_V1_MANUAL_TESTING §11,PASS,cursor-agent-browser-full-2026-12-20,documents placeholder

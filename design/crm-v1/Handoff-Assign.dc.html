@@ -1,0 +1,204 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assign to Travel Expert · Ternigo CRM</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-over{background:#FDECEA;color:#B42318}.c-today{background:#FFF4E0;color:#8A5300}.c-up{background:#E8F4FC;color:#051C33}.c-ok{background:#E3F4F2;color:#0F6E66}
+.av{width:40px;height:40px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:13px;flex:none;background:#E8F4FC;color:#051C33}
+.muted{color:#4B5B6E}
+.step{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid #DCE3EA;flex:1 1 150px;font-size:13px;line-height:18px}
+.step b{font-size:14px}
+.arrow{align-self:center;color:#7A8899;font-weight:700}
+.opt{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1.5px solid #DCE3EA;border-radius:16px;cursor:pointer}
+.opt.on{border-color:#051C33;background:#F8FAFC;box-shadow:inset 0 0 0 1px #051C33}
+.opt input{margin-top:10px;width:18px;height:18px;accent-color:#051C33}
+.bar{height:6px;border-radius:999px;background:#E8F4FC;overflow:hidden;width:120px}.bar>span{display:block;height:100%;background:#0F6E66}
+.why{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.lbl{font-size:14px;font-weight:600}
+textarea,select{font:inherit;font-size:15px;border:1.5px solid #7A8899;border-radius:12px;padding:10px 12px;color:#051C33;background:#fff;box-sizing:border-box;width:100%}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+
+/*resp-end*/
+</style>
+</helmet>
+<div style="min-height: 100vh; display: flex; flex-direction: column; gap: 24px; padding: 32px 40px; box-sizing: border-box; background: rgba(5,28,51,.55)">
+
+  <section aria-labelledby="flowh" style="background: #F8FAFC; border-radius: 20px; padding: 18px 20px">
+    <h2 id="flowh" class="h" style="font-size: 16px; line-height: 22px; margin-bottom: 12px">How a lead reaches a Travel Expert</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px">
+      <div class="step"><b>1 · Lead arrives</b><span class="muted">Scored on entry from the lead parameters</span></div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="step" style="border-color: #8A5300"><b>2 · Score below 50</b><span class="muted">Pre-qualified → Lead Qualification Expert (round robin)</span></div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="step"><b>3 · Qualified</b><span class="muted">Score 50+ and all required fields, or manual with a reason</span></div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="step"><b>4 · Assignment rule</b><span class="muted">Repeat → previous expert; else destination + workload</span></div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <div class="step" style="border-color: #0F6E66"><b>5 · Travel Expert</b><span class="muted">Quote due within 24 h (SLA)</span></div>
+    </div>
+    <p class="muted" style="font-size: 13px; margin: 10px 0 0">Leads scoring 50+ on arrival skip step 2 and go straight to step 4. Rules are set in Admin settings → Assignment rules.</p>
+  </section>
+
+  <div role="dialog" aria-modal="true" aria-labelledby="dlg" class="card" style="align-self: center; width: 100%; max-width: 760px; padding: 28px; display: flex; flex-direction: column; gap: 20px; box-sizing: border-box">
+    <div style="display: flex; justify-content: space-between; gap: 16px; align-items: flex-start">
+      <div>
+        <h1 id="dlg" class="h" style="font-size: 24px; line-height: 32px">Hand over to a Travel Expert</h1>
+        <p class="muted" style="margin: 4px 0 0">Sneha Kulkarni · Thailand · May · 2A 2C · ₹75k–1L pp</p>
+      </div>
+      <button type="button" aria-label="Close" style="border: 0; background: transparent; color: #4B5B6E; padding: 6px; cursor: pointer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+
+    <div class="tt-notice tt-notice-info" role="status" style="max-width: none; display: flex; gap: 10px; align-items: center">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      <span><b>Qualified · score 62.</b> Stage changes from Pre-qualified to Qualified, status Discovery. Disposition: Connected → Interested.</span>
+    </div>
+
+    <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+      <legend class="lbl" style="margin-bottom: 10px">Travel Expert</legend>
+      <label class="opt on">
+        <input type="radio" name="te" checked>
+        <span class="av">MI</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+          <span style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap"><b>Meera Iyer</b><span class="chip c-ok">✓ Suggested by rule 3</span></span>
+          <span class="muted" style="font-size: 14px">Bali, Thailand, Vietnam · win rate 34%</span>
+          <span class="why"><span class="chip c-up">Destination match</span><span class="chip c-up">Lowest load in team</span><span class="chip c-up">Speaks Marathi</span></span>
+        </span>
+        <span style="display: flex; flex-direction: column; gap: 6px; align-items: flex-end; font-size: 13px"><span class="bar" aria-hidden="true"><span style="width: 72%"></span></span><span class="muted">18 / 25 leads</span></span>
+      </label>
+      <label class="opt">
+        <input type="radio" name="te">
+        <span class="av">AD</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+          <b>Arjun Desai</b>
+          <span class="muted" style="font-size: 14px">Thailand, Sri Lanka · win rate 29%</span>
+          <span class="why"><span class="chip c-up">Destination match</span></span>
+        </span>
+        <span style="display: flex; flex-direction: column; gap: 6px; align-items: flex-end; font-size: 13px"><span class="bar" aria-hidden="true"><span style="width: 88%; background: #8A5300"></span></span><span class="muted">22 / 25 leads</span></span>
+      </label>
+      <label class="opt" style="opacity: .75">
+        <input type="radio" name="te" disabled>
+        <span class="av">TS</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px">
+          <b>Tanvi Shah</b>
+          <span class="muted" style="font-size: 14px">Thailand, Maldives</span>
+          <span class="why"><span class="chip c-over">⛔ At capacity · 25 / 25</span></span>
+        </span>
+      </label>
+      <a href="Admin-Users.dc.html" style="font-size: 14px; font-weight: 600">Pick someone else from all Travel Experts</a>
+    </fieldset>
+
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <label class="lbl" for="hn">Handover note <span class="muted" style="font-weight: 400">(shown on the expert's dashboard)</span></label>
+      <textarea id="hn" rows="2">Kid-friendly hotels in Phuket and Krabi. Prefers WhatsApp after 6 pm.</textarea>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <label class="lbl" for="fu">First follow-up for the expert</label>
+        <select id="fu"><option>Call · tomorrow 11:00</option></select>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <span class="lbl">Quote SLA</span>
+        <span class="chip c-today" style="align-self: flex-start; height: 44px; padding: 0 14px; font-size: 14px">◷ Quote due by 4 Dec 11:20</span>
+      </div>
+    </div>
+
+    <p class="muted" style="font-size: 13px; margin: 0">Choosing someone other than the suggestion is allowed. It's logged as a manual assignment and shown to the Team Lead.</p>
+
+    <div style="display: flex; justify-content: flex-end; gap: 12px; flex-wrap: wrap">
+      <x-import component-from-global-scope="Ternigo.Button" variant="quiet">Keep in qualification</x-import>
+      <x-import component-from-global-scope="Ternigo.Button" variant="primary">Assign to Meera &amp; notify</x-import>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1260}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

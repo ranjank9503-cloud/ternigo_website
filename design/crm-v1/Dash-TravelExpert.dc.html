@@ -1,0 +1,199 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Travel Expert dashboard · Ternigo CRM</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav{display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:12px;color:#4B5B6E;text-decoration:none;font-weight:500;font-size:15px}
+.nav:hover{background:#E8F4FC;color:#051C33}.nav.on{background:#E8F4FC;color:#051C33;font-weight:600}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-over{background:#FDECEA;color:#B42318}.c-today{background:#FFF4E0;color:#8A5300}.c-up{background:#E8F4FC;color:#051C33}.c-ok{background:#E3F4F2;color:#0F6E66}.c-navy{background:#051C33;color:#fff}
+.av{width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:#E8F4FC;color:#051C33}
+.muted{color:#4B5B6E}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.kpi{padding:18px 20px;display:flex;flex-direction:column;gap:4px}.kpi b{font-size:28px;line-height:34px}.kpi>span{font-size:13px}
+th{font-size:13px;font-weight:600;color:#4B5B6E;text-align:left;padding:10px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap}
+td{font-size:14px;padding:12px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap;font-variant-numeric:tabular-nums}
+.lk{font-weight:600;font-size:14px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+table:has(th:nth-child(6)) td:nth-child(5){white-space:normal;min-width:180px}
+/*resp-end*/
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #F8FAFC">
+
+<nav aria-label="Main" style="flex: 1 1 240px; max-width: 100%; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #DCE3EA; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+  <img src="./assets/b1fbdd7870b688f3be20b34adaf17ea3.png" alt="Ternigo Trips" style="width: 150px; height: auto; margin: 0 12px 24px">
+      <a class="nav" href="Main.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>My Day</a>
+  <a class="nav on" href="Dash-TravelExpert.dc.html" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a>
+  <a class="nav" href="Leads-list.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>My leads</a>
+  <a class="nav" href="Quote-builder.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Quotes</a>
+  <a class="nav" href="Booking-payments.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>Bookings</a>
+  <a class="nav" href="Departures.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Departures</a>
+  <a class="nav" href="Tasks.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Tasks</a>
+  <a class="nav" href="Partners.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>Travel Partners</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 6px">ME</div>
+  <a class="nav" href="TE-Performance.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>My performance</a>
+  <a class="nav" href="My-Availability.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>My availability</a>
+  <div style="margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 12px; border-top: 1px solid #DCE3EA">
+    <span class="av" style="width: 40px; height: 40px;">MI</span>
+    <div style="font-size: 14px; line-height: 20px"><div style="font-weight: 600">Meera Iyer</div><div class="muted">Travel Expert</div><a href="My-Availability.dc.html" style="font-size: 13px; font-weight: 600; color: #0F6E66; text-decoration: none">● Available · change</a></div>
+  </div>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 14px 32px; background: #FFFFFF; border-bottom: 1px solid #DCE3EA">
+    <label style="flex: 1 1 320px; max-width: 520px; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border: 1.5px solid #7A8899; border-radius: 999px; background: #F8FAFC; color: #4B5B6E">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="sr">Search</span>
+      <input type="search" placeholder="Search travellers, phone, Journey or quote ID" style="border: 0; background: transparent; font: inherit; font-size: 15px; flex: 1; min-width: 0; color: #051C33; outline: none">
+    </label>
+    <div style="margin-left: auto; display: flex; align-items: center; gap: 12px"><button class="ib" aria-label="Notifications, 4 new"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></button><x-import component-from-global-scope="Ternigo.Button" variant="quiet">+ New lead</x-import></div>
+  </header>
+
+  <main style="padding: 28px 32px 40px; display: flex; flex-direction: column; gap: 20px; max-width: 1240px; box-sizing: border-box; width: 100%">
+    <div>
+      <div style="display: flex; gap: 10px; align-items: center"><h1 class="h" style="font-size: 28px; line-height: 36px">My sales dashboard</h1><span class="chip c-up">Travel Expert view</span></div>
+      <p class="muted" style="margin: 4px 0 0">Qualified leads and quotes · Bali, Thailand, Vietnam</p>
+    </div>
+    <!--gami-strip--><a href="TE-Performance.dc.html" class="card" style="display: flex; align-items: center; gap: 22px; padding: 12px 18px; text-decoration: none; color: #051C33; flex-wrap: wrap"><span style="width: 40px; height: 40px; border-radius: 12px; background: #FFC24B; display: grid; place-items: center"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 22px; height: 22px"><circle cx="12" cy="15" r="6"/><path d="M8.2 9.8 5 2h4l3 6 3-6h4l-3.2 7.8"/><path d="m12 12.5.9 1.8 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z"/></svg></span><span style="display: flex; flex-direction: column; gap: 4px; min-width: 180px"><b style="font-size: 14px">Level 3 · Voyager · 80%</b><span style="display: block; height: 6px; border-radius: 999px; background: #E8F4FC; overflow: hidden"><span style="display: block; height: 100%; width: 80%; background: #051C33"></span></span></span><span style="display: inline-flex; gap: 8px; align-items: center; font-size: 14px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; color: #6B4200"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg><b>+640 XP</b>&nbsp;this week</span><span style="display: inline-flex; gap: 8px; align-items: center; font-size: 14px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; color: #4B5B6E"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.7V17c0 .6-.5 1-1 1.2C7.9 18.8 7 20.2 7 22M14 14.7V17c0 .6.5 1 1 1.2 1.1.6 2 2 2 3.8M18 2H6v7a6 6 0 0 0 12 0z"/></svg>#2 of 10</span><span style="display: inline-flex; gap: 8px; align-items: center; font-size: 14px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; color: #0F6E66"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>Missions 1 of 3</span><span style="display: inline-flex; gap: 8px; align-items: center; font-size: 14px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px; color: #8A5300"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3.3.4 1.4 1.2 2.4 2.5 2.8z"/></svg>12-day quote streak</span><span style="margin-left: auto; font-weight: 600; color: #0B5CAD; font-size: 14px">My performance →</span></a><!--/gami-strip-->
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px">
+      <div class="card kpi"><span class="muted" style="font-weight: 600">New from qualification</span><b>3</b><span class="muted">today</span></div>
+      <div class="card kpi"><span style="font-weight: 600; color: #8A5300">Quotes to send</span><b>2</b><span class="muted">within 24 h of handover</span></div>
+      <div class="card kpi" style="border-color: #B42318"><span style="font-weight: 600; color: #B42318">Changes requested</span><b>1</b><span class="muted">Aarav Mehta · Bali</span></div>
+      <div class="card kpi"><span class="muted" style="font-weight: 600">Awaiting reply</span><b>6</b><span class="muted">3 viewed this week</span></div>
+      <div class="card kpi"><span class="muted" style="font-weight: 600">December target</span><b>₹19.2L</b><span class="muted">of ₹25L · 77%</span></div>
+    </div>
+
+    <section class="card" style="overflow: hidden" aria-labelledby="qs">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 20px 24px 12px">
+        <h2 id="qs" class="h" style="font-size: 20px; line-height: 28px">My quotes</h2>
+        <span class="muted" style="font-size: 14px">Draft · Sent · Viewed · Changes requested · Accepted · Expired</span>
+      </div>
+      <div style="overflow-x: auto">
+        <table style="width: 100%; border-collapse: collapse; min-width: 860px">
+          <thead><tr><th>Traveller</th><th>Journey</th><th>Quote</th><th>Status</th><th>Last activity</th><th></th></tr></thead>
+          <tbody>
+            <tr style="background: #FDECEA"><td><b>Aarav Mehta</b></td><td>Bali · Mar · 2A</td><td>Q-2027-009 · <b>v1</b> · 2 options</td><td><span class="chip c-over">✎ Changes requested</span></td><td class="muted">“Swap Seminyak for Nusa Dua…” · 2 Dec</td><td><a href="Quote-Revise.dc.html" class="tt-btn tt-btn-primary" style="text-decoration: none; height: 36px">Revise as v2</a></td></tr>
+            <tr><td><b>Rohan Kapoor</b></td><td>Japan · Apr · 2A</td><td>Q-2027-014 · v1</td><td><span class="chip c-up">Draft</span></td><td class="muted">Edited 1 h ago</td><td><a href="Quote-Options.dc.html" class="lk">Continue</a></td></tr>
+            <tr><td><b>Ananya Rao</b></td><td>Maldives · Feb · 2A</td><td>Q-2027-011 · v1</td><td><span class="chip c-today">◉ Viewed 3×</span></td><td class="muted">Opened today 09:12</td><td><a href="Main.dc.html" class="lk">Call now</a></td></tr>
+            <tr><td><b>Karan Joshi</b></td><td>Sri Lanka · Apr · 2A</td><td>Q-2027-012 · v1</td><td><span class="chip c-up">Sent</span></td><td class="muted">Sent 1 Dec · not opened</td><td><a href="Quote-Send.dc.html" class="lk">Resend</a></td></tr>
+            <tr><td style="border-bottom: 0"><b>Neha Agarwal</b></td><td style="border-bottom: 0">Europe · Jun · 2A 1C</td><td style="border-bottom: 0">Q-2027-006 · v3</td><td style="border-bottom: 0"><span class="chip c-ok">✓ Accepted · Option B</span></td><td style="border-bottom: 0" class="muted">Accepted 30 Nov</td><td style="border-bottom: 0"><a href="Journey-Payments.dc.html" class="lk">Track deposit</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 12px" aria-labelledby="mb">
+      <div style="display: flex; justify-content: space-between; align-items: center"><h2 id="mb" class="h" style="font-size: 20px; line-height: 28px">My bookings</h2><a href="Booking-payments.dc.html" style="font-size: 14px; font-weight: 600">All bookings</a></div>
+      <div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px"><a href="Journey-Payments.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><b class="h" style="font-size: 24px; line-height: 30px; color: #8A5300">1</b><span style="font-weight: 600; font-size: 14px">Awaiting deposit</span><span class="muted" style="font-size: 13px">Neha · link sent 30 Nov</span></a><a href="Journey-Hub.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><b class="h" style="font-size: 24px; line-height: 30px; color: #051C33">6</b><span style="font-weight: 600; font-size: 14px">Booked · preparing</span><span class="muted" style="font-size: 13px">2 docs missing · 1 partner pending</span></a><a href="Departures.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><b class="h" style="font-size: 24px; line-height: 30px; color: #0F6E66">2</b><span style="font-weight: 600; font-size: 14px">Ready to travel</span><span class="muted" style="font-size: 13px">Kits go out at T-7</span></a><a href="Departures.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><b class="h" style="font-size: 24px; line-height: 30px; color: #051C33">1</b><span style="font-weight: 600; font-size: 14px">Travelling</span><span class="muted" style="font-size: 13px">Pooja &amp; Rahul · Vietnam</span></a><a href="Post-Trip.dc.html" style="display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><b class="h" style="font-size: 24px; line-height: 30px; color: #051C33">1</b><span style="font-weight: 600; font-size: 14px">Back · to close</span><span class="muted" style="font-size: 13px">Feedback due</span></a></div>
+    </section>
+
+    <section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 12px" aria-labelledby="nf">
+      <div style="display: flex; justify-content: space-between; align-items: center"><h2 id="nf" class="h" style="font-size: 20px; line-height: 28px">New from qualification</h2><span class="muted" style="font-size: 13px">Quote within 24 hours</span></div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px">
+        <a href="Profile.dc.html" style="display: flex; flex-direction: column; gap: 6px; padding: 14px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><span style="display: flex; justify-content: space-between"><b>Sneha Kulkarni</b><span class="chip c-ok">Score 62</span></span><span class="muted" style="font-size: 14px">Thailand · May · 2A 2C · ₹75k–1L pp</span><span style="font-size: 14px">“Kid-friendly hotels in Phuket and Krabi.” — Sana, LQE</span><span class="chip c-today" style="align-self: flex-start">Quote due by 4 Dec 11:20</span></a>
+        <a href="Profile.dc.html" style="display: flex; flex-direction: column; gap: 6px; padding: 14px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><span style="display: flex; justify-content: space-between"><b>Meher Bajaj</b><span class="chip c-ok">Score 57</span></span><span class="muted" style="font-size: 14px">Vietnam · Mar · 2A · ₹1–1.5L pp</span><span style="font-size: 14px">“Food-focused, wants Hoi An cooking class.” — Imran, LQE</span><span class="chip c-up" style="align-self: flex-start">Quote due by 4 Dec 15:05</span></a>
+        <a href="Profile.dc.html" style="display: flex; flex-direction: column; gap: 6px; padding: 14px; border: 1px solid #DCE3EA; border-radius: 12px; text-decoration: none; color: #051C33"><span style="display: flex; justify-content: space-between"><b>Dev Malhotra</b><span class="chip c-up">Manual · 44</span></span><span class="muted" style="font-size: 14px">Bali · Apr · 4A · budget flexible</span><span style="font-size: 14px">“Qualified manually: referral from a past customer.” — Sana</span><span class="chip c-up" style="align-self: flex-start">Quote due by 4 Dec 16:40</span></a>
+      </div>
+    </section>
+  </main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1280}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

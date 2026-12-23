@@ -1,0 +1,14 @@
+{
+  "scope": "ternigo",
+  "orgId": "team_SucyMPrpH1Itw6kJWymaO3vv",
+  "api": {
+    "projectName": "ternigo-api-staging",
+    "projectId": "prj_fhilYUhijyhX5E7CKW9P5RPxTPAY",
+    "productionUrl": "https://ternigo-api-staging.vercel.app"
+  },
+  "web": {
+    "projectName": "ternigo-web-staging",
+    "projectId": "prj_aAfiZ5goN9WNyqZfZk20zWpy8UMq",
+    "productionUrl": "https://ternigo-web-staging.vercel.app"
+  }
+}

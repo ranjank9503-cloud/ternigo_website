@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ternigo
+      POSTGRES_PASSWORD: ternigo
+      POSTGRES_DB: ternigo
+    ports:
+      - "5432:5432"
+    volumes:
+      - ternigo_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ternigo -d ternigo"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: ./backend
+    ports:
+      - "4000:4000"
+    environment:
+      PORT: 4000
+      NODE_ENV: development
+      CORS_ORIGIN: http://localhost:3000
+      DATABASE_URL: postgresql://ternigo:ternigo@db:5432/ternigo
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  ternigo_pg:

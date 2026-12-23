@@ -1,0 +1,323 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Edit incentive plan · Ternigo CRM</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav{display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:12px;color:#4B5B6E;text-decoration:none;font-weight:500;font-size:15px}
+.nav:hover{background:#E8F4FC;color:#051C33}.nav.on{background:#E8F4FC;color:#051C33;font-weight:600}
+.sub{display:block;padding:9px 12px;border-radius:10px;color:#4B5B6E;text-decoration:none;font-size:14px;font-weight:500}
+.sub:hover{background:#fff;color:#051C33}.sub.on{background:#fff;color:#051C33;font-weight:600;box-shadow:inset 3px 0 0 #051C33}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-over{background:#FDECEA;color:#B42318}.c-today{background:#FFF4E0;color:#8A5300}.c-up{background:#E8F4FC;color:#051C33}.c-ok{background:#E3F4F2;color:#0F6E66}
+.av{width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:#E8F4FC;color:#051C33}
+.muted{color:#4B5B6E}
+th{font-size:13px;font-weight:600;color:#4B5B6E;text-align:left;padding:10px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap}
+td{font-size:14px;padding:11px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ok{color:#0F6E66;font-weight:700}.no{color:#7A8899}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.c-g{background:#F1F4F7;color:#4B5B6E}
+.tab{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:12px 12px 0 0;border:1px solid #DCE3EA;border-bottom:0;background:#F8FAFC;font-weight:600;font-size:14px;color:#4B5B6E;text-decoration:none}
+.tab.on{background:#fff;color:#051C33;box-shadow:inset 0 3px 0 #051C33}
+.li{display:grid;grid-template-columns:90px 1fr 140px 110px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.li .t{font-size:12px;font-weight:700;color:#4B5B6E;letter-spacing:.04em}
+.li .r{text-align:right;font-variant-numeric:tabular-nums}
+.chg{background:#FFF4E0;box-shadow:-12px 0 0 #FFF4E0,12px 0 0 #FFF4E0;border-left:3px solid #8A5300;padding-left:9px;margin-left:-12px}
+.add{background:#E3F4F2;box-shadow:-12px 0 0 #E3F4F2,12px 0 0 #E3F4F2;border-left:3px solid #0F6E66;padding-left:9px;margin-left:-12px}
+.del{color:#4B5B6E;text-decoration:line-through}
+.sum{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;font-variant-numeric:tabular-nums}
+.vrow{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.inp{font:inherit;font-size:14px;height:40px;border:1.5px solid #7A8899;border-radius:10px;padding:0 10px;color:#051C33;background:#fff;box-sizing:border-box}
+.ok{color:#0F6E66;font-weight:700}
+.seg{flex:1;display:flex;flex-direction:column;gap:8px;font-size:13px;min-width:0}
+.seg .b{display:block;height:6px;border-radius:999px;background:#DCE3EA}
+.seg.d .b{background:#0F6E66}.seg.c .b{background:#051C33}.seg.w .b{background:#8A5300}
+.seg b{font-size:13px}
+.ln{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.ln:last-child{border-bottom:0}
+.g{flex:1;min-width:0}
+.lab{font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E}
+.ic{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;font-weight:700;font-size:14px}
+.ic.d{background:#E3F4F2;color:#0F6E66}.ic.w{background:#FFF4E0;color:#8A5300}.ic.x{background:#FDECEA;color:#B42318}.ic.n{background:#F1F4F7;color:#4B5B6E}
+.sw{width:40px;height:24px;border-radius:999px;background:#7A8899;position:relative;flex:none;display:inline-block;vertical-align:middle}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(5,28,51,.3)}
+.sw.on{background:#0F6E66}.sw.on::after{left:19px}
+.st-cell{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600}
+.step{border:1px solid #DCE3EA;border-radius:16px;padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.step.t{border:1.5px solid #051C33}
+.step .k{font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E;display:flex;align-items:center;gap:8px}
+.wire{width:2px;height:18px;background:#7A8899;margin-left:26px}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;min-width:0}
+.box{height:40px;border:1.5px solid #7A8899;border-radius:10px;padding:0 12px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px;background:#fff;color:#051C33;box-sizing:border-box;white-space:nowrap;overflow:hidden}
+.box.ta{display:block;height:auto;min-height:40px;padding:10px 12px;white-space:normal;line-height:21px;align-items:flex-start}
+.pill{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;border:1px solid #DCE3EA;background:#F8FAFC;font-size:13px;font-weight:500;white-space:nowrap}
+.var{display:inline-block;padding:0 6px;border-radius:6px;background:#E8F4FC;color:#0B5CAD;font-weight:600;font-size:13px}
+.sm{height:36px;padding:0 16px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;border:1.5px solid #7A8899;background:#fff;color:#051C33;display:inline-flex;align-items:center;gap:6px;text-decoration:none;white-space:nowrap;cursor:pointer}
+.sm.q{border-color:transparent;background:transparent;color:#0B5CAD;padding:0 8px}
+.kpi{padding:16px 18px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpi b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:26px;line-height:34px}
+.gh td{background:#F8FAFC;font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E;padding:8px 16px}
+.cell{height:52px;border-radius:10px;display:flex;flex-direction:column;justify-content:center;padding:0 8px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;overflow:hidden}
+.s-m{background:#E8F4FC;color:#051C33}.s-l{background:#DCEBFA;color:#051C33}.s-o{background:#F1F4F7;color:#4B5B6E}.s-v{background:#FFF4E0;color:#8A5300}.s-h{background:#FDECEA;color:#B42318}.s-c{background:#E3F4F2;color:#0F6E66}
+.auto{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:999px;background:#F1F4F7;color:#051C33;font-size:12px;font-weight:600;white-space:nowrap}
+.spec-l{font-size:12px;font-weight:700;letter-spacing:.06em;color:#0B5CAD;text-transform:uppercase}
+main td{white-space:normal}
+
+.gm{display:flex;flex-direction:column;gap:18px}
+.gc{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08);padding:20px 22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.gh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.gh h2{font-size:18px;line-height:26px}
+.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-3px}
+.gs{font-size:13px;line-height:18px}
+.gx{font-size:12px;line-height:16px}
+.bar{height:10px;border-radius:999px;background:#E8F4FC;overflow:hidden}
+.bar > span{display:block;height:100%;border-radius:999px;background:#051C33}
+.bar.ok > span{background:#0F6E66}.bar.w > span{background:#8A5300}
+.hero{background:#051C33;color:#fff;border-radius:20px;padding:22px 26px;display:grid;grid-template-columns:minmax(0,2fr) repeat(4,minmax(0,1fr));gap:24px;align-items:center}
+.hero .bar{background:rgba(255,255,255,.18)}.hero .bar > span{background:#FFC24B}
+.hs{display:flex;flex-direction:column;gap:2px;padding-left:20px;border-left:1px solid rgba(255,255,255,.18)}
+.hs b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:26px;line-height:34px}
+.hs span{font-size:13px;opacity:.85}
+.lvl{width:64px;height:64px;border-radius:18px;background:#FFC24B;color:#051C33;display:grid;place-items:center;flex:none}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.k{background:#fff;border:1px solid #DCE3EA;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.k .l{font-size:13px;font-weight:600;color:#4B5B6E}
+.k b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:24px;line-height:32px}
+.k .d{font-size:13px;line-height:18px;color:#4B5B6E}
+.up{color:#0F6E66;font-weight:600}.dn{color:#B42318;font-weight:600}
+.g2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+.g2e{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.mi{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #DCE3EA;font-size:14px;line-height:20px}
+.mi:first-child{border-top:0}
+.mi .g{flex:1;min-width:0}
+.ck{width:22px;height:22px;border-radius:7px;border:2px solid #7A8899;flex:none;display:grid;place-items:center;box-sizing:border-box}
+.ck.on{background:#0F6E66;border-color:#0F6E66;color:#fff}
+.xp{display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 9px;border-radius:999px;background:#FFF1CC;color:#6B4200;font-size:12px;font-weight:700;white-space:nowrap}
+.bdg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.bd{border:1px solid #DCE3EA;border-radius:16px;padding:14px 12px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;min-width:0}
+.bd .ico{width:48px;height:48px;border-radius:999px;display:grid;place-items:center;background:#051C33;color:#FFC24B}
+.bd.lk{border-style:dashed;background:#F8FAFC}.bd.lk .ico{background:#F1F4F7;color:#7A8899}
+.bd b{font-size:14px;line-height:18px}
+.bd .bar{width:100%;height:6px}
+.lb{display:grid;grid-template-columns:28px 32px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:9px 10px;border-radius:12px;font-size:14px}
+.lb.me{background:#E8F4FC;outline:1.5px solid #051C33}
+.lb .rk{font-weight:700;text-align:center;color:#4B5B6E}
+.lb .av{width:32px;height:32px}
+.st{display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:14px;background:#F8FAFC;border:1px solid #DCE3EA}
+.st .n{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;font-size:22px;line-height:28px;min-width:44px;text-align:center}
+.fl{color:#8A5300}
+.hb{display:flex;align-items:flex-end;gap:6px;height:120px;padding-top:8px;border-bottom:1px solid #DCE3EA}
+.hb > div{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;justify-content:flex-end;height:100%}
+.hb > div > span{width:100%;max-width:28px;background:#0B5CAD;border-radius:4px 4px 0 0}
+.hb > div.hi > span{background:#051C33}
+.hx{display:flex;gap:6px}.hx span{flex:1;text-align:center;font-size:12px;color:#4B5B6E}
+.fn{display:flex;flex-direction:column;gap:8px}
+.fr{display:grid;grid-template-columns:110px minmax(0,1fr) 72px;gap:10px;align-items:center;font-size:14px}
+.fr .b{height:22px;border-radius:0 4px 4px 0;background:#0B5CAD}
+.fr .v{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.ch{border:1.5px solid #051C33;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;background:linear-gradient(180deg,#FFF8E6,#fff 60%)}
+.kd{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px;padding:10px 0;border-top:1px solid #DCE3EA}
+.kd:first-child{border-top:0}
+.tb{width:100%;border-collapse:collapse;font-size:14px}
+.tb th{text-align:left;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#4B5B6E;padding:0 12px 10px 0;border-bottom:1px solid #DCE3EA;white-space:nowrap}
+.tb td{padding:11px 12px 11px 0;border-bottom:1px solid #DCE3EA;white-space:normal;vertical-align:top}
+.tb tr:last-child td{border-bottom:0}
+.seg2{display:inline-flex;background:#F1F4F7;border-radius:999px;padding:3px}
+.seg2 span{height:32px;padding:0 14px;display:inline-flex;align-items:center;border-radius:999px;font-size:13px;font-weight:600;color:#4B5B6E}
+.seg2 span.on{background:#fff;color:#051C33;box-shadow:0 1px 2px rgba(5,28,51,.12)}
+.fair{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:19px;color:#4B5B6E;padding:12px 14px;border-radius:12px;background:#F8FAFC;border:1px dashed #DCE3EA}
+@media (max-width:1280px){.hero{grid-template-columns:minmax(0,1fr) repeat(2,minmax(0,1fr))}.hs:nth-child(n+4){display:none}.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.bdg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:1100px){.g2,.g2e{grid-template-columns:minmax(0,1fr)}}
+
+.ld{position:relative;padding:30px 0 40px}
+.ld .tr{position:relative;height:14px;border-radius:999px;background:#E8F4FC;overflow:hidden}
+.ld .fill{position:absolute;left:0;top:0;bottom:0;background:#0F6E66;border-radius:999px}
+.ld .mk{position:absolute;top:28px;bottom:36px;width:2px;background:#051C33}
+.ld .ml{position:absolute;bottom:0;transform:translateX(-50%);font-size:12px;line-height:16px;text-align:center;white-space:nowrap;color:#4B5B6E}
+.ld .ml b{color:#051C33;display:block;font-size:13px}
+.ld .pin{position:absolute;top:0;transform:translateX(-50%);background:#051C33;color:#fff;font-size:12px;font-weight:700;line-height:16px;padding:3px 8px;border-radius:999px;white-space:nowrap}
+.ld .pin::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-bottom:0;border-top-color:#051C33}
+.big{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;font-size:40px;line-height:48px;font-variant-numeric:tabular-nums}
+.eg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start}
+.sc{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:12px}
+.sc > div{border:1px solid #DCE3EA;border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.sc > div.now{border:1.5px solid #0F6E66;background:#F2FAF9}
+.sc b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:20px;line-height:28px}
+.ps{display:flex;gap:0;border:1px solid #DCE3EA;border-radius:14px;overflow:hidden}
+.ps > div{flex:1;padding:10px 14px;display:flex;flex-direction:column;gap:2px;border-left:1px solid #DCE3EA;min-width:0}
+.ps > div:first-child{border-left:0}
+.ps b{font-size:16px;font-variant-numeric:tabular-nums}
+.nx{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:#FFF8E6;border:1px solid #F5D48A;color:#4A2E00;font-size:14px;line-height:21px}
+.priv{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#4B5B6E}
+.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;line-height:22px;background:#051C33;color:#E8F4FC;border-radius:12px;padding:14px 16px;white-space:pre-wrap}
+.code .v{color:#FFC24B}.code .c{color:#9FB3C8}
+.blk{border:1px solid #DCE3EA;border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:12px;background:#fff}
+.blk .hd{display:flex;align-items:center;gap:10px}
+.blk .no{width:26px;height:26px;border-radius:999px;background:#051C33;color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center;flex:none}
+.cond{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.adm{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;background:#051C33;color:#fff;font-size:12px;font-weight:700}
+@media (max-width:1280px){.eg{grid-template-columns:minmax(0,1fr)}}
+
+.blk .tb td{vertical-align:middle}
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+
+/*resp-end*/
+</style>
+</helmet>
+<div style="display: flex; min-height: 100vh; background: #F8FAFC">
+
+<nav aria-label="Main" style="flex: 0 0 240px; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #DCE3EA; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+  <img src="./assets/b1fbdd7870b688f3be20b34adaf17ea3.png" alt="Ternigo Trips" style="width: 150px; height: auto; margin: 0 12px 24px">
+      <a class="nav" href="Dash-Admin.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a>
+  <a class="nav" href="Leads-list.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>All leads</a>
+  <a class="nav" href="Quote-builder.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Quotes</a>
+  <a class="nav" href="Booking-payments.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>Bookings</a>
+  <a class="nav" href="Departures.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>Departures</a>
+  <a class="nav" href="Partners.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>Travel Partners</a>
+  <a class="nav" href="Dashboard.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 17v-6M13 17V7M18 17v-4"/></svg>Reports</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 6px">SETTINGS</div>
+  <a class="nav on" href="Admin-Users.dc.html" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>Admin settings</a>
+  <div style="margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 12px; border-top: 1px solid #DCE3EA">
+    <span class="av" style="width: 40px; height: 40px; background: #051C33; color: #FFFFFF">VR</span>
+    <div style="font-size: 14px; line-height: 20px"><div style="font-weight: 600">Vivek Rao</div><div class="muted">Admin</div></div>
+  </div>
+</nav>
+
+<nav aria-label="Settings" style="flex: 0 0 220px; box-sizing: border-box; padding: 28px 12px; border-right: 1px solid #DCE3EA; display: flex; flex-direction: column; gap: 2px">
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 0 12px 8px">TEAM</div>
+  <a class="sub" href="Admin-Users.dc.html">Users, roles &amp; teams</a>
+  <a class="sub" href="Admin-Availability.dc.html">Availability &amp; leave</a>
+  <a class="sub" href="Admin-Gamification.dc.html">Goals &amp; recognition</a>
+  <a class="sub on" href="Admin-Incentives.dc.html" aria-current="page">Incentive plans</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 8px">LEADS</div>
+  <a class="sub" href="Admin-Scoring.dc.html">Scoring &amp; stage rules</a>
+  <a class="sub" href="Admin-Assignment.dc.html">Assignment rules</a>
+  <a class="sub" href="Admin-Pipeline.dc.html">Pipeline &amp; dispositions</a>
+  <a class="sub" href="Admin-Pipeline.dc.html">Sources &amp; custom fields</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 8px">OPERATIONS</div>
+  <a class="sub" href="Admin-SLA.dc.html">SLA &amp; escalations</a>
+  <a class="sub" href="Admin-Hours.dc.html">Hours &amp; holidays</a>
+  <a class="sub" href="Admin-Policies.dc.html">Policies &amp; documents</a>
+  <a class="sub" href="Quote-Approval.dc.html">Quote approvals</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 8px">AUTOMATION</div>
+  <a class="sub" href="Admin-Automations.dc.html">Automations</a>
+  <a class="sub" href="Admin-Templates.dc.html">Message templates</a>
+  <a class="sub" href="Admin-Runs.dc.html">Run log</a>
+  <a class="sub" href="Admin-Integrations.dc.html">Integrations &amp; channels</a>
+  <div style="height: 12px"></div>
+  <a class="sub" href="#">Audit log</a>
+</nav>
+
+<main style="flex: 1; min-width: 0; padding: 28px 32px 40px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+    <div><h1 class="h" style="font-size: 28px; line-height: 36px">Salaried Travel Expert · v4 <span class="adm"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 13px; height: 13px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Admin only</span></h1><p class="muted" style="margin: 4px 0 0"><a href="Admin-Incentives.dc.html">← Incentive plans</a> · Live since 1 Dec 2026 · edits are saved as v5 and take effect on the 1st of a month after a second Admin approves</p></div>
+    <div style="display: flex; gap: 10px; align-items: center"><x-import component-from-global-scope="Ternigo.Button" variant="secondary">Save draft</x-import><x-import component-from-global-scope="Ternigo.Button" variant="primary">Send for approval</x-import></div>
+  </div><section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 14px" aria-label="Plan type"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><h2 class="h" style="font-size: 18px; line-height: 26px">Plan type</h2><span class="muted" style="font-size: 13px">Every type uses the same blocks below; only the calculation step changes</span></div><div style="display: flex; gap: 12px"><div style="flex: 1; min-width: 0; padding: 12px 14px; border-radius: 14px; border: 2px solid #051C33; background: #F8FAFC; display: flex; gap: 10px; align-items: flex-start"><span style="color: #051C33"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span><b style="font-size: 14px">Threshold + rate</b><br><span class="muted" style="font-size: 12px">Pay on margin above a threshold, e.g. 2× salary</span></span></div><div style="flex: 1; min-width: 0; padding: 12px 14px; border-radius: 14px; border: 1px solid #DCE3EA; display: flex; gap: 10px; align-items: flex-start"><span style="color: #051C33"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M6 3h12M6 8h12M6 13l8.5 8M6 13h3a5 5 0 0 0 0-10"/></svg></span><span><b style="font-size: 14px">Margin share</b><br><span class="muted" style="font-size: 12px">Tiered % of margin, per trip, no threshold</span></span></div><div style="flex: 1; min-width: 0; padding: 12px 14px; border-radius: 14px; border: 1px solid #DCE3EA; display: flex; gap: 10px; align-items: flex-start"><span style="color: #051C33"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><span><b style="font-size: 14px">Per event</b><br><span class="muted" style="font-size: 12px">Fixed amount per booking or handover</span></span></div><div style="flex: 1; min-width: 0; padding: 12px 14px; border-radius: 14px; border: 1px solid #DCE3EA; display: flex; gap: 10px; align-items: flex-start"><span style="color: #051C33"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 18px; height: 18px"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><span><b style="font-size: 14px">Custom formula</b><br><span class="muted" style="font-size: 12px">Write the logic yourself</span></span></div></div></section><div style="display: flex; flex-direction: column; gap: 14px"><section class="blk" aria-label="Who is on this plan"><div class="hd"><span class="no">1</span><span style="flex: 1"><b style="font-size: 16px">Who is on this plan</b><br><span class="muted" style="font-size: 13px">People are matched automatically; you can also add or remove people by name</span></span></div><div class="cond"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">EMPLOYMENT</b><span class="box" style="">Full-time · salary + incentive ▾</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">ROLE</b><span class="box" style="">Travel Expert ▾</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">TEAMS</b><span class="box" style="">All teams ▾</span><span class="muted gs">→ 7 people</span></div></section><section class="blk" aria-label="What counts"><div class="hd"><span class="no">2</span><span style="flex: 1"><b style="font-size: 16px">What counts</b><br><span class="muted" style="font-size: 13px">The numbers the plan is calculated from</span></span></div><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px"><div class="fld"><span>Pay on</span><span class="box" style="">Margin booked ▾</span><span class="muted" style="font-size: 12px; font-weight: 500">Sell minus cost, after approved discounts</span></div><div class="fld"><span>Split margin by</span><span class="box" style="">Lead source ▾</span><span class="muted" style="font-size: 12px; font-weight: 500">Company lead or the Travel Expert's own referral</span></div><div class="fld"><span>Counted when</span><span class="box" style="">Deposit is received ▾</span><span class="muted" style="font-size: 12px; font-weight: 500">Or: fully paid · traveller returns</span></div></div><div class="cond"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">LEAD SOURCE</b>is fixed when the lead is created. Changing it later needs<span class="box" style="">Admin approval ▾</span></div><div class="cond"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">SHARED JOURNEYS</b>split credit<span class="box" style="">50 / 50 ▾</span>between the Travel Experts who worked on it</div></section><section class="blk" aria-label="Threshold"><div class="hd"><span class="no">3</span><span style="flex: 1"><b style="font-size: 16px">Threshold</b><br><span class="muted" style="font-size: 13px">No incentive until margin booked in the month passes the threshold. Incentive is paid only on the margin above it.</span></span></div><div class="cond"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">THRESHOLD</b>=<span class="box" style="">Multiple of monthly salary ▾</span><span class="box" style="width: 64px">2 ×</span><span class="muted gs">Meera Iyer: ₹60,000 salary → ₹1,20,000 margin</span></div><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px"><div class="fld"><span>Threshold is met from</span><span class="box" style="">Company leads first ▾</span><span class="muted" style="font-size: 12px; font-weight: 500">So own referrals keep the higher rate. Or: own first · in proportion</span></div><div class="fld"><span>Prorate for leave and joining month</span><span style="height: 40px; display: flex; align-items: center"><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></span></div><div class="fld"><span>Shortfall carries to next month</span><span style="height: 40px; display: flex; align-items: center"><span class="st-cell"><span class="sw" role="switch" aria-checked="false"></span><span class="muted">Off</span></span></span><span class="muted" style="font-size: 12px; font-weight: 500">Off: each month starts fresh</span></div></div></section><section class="blk" aria-label="Rates by lead source"><div class="hd"><span class="no">4</span><span style="flex: 1"><b style="font-size: 16px">Rates by lead source</b><br><span class="muted" style="font-size: 13px">Applied to margin above the threshold</span></span></div><table class="tb"><thead><tr><th>Lead source</th><th>Rate</th><th></th><th>Active</th></tr></thead><tbody><tr><td><b>Company-provided leads</b><br><span class="muted gx">Marketing, website, ads, partners, walk-ins</span></td><td><span class="box" style="width: 80px; justify-content: flex-end">10%</span></td><td class="muted gs">of margin above the threshold</td><td><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></td></tr><tr><td><b>Travel Expert's own referrals</b><br><span class="muted gx">Referral or contact brought in by the Travel Expert</span></td><td><span class="box" style="width: 80px; justify-content: flex-end">20%</span></td><td class="muted gs">of margin above the threshold</td><td><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></td></tr><tr><td><b>Repeat traveller, first booked by this Travel Expert</b><br><span class="muted gx">Counts as company lead unless switched on</span></td><td><span class="box" style="width: 80px; justify-content: flex-end">15%</span></td><td class="muted gs">of margin above the threshold</td><td><span class="st-cell"><span class="sw" role="switch" aria-checked="false"></span><span class="muted">Off</span></span></td></tr></tbody></table><div class="cond"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">ACCELERATOR</b>above<span class="box" style="width: 64px">4 ×</span>salary, add<span class="box" style="width: 80px">+2 pts</span>to every rate<span style="margin-left: auto"><span class="st-cell"><span class="sw" role="switch" aria-checked="false"></span><span class="muted">Off</span></span></span></div><button class="sm" style="align-self: flex-start">+ Add lead source rate</button></section><section class="blk" aria-label="Boosters"><div class="hd"><span class="no">5</span><span style="flex: 1"><b style="font-size: 16px">Boosters</b><br><span class="muted" style="font-size: 13px">Extra rules applied after the rates. Each rule is IF condition THEN action.</span></span></div><div class="cond" style="padding: 10px 12px; border: 1px solid #DCE3EA; border-radius: 12px; background: #F8FAFC"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">IF</b><span class="box" style="">Traveller NPS · last 90 days ▾</span><span class="box" style="">is at least ▾</span><span class="box" style="width: 64px">70</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">THEN</b><span class="box" style="">Multiply payout ▾</span><span class="box" style="width: 76px">× 1.1</span><span style="margin-left: auto"><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></span></div><div class="cond" style="padding: 10px 12px; border: 1px solid #DCE3EA; border-radius: 12px; background: #F8FAFC"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">IF</b><span class="box" style="">Traveller NPS · last 90 days ▾</span><span class="box" style="">is below ▾</span><span class="box" style="width: 64px">50</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">THEN</b><span class="box" style="">Multiply payout ▾</span><span class="box" style="width: 76px">× 0.9</span><span style="margin-left: auto"><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></span></div><div class="cond" style="padding: 10px 12px; border: 1px solid #DCE3EA; border-radius: 12px; background: #F8FAFC"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">FOR EACH</b><span class="box" style="">Booking ▾</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">WHERE</b><span class="box" style="">Destination ▾</span><span class="box" style="">is ▾</span><span class="box" style="">Japan</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">ADD</b><span class="box" style="width: 90px">₹1,500</span><span style="margin-left: auto"><span class="st-cell"><span class="sw" role="switch" aria-checked="false"></span><span class="muted">Off</span></span></span></div><button class="sm" style="align-self: flex-start">+ Add rule</button></section><section class="blk" aria-label="Gates"><div class="hd"><span class="no">6</span><span style="flex: 1"><b style="font-size: 16px">Gates</b><br><span class="muted" style="font-size: 13px">Conditions that must be met for the full rate</span></span></div><div class="cond" style="padding: 10px 12px; border: 1px solid #DCE3EA; border-radius: 12px; background: #F8FAFC"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">IF</b><span class="box" style="">Average margin this month ▾</span><span class="box" style="">is below ▾</span><span class="box" style="width: 64px">8%</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">THEN</b><span class="box" style="">Pay half the rates ▾</span><span style="margin-left: auto"><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></span></div><div class="cond" style="padding: 10px 12px; border: 1px solid #DCE3EA; border-radius: 12px; background: #F8FAFC"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">IF</b><span class="box" style="">Follow-ups on time ▾</span><span class="box" style="">is below ▾</span><span class="box" style="width: 64px">85%</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">THEN</b><span class="box" style="">Hold 25% until next month ▾</span><span style="margin-left: auto"><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></span></div></section><section class="blk" aria-label="When it's earned and paid"><div class="hd"><span class="no">7</span><span style="flex: 1"><b style="font-size: 16px">When it's earned and paid</b><br><span class="muted" style="font-size: 13px">Earned on the event above; paid only when the trip is safe</span></span></div><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px"><div class="fld"><span>Payable when</span><span class="box" style="">Traveller has returned ▾</span></div><div class="fld"><span>Paid</span><span class="box" style="">With the next salary run ▾</span></div><div class="fld"><span>Calculated on</span><span class="box" style="">1st of each month ▾</span></div></div></section><section class="blk" aria-label="Clawbacks, caps and budget"><div class="hd"><span class="no">8</span><span style="flex: 1"><b style="font-size: 16px">Clawbacks, caps and budget</b><br><span class="muted" style="font-size: 13px">What happens when a booking falls through, and limits</span></span></div><div class="cond" style="padding: 10px 12px; border: 1px solid #DCE3EA; border-radius: 12px; background: #F8FAFC"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">IF</b><span class="box" style="">Cancelled before travel ▾</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">THEN</b><span class="box" style="">Reverse 100% of that booking's incentive ▾</span><span style="margin-left: auto"><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></span></div><div class="cond" style="padding: 10px 12px; border: 1px solid #DCE3EA; border-radius: 12px; background: #F8FAFC"><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">IF</b><span class="box" style="">Refund after travel ▾</span><b style="font-size: 12px; letter-spacing: .06em; color: #0B5CAD">THEN</b><span class="box" style="">Reverse in proportion to the refund ▾</span><span style="margin-left: auto"><span class="st-cell"><span class="sw on" role="switch" aria-checked="true"></span><span style="color: #0F6E66">On</span></span></span></div><div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px"><div class="fld"><span>Cap per person a month</span><span class="box" style="">₹60,000</span></div><div class="fld"><span>Alert Admins when total exceeds</span><span class="box" style="">10% of margin</span></div><div class="fld"><span>Rounding</span><span class="box" style="">To the nearest ₹1 ▾</span></div></div></section></div><div style="display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 18px; align-items: start"><section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 14px" aria-label="Formula"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><h2 class="h" style="font-size: 18px; line-height: 26px">Logic</h2><span class="seg2"><span>Rules</span><span class="on">Formula</span></span></div><div class="code"><span class="c"># Generated from the rules above. Edit either.</span>
+<span class="v">threshold</span>   = 2 × monthly_salary × prorate
+<span class="c"># company leads use up the threshold first</span>
+<span class="v">company_above</span> = max(0, margin_company − threshold)
+<span class="v">own_above</span>     = max(0, margin_own − max(0, threshold − margin_company))
+<span class="v">payout</span>      = company_above × 10% + own_above × 20%
+if avg_margin &lt; 8%:  payout = payout × 0.5
+if nps_90d ≥ 70:     payout = payout × 1.1
+if nps_90d &lt; 50:     payout = payout × 0.9
+payout = min(payout, 60000)</div><div style="font-size: 13px; line-height: 26px"><b>Fields you can use</b><br><span class="var">margin_booked</span> <span class="var">margin_company</span> <span class="var">margin_own</span> <span class="var">monthly_salary</span> <span class="var">revenue_booked</span> <span class="var">avg_margin</span> <span class="var">nps_90d</span> <span class="var">trips_travelled</span> <span class="var">followups_on_time</span> <span class="var">cancellations</span> </div><span class="chip c-ok" style="align-self: flex-start"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 14px; height: 14px"><path d="M20 6 9 17l-5-5"/></svg>Formula is valid · matches the rules</span></section><div style="display: flex; flex-direction: column; gap: 18px"><section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 14px" aria-label="Test"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><h2 class="h" style="font-size: 18px; line-height: 26px">Test it</h2><span class="muted" style="font-size: 13px">Uses real numbers, changes nothing</span></div><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px"><div class="fld"><span>Person</span><span class="box" style="">Meera Iyer ▾</span></div><div class="fld"><span>Month</span><span class="box" style="">December so far ▾</span></div></div><table class="tb"><tbody><tr><td>Margin · company ₹1,74,300 + own ₹44,600</td><td class="muted" style="text-align: right; white-space: nowrap"></td><td style="text-align: right; white-space: nowrap"><b>₹2,18,900</b></td></tr><tr><td>Threshold · 2 × ₹60,000</td><td class="muted" style="text-align: right; white-space: nowrap"></td><td style="text-align: right; white-space: nowrap"><b>−₹1,20,000</b></td></tr><tr><td>Company above threshold · ₹54,300</td><td class="muted" style="text-align: right; white-space: nowrap">× 10%</td><td style="text-align: right; white-space: nowrap"><b>₹5,430</b></td></tr><tr><td>Own referrals · ₹44,600</td><td class="muted" style="text-align: right; white-space: nowrap">× 20%</td><td style="text-align: right; white-space: nowrap"><b>₹8,920</b></td></tr><tr><td>NPS 72 booster</td><td class="muted" style="text-align: right; white-space: nowrap">× 1.1</td><td style="text-align: right; white-space: nowrap"><b>+₹1,435</b></td></tr><tr><td>Gates</td><td class="muted" style="text-align: right; white-space: nowrap">all met</td><td style="text-align: right; white-space: nowrap"><b>—</b></td></tr><tr><td style="border-top: 1.5px solid #051C33"><b>Earned so far</b></td><td style="border-top: 1.5px solid #051C33"></td><td style="text-align: right; border-top: 1.5px solid #051C33"><b>₹15,785</b></td></tr></tbody></table></section><section class="card" style="padding: 20px 24px; display: flex; flex-direction: column; gap: 14px" aria-label="Compare"><div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap"><h2 class="h" style="font-size: 18px; line-height: 26px">Compare with the live version</h2><span class="chip c-up">v4 threshold vs v3 slabs</span></div><div class="ps"><div><span class="muted gx">Sep–Nov payouts, v3 (slabs)</span><b>₹10.2L</b></div><div><span class="muted gx">Same months, v4</span><b>₹9.8L</b><span class="gx">−3.9%</span></div><div><span class="muted gx">People affected</span><b>4 more · 3 less</b></div></div><span class="muted" style="font-size: 13px">The 3 who earn less were under 2× salary in 2 of 3 months. Everyone on the plan is told 15 days before it takes effect.</span></section></div></div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3290}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -29,3 +29,10 @@ build/
 .aws-sam/
 .amplify/
 cdk.out/
+
+# root tooling
+node_modules/
+
+# cdk
+infra/cdk.out/
+infra/dist/

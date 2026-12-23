@@ -1,0 +1,1730 @@
+{
+  "vietnam": [
+    {
+      "title": "Arrival in Hanoi",
+      "summary": "Settle in and taste the Old Quarter.",
+      "activities": [
+        {
+          "time": "Afternoon",
+          "title": "Private airport transfer to hotel"
+        },
+        {
+          "time": "Evening",
+          "title": "Street-food walk with local guide"
+        }
+      ]
+    },
+    {
+      "title": "Hanoi Heritage",
+      "summary": "Temples, lakes, and coffee culture.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Ho Chi Minh Mausoleum & Temple of Literature"
+        },
+        {
+          "time": "Afternoon",
+          "title": "West Lake cycling & specialty coffee"
+        }
+      ]
+    },
+    {
+      "title": "Halong Bay Cruise",
+      "summary": "Limestone karsts and overnight on the water.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Scenic drive to Halong"
+        },
+        {
+          "time": "Afternoon",
+          "title": "Kayaking & sunset on deck"
+        }
+      ]
+    },
+    {
+      "title": "Fly to Da Nang · Hoi An",
+      "summary": "Coastal charm and lantern-lit alleys.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Flight to Da Nang"
+        },
+        {
+          "time": "Evening",
+          "title": "Hoi An walking tour & riverside dinner"
+        }
+      ]
+    },
+    {
+      "title": "Hoi An Leisure",
+      "summary": "Tailoring, beaches, or cooking class.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Optional cooking class or An Bang Beach"
+        },
+        {
+          "time": "Afternoon",
+          "title": "Free time in ancient town"
+        }
+      ]
+    },
+    {
+      "title": "Hue Imperial City",
+      "summary": "Royal history between the Perfume River.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Transfer to Hue"
+        },
+        {
+          "time": "Afternoon",
+          "title": "Imperial Citadel & royal tombs"
+        }
+      ]
+    },
+    {
+      "title": "Departure",
+      "summary": "Farewell with time for last-minute souvenirs.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Flexible checkout & transfer to airport"
+        }
+      ]
+    }
+  ],
+  "bali": [
+    {
+      "title": "Ubud Welcome",
+      "summary": "Rice terraces and wellness reset.",
+      "activities": [
+        {
+          "time": "Afternoon",
+          "title": "Airport pickup & Tegallalang terraces"
+        },
+        {
+          "time": "Evening",
+          "title": "Balinese dinner in Ubud"
+        }
+      ]
+    },
+    {
+      "title": "Culture & Craft",
+      "summary": "Temples and artisan villages.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Tirta Empul temple visit"
+        },
+        {
+          "time": "Afternoon",
+          "title": "Wood carving & silver workshop"
+        }
+      ]
+    },
+    {
+      "title": "Nusa Penida Day Trip",
+      "summary": "Cliffs, beaches, and snorkelling.",
+      "activities": [
+        {
+          "time": "Full day",
+          "title": "Speedboat to Kelingking & Crystal Bay"
+        }
+      ]
+    },
+    {
+      "title": "South Bali Beaches",
+      "summary": "Move to Seminyak or Uluwatu.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Transfer to coast"
+        },
+        {
+          "time": "Sunset",
+          "title": "Uluwatu temple & Kecak dance"
+        }
+      ]
+    },
+    {
+      "title": "Island Leisure",
+      "summary": "Beach clubs or surf lesson.",
+      "activities": [
+        {
+          "time": "Day",
+          "title": "Flexible beach day — your pace"
+        }
+      ]
+    },
+    {
+      "title": "Departure",
+      "summary": "Spa morning optional before flight.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Checkout & airport transfer"
+        }
+      ]
+    }
+  ],
+  "thailand": {
+    "tripIncludes": "Private airport & inter-city transfers, daily breakfast, ferry seats Phuket–Phi Phi–Krabi, 4★ hotels, English-speaking local coordinators, and Ternigo concierge on WhatsApp.",
+    "segments": [
+      {
+        "id": "th-phuket",
+        "locationName": "Phuket",
+        "nights": 3
+      },
+      {
+        "id": "th-phiphi",
+        "locationName": "Phi Phi Island",
+        "nights": 2
+      },
+      {
+        "id": "th-krabi",
+        "locationName": "Krabi",
+        "nights": 2
+      },
+      {
+        "id": "th-bangkok",
+        "locationName": "Bangkok",
+        "nights": 3
+      }
+    ],
+    "route": [
+      {
+        "label": "Phuket",
+        "transportToNext": "ferry",
+        "transportLabel": "Ferry transfer to Phi Phi Island"
+      },
+      {
+        "label": "Phi Phi Island",
+        "transportToNext": "ferry",
+        "transportLabel": "Ferry to Krabi (Ao Nang pier)"
+      },
+      {
+        "label": "Krabi",
+        "transportToNext": "flight",
+        "transportLabel": "Flight to Bangkok (included in package)"
+      },
+      {
+        "label": "Bangkok"
+      }
+    ],
+    "days": [
+      {
+        "title": "Arrive in Phuket",
+        "summary": "Welcome to the Andaman — settle into your resort.",
+        "segmentId": "th-phuket",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Arrive Phuket airport · private transfer to hotel",
+            "description": "Meet your driver in arrivals and transfer to Patong / Kata / Karon (hotel zone confirmed at booking).",
+            "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80",
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Sunset catamaran with canapés",
+            "description": "Optional upgrade — excluding national park fee if applicable.",
+            "inclusion": "optional",
+            "price": 8500
+          }
+        ]
+      },
+      {
+        "title": "Phuket viewpoints",
+        "summary": "Big Buddha, beaches, and Old Phuket Town.",
+        "segmentId": "th-phuket",
+        "activities": [
+          {
+            "time": "Full day",
+            "timeSlot": "full_day",
+            "title": "Phuket city tour — Big Buddha & Old Town",
+            "description": "Private car with driver. Lunch at local favourite (lunch included). Excluding entrance donations.",
+            "inclusion": "included",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          }
+        ]
+      },
+      {
+        "title": "Beach day",
+        "summary": "Your pace — pool, beach club, or spa.",
+        "segmentId": "th-phuket",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "James Bond Island speedboat tour",
+            "description": "Shared speedboat with lunch on board. Excluding island fee ~300 THB payable locally.",
+            "image": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80",
+            "inclusion": "optional",
+            "price": 7200
+          }
+        ]
+      },
+      {
+        "title": "Ferry to Phi Phi",
+        "summary": "Check out and cross to the islands.",
+        "segmentId": "th-phiphi",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Hotel checkout · ferry to Phi Phi · check-in",
+            "description": "Shared ferry seats included. Luggage handling at pier.",
+            "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80",
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Phi Phi viewpoint hike",
+            "description": "Self-guided or optional guided hike — moderate fitness.",
+            "inclusion": "optional",
+            "price": 2500
+          }
+        ]
+      },
+      {
+        "title": "Phi Phi islands",
+        "summary": "Turquoise bays and snorkelling.",
+        "segmentId": "th-phiphi",
+        "activities": [
+          {
+            "time": "Full day",
+            "timeSlot": "full_day",
+            "title": "Phi Phi Leh & Maya Bay longtail tour",
+            "description": "Longtail boat with snorkelling stops and packed lunch. National park fee excluded.",
+            "inclusion": "included",
+            "mealType": "lunch"
+          }
+        ]
+      },
+      {
+        "title": "Krabi arrival",
+        "summary": "Ferry to mainland Krabi.",
+        "segmentId": "th-krabi",
+        "activities": [
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Ferry to Krabi · transfer to Ao Nang hotel",
+            "description": "Check out of Phi Phi, ferry to Krabi pier, private transfer to Ao Nang.",
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          }
+        ]
+      },
+      {
+        "title": "Krabi jungle & hot springs",
+        "summary": "Emerald pool and tiger cave.",
+        "segmentId": "th-krabi",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Emerald Pool · Hot Spring · Tiger Cave",
+            "description": "Private transfer with driver. Lunch included. Excluding guide & national park fees.",
+            "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Ao Nang night market food crawl",
+            "inclusion": "optional",
+            "price": 1800
+          }
+        ]
+      },
+      {
+        "title": "Fly to Bangkok",
+        "summary": "Short flight to the capital.",
+        "segmentId": "th-bangkok",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Flight Krabi–Bangkok · hotel check-in",
+            "description": "Domestic flight included in package fare class as quoted. Airport transfers both ends.",
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Chao Phraya dinner cruise",
+            "inclusion": "optional",
+            "price": 6500
+          }
+        ]
+      },
+      {
+        "title": "Bangkok temples & river",
+        "summary": "Grand Palace and longtail canals.",
+        "segmentId": "th-bangkok",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Grand Palace & Wat Pho with guide",
+            "description": "Dress code applies (shoulders & knees covered). Entrance fees included.",
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Tuk-tuk street food tour",
+            "description": "Small-group tasting tour — 8+ dishes. Excluding alcohol.",
+            "inclusion": "optional",
+            "price": 4200
+          }
+        ]
+      },
+      {
+        "title": "Departure",
+        "summary": "Flexible checkout aligned with your flight.",
+        "segmentId": "th-bangkok",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Private transfer to Bangkok airport",
+            "description": "Pickup timed to your international flight.",
+            "inclusion": "included"
+          }
+        ]
+      }
+    ]
+  },
+  "sri-lanka": {
+    "tripIncludes": "Arrival assistance at Colombo Airport · 6 nights in quoted hotel tier (or similar) on twin/triple sharing · Half board (breakfast & dinner on HB plan) · Private air-conditioned vehicle with English-speaking chauffeur guide · Fuel & local vehicle insurance · Complimentary gem gallery visit · Cultural show at Kandy (with gem museum visit) · Tea factory visit with tasting · Head massage at spice garden · Two 500ml water bottles per person per day · All applicable Sri Lankan government taxes. Entrance fees, tuk-tuk charges, camera/video permits, meals outside plan, and personal expenses are excluded unless stated.",
+    "segments": [
+      {
+        "id": "sl-kandy",
+        "locationName": "Kandy",
+        "nights": 1
+      },
+      {
+        "id": "sl-nuwara-eliya",
+        "locationName": "Nuwara Eliya",
+        "nights": 2
+      },
+      {
+        "id": "sl-bentota",
+        "locationName": "Bentota",
+        "nights": 2
+      },
+      {
+        "id": "sl-colombo",
+        "locationName": "Colombo",
+        "nights": 1
+      }
+    ],
+    "route": [
+      {
+        "label": "Kandy",
+        "transportToNext": "car",
+        "transportLabel": "Scenic drive to Nuwara Eliya (tea country)"
+      },
+      {
+        "label": "Nuwara Eliya",
+        "transportToNext": "car",
+        "transportLabel": "Hill descent to Bentota coast"
+      },
+      {
+        "label": "Bentota",
+        "transportToNext": "car",
+        "transportLabel": "Coastal transfer to Colombo"
+      },
+      {
+        "label": "Colombo"
+      }
+    ],
+    "days": [
+      {
+        "title": "Day 01 — Airport – Kandy",
+        "summary": "Welcome, Pinnawala, and Kandyan culture.",
+        "segmentId": "sl-kandy",
+        "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Airport meet & greet",
+            "description": "Meeting and greeting at the airport by your holiday representative.",
+            "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Transfer to Kandy via Pinnawala",
+            "description": "Private transfer from the airport toward Kandy with en-route stop at Pinnawala.",
+            "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Pinnawala Elephant Orphanage",
+            "description": "Visit the 24-acre orphanage and breeding centre — among the largest captive elephant herds in the world. Entrance fees payable locally unless quoted.",
+            "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Kandyan cultural dance performance",
+            "description": "Traditional dance, drumming, costumes, and fire-walking. Complimentary show ticket with gem gallery visit (per package inclusions).",
+            "image": "https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Radisson Hotel Kandy",
+            "description": "Deluxe Room · Half board (HB). Check-in / check-out 12:00 noon.",
+            "image": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+            "gallery": [
+              "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+            ],
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "radisson-hotel-kandy",
+            "roomTypeName": "Deluxe Room",
+            "mealPlan": "Half Board",
+            "mealType": "dinner",
+            "stayTier": "4 star"
+          }
+        ]
+      },
+      {
+        "title": "Day 02 — Kandy – Nuwara Eliya",
+        "summary": "Temple, city tour, Ramboda, tea factory, Gregory Lake.",
+        "segmentId": "sl-nuwara-eliya",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Temple of the Tooth Relic (Sri Dalada Maligawa)",
+            "description": "Sri Lanka's most sacred Buddhist temple. Dress modestly (shoulders & knees covered). Entrance fee payable locally.",
+            "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Kandy city tour",
+            "description": "Lake drive, gem museum, silk & batik shop, and Kandy viewpoint.",
+            "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Transfer Kandy to Nuwara Eliya",
+            "description": "Scenic hill-country drive to Nuwara Eliya.",
+            "image": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "Ramboda Falls",
+            "description": "109 m waterfall on the A5 at Ramboda Pass — photo stop en route to the tea country.",
+            "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "Tea factory visit & tasting",
+            "description": "Ceylon tea production tour with complimentary tasting experience (per package inclusions).",
+            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Gregory Lake",
+            "description": "Lake park walk, optional boat rides and leisure time at Nuwara Eliya's landmark lake.",
+            "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Araliya Red",
+            "description": "Deluxe Room · Half board (HB). Check-in / check-out 12:00 noon.",
+            "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+            "gallery": [
+              "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+            ],
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "araliya-red-nuwara-eliya",
+            "roomTypeName": "Deluxe Room",
+            "mealPlan": "Half Board",
+            "mealType": "dinner",
+            "stayTier": "4 star"
+          }
+        ]
+      },
+      {
+        "title": "Day 03 — Ella excursion",
+        "summary": "Nine Arch Bridge, Little Adam's Peak, Ravana zip line & falls.",
+        "segmentId": "sl-nuwara-eliya",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Transfer to Ella (scenic hill country)",
+            "description": "Day excursion drive through tea plantations toward Ella.",
+            "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Nine Arch Bridge",
+            "description": "Iconic colonial-era railway bridge — photography and optional train viewing.",
+            "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Little Adam's Peak",
+            "description": "Short scenic hike to a panoramic viewpoint over valleys and tea estates.",
+            "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Ravana zip line",
+            "description": "Zip line over Ella’s hill country with valley views (activity fee may apply locally).",
+            "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "Ravana Falls",
+            "description": "Spectacular waterfall linked to the Ramayana legend.",
+            "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Return to Nuwara Eliya",
+            "description": "Drive back to your Nuwara Eliya hotel after the Ella excursion.",
+            "image": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Araliya Red — night 2",
+            "description": "Deluxe Room · Half board (HB). Check-in / check-out 12:00 noon.",
+            "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+            "gallery": [
+              "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&q=80&w=1200"
+            ],
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "araliya-red-nuwara-eliya",
+            "roomTypeName": "Deluxe Room",
+            "mealPlan": "Half Board",
+            "mealType": "dinner",
+            "stayTier": "4 star"
+          }
+        ]
+      },
+      {
+        "title": "Day 04 — Nuwara Eliya to Bentota",
+        "summary": "Hakgala gardens, spice garden, coastal arrival.",
+        "segmentId": "sl-bentota",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Hakgala Botanical Gardens",
+            "description": "Second-largest botanical garden in Sri Lanka — cool climate, exotic plants, Ramayana legend.",
+            "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Transfer to Bentota (coastal route)",
+            "description": "Descent from the hills to Sri Lanka's south-west coast.",
+            "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "Spice garden visit",
+            "description": "Cinnamon, cardamom, pepper and medicinal plants — complimentary head massage (per package).",
+            "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Leisure at Bentota beach",
+            "description": "Unwind on the coast after your transfer (per tour highlights).",
+            "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Earl's Regent Beruwala",
+            "description": "Deluxe Room · Half board (HB). Check-in / check-out 12:00 noon.",
+            "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+            "gallery": [
+              "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+            ],
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "earls-regent-beruwala",
+            "roomTypeName": "Deluxe Room",
+            "mealPlan": "Half Board",
+            "mealType": "dinner",
+            "stayTier": "4 star"
+          }
+        ]
+      },
+      {
+        "title": "Day 05 — Bentota · Galle excursion",
+        "summary": "Water sports, turtles, Madu River, Galle Fort.",
+        "segmentId": "sl-bentota",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Bentota water sports",
+            "description": "Jet ski, banana boat, kayaking, windsurfing and river experiences — fees for activities may apply locally.",
+            "image": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Kosgoda sea turtle hatchery (KSTCP)",
+            "description": "Sea turtle conservation project — life cycle and release programmes. Entrance payable locally.",
+            "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Madu Ganga river safari",
+            "description": "Mangrove islands and village life on the Madu River. Boat safari entrance payable locally.",
+            "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "Galle Fort",
+            "description": "UNESCO-listed Dutch fort and ramparts — heritage walk with your chauffeur guide.",
+            "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Earl's Regent Beruwala — night 2",
+            "description": "Deluxe Room · Half board (HB). Check-in / check-out 12:00 noon.",
+            "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+            "gallery": [
+              "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+            ],
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "earls-regent-beruwala",
+            "roomTypeName": "Deluxe Room",
+            "mealPlan": "Half Board",
+            "mealType": "dinner",
+            "stayTier": "4 star"
+          }
+        ]
+      },
+      {
+        "title": "Day 06 — Bentota – Colombo",
+        "summary": "Gangaramaya Temple and Colombo city tour.",
+        "segmentId": "sl-colombo",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Transfer Bentota to Colombo",
+            "description": "Coastal highway transfer to the capital.",
+            "image": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Colombo city tour & shopping",
+            "description": "National Museum area, Galle Face Green, commercial districts and shopping stops.",
+            "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "Gangaramaya Temple",
+            "description": "Blend of Sri Lankan, Thai, Indian and Chinese architecture near Beira Lake.",
+            "image": "https://images.unsplash.com/photo-1587330979470-3595ac045ab0?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Radisson Hotel Colombo",
+            "description": "Superior Room · Half board (HB). Check-in / check-out 12:00 noon.",
+            "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+            "gallery": [
+              "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80&w=1200",
+              "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80&w=1200"
+            ],
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "radisson-hotel-colombo",
+            "roomTypeName": "Superior Room",
+            "mealPlan": "Half Board",
+            "mealType": "dinner",
+            "stayTier": "4 star"
+          }
+        ]
+      },
+      {
+        "title": "Day 07 — Departure",
+        "summary": "Free time and airport transfer.",
+        "segmentId": "sl-colombo",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Free time · final shopping",
+            "description": "Flexible time at the hotel or last-minute shopping before checkout (per departure day plan).",
+            "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity",
+            "leisure": true
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Airport departure transfer",
+            "description": "Checkout and private transfer to Bandaranaike International Airport for your onward flight.",
+            "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80&w=1200",
+            "inclusion": "included",
+            "itemType": "activity"
+          }
+        ]
+      }
+    ]
+  },
+  "singapore": [
+    {
+      "title": "Marina & Gardens",
+      "summary": "Modern Singapore highlights.",
+      "activities": [
+        {
+          "time": "Afternoon",
+          "title": "Gardens by the Bay & Marina Bay"
+        }
+      ]
+    },
+    {
+      "title": "Cultural Quarters",
+      "summary": "Chinatown, Little India, Kampong Glam.",
+      "activities": [
+        {
+          "time": "Day",
+          "title": "Guided heritage walk & hawker lunch"
+        }
+      ]
+    },
+    {
+      "title": "Sentosa Leisure",
+      "summary": "Island fun or resort day.",
+      "activities": [
+        {
+          "time": "Day",
+          "title": "Beach club or Sentosa attractions"
+        }
+      ]
+    },
+    {
+      "title": "Food & Night Safari",
+      "summary": "Culinary deep dive.",
+      "activities": [
+        {
+          "time": "Evening",
+          "title": "Optional Night Safari experience"
+        }
+      ]
+    },
+    {
+      "title": "Departure",
+      "summary": "Last-minute shopping at Changi.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Airport transfer"
+        }
+      ]
+    }
+  ],
+  "europe": {
+    "tripIncludes": "Return international flights from India (economy, quoted fare class), Schengen visa assistance, daily breakfast, 4★ central hotels in Paris & Amsterdam, private airport & station transfers, Paris–Amsterdam high-speed rail in standard premier, English-speaking local hosts, travel insurance (standard plan), and Ternigo concierge on WhatsApp 24/7.",
+    "segments": [
+      {
+        "id": "eu-paris",
+        "locationName": "Paris",
+        "nights": 2
+      },
+      {
+        "id": "eu-amsterdam",
+        "locationName": "Amsterdam",
+        "nights": 2
+      }
+    ],
+    "route": [
+      {
+        "label": "Paris",
+        "transportToNext": "train",
+        "transportLabel": "High-speed rail Paris Gare du Nord → Amsterdam Centraal (included)"
+      },
+      {
+        "label": "Amsterdam"
+      }
+    ],
+    "days": [
+      {
+        "title": "Bonjour Paris",
+        "summary": "Arrive in the City of Light — check in and ease into café culture.",
+        "segmentId": "eu-paris",
+        "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80",
+        "gallery": [
+          "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80",
+          "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80"
+        ],
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Arrive CDG/ORY · private transfer to hotel",
+            "description": "Meet your driver in arrivals. Luggage assistance to your hotel in the 7th / Marais / Opéra district (zone confirmed at booking).",
+            "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Le Marais boutique stay — check-in",
+            "description": "4★ room with daily breakfast. Porterage included where available.",
+            "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "stayTier": "4-Star Boutique — Le Marais",
+            "upgradeTitle": "Upgrade to Left Bank 5★ with Eiffel view",
+            "upgradePrice": 28500,
+            "gallery": [
+              "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80",
+              "https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80"
+            ],
+            "mealType": "breakfast"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Seine dinner cruise with live music",
+            "description": "Glass-roof boat, 3-course dinner. Excludes premium wine pairings.",
+            "image": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade?auto=format&fit=crop&q=80",
+            "inclusion": "optional",
+            "price": 12500,
+            "itemType": "restaurant",
+            "mealType": "dinner"
+          }
+        ]
+      },
+      {
+        "title": "Icons of Paris",
+        "summary": "Eiffel views, art, and patisserie — your classic Paris day.",
+        "segmentId": "eu-paris",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Eiffel Tower summit access with host",
+            "description": "Skip-the-line summit tickets and photo stops at Trocadéro. Dress for wind on the top deck.",
+            "image": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "place"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Bistro lunch near Les Invalides",
+            "description": "Set menu: entrée, plat, dessert. One soft drink included.",
+            "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "restaurant",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Noon to evening",
+            "timeSlot": "noon_to_evening",
+            "title": "Louvre masterpieces guided tour",
+            "description": "2.5-hour expert guide — Mona Lisa, Winged Victory, Denon wing highlights. Museum ticket included.",
+            "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&q=80",
+            "inclusion": "optional",
+            "price": 9800,
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Montmartre artists & Sacré-Cœur sunset walk",
+            "description": "Small-group walking tour ending at Place du Tertre.",
+            "image": "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&q=80",
+            "inclusion": "optional",
+            "price": 6200,
+            "itemType": "activity"
+          }
+        ]
+      },
+      {
+        "title": "Rail to Amsterdam",
+        "summary": "High-speed train north — canals and Dutch design await.",
+        "segmentId": "eu-amsterdam",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Checkout · transfer to Gare du Nord · Thalys/Eurostar to Amsterdam",
+            "description": "Standard premier seats, 1 checked bag per person. Host meets you on arrival at Centraal.",
+            "image": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Canal-ring hotel check-in",
+            "description": "4★ property near Nine Streets or Jordaan. Breakfast included daily.",
+            "image": "https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "stayTier": "4-Star Canal View",
+            "upgradeTitle": "Upgrade to luxury suite on Herengracht",
+            "upgradePrice": 22000,
+            "gallery": [
+              "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&q=80",
+              "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80"
+            ],
+            "mealType": "breakfast"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Private canal cruise with cheese & wine",
+            "description": "1-hour open boat, local cheeses, one glass of wine per guest.",
+            "image": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&q=80",
+            "inclusion": "optional",
+            "price": 8900,
+            "itemType": "activity"
+          }
+        ]
+      },
+      {
+        "title": "Amsterdam highlights",
+        "summary": "Museums, bikes, and golden-age architecture.",
+        "segmentId": "eu-amsterdam",
+        "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80",
+        "activities": [
+          {
+            "time": "Morning to evening",
+            "timeSlot": "morning_to_evening",
+            "title": "Rijksmuseum & Van Gogh combo day",
+            "description": "Timed entries, audio guides, and private transfer between museums. Lunch voucher at museum café.",
+            "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "place",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Noon",
+            "timeSlot": "noon",
+            "title": "Stroopwafel & coffee tasting",
+            "description": "Quick stop at Albert Cuyp market — snack included.",
+            "inclusion": "included",
+            "itemType": "restaurant",
+            "mealType": "snack"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Zaanse Schans windmills half-day extension",
+            "description": "Coach tour with clog workshop & cheese farm. Returns by 8 PM.",
+            "image": "https://images.unsplash.com/photo-1587330979470-3595ac045ab0?auto=format&fit=crop&q=80",
+            "inclusion": "optional",
+            "price": 11200,
+            "itemType": "activity"
+          }
+        ]
+      },
+      {
+        "title": "Departure",
+        "summary": "Flexible checkout — last stroll or airport shopping.",
+        "segmentId": "eu-amsterdam",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Hotel checkout · private transfer to Schiphol",
+            "description": "Pickup timed to your international flight. VIP fast-track security available as add-on at airport.",
+            "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Schiphol VIP lounge access (if flight afternoon)",
+            "description": "3-hour lounge pass, showers, hot buffet. Subject to terminal availability.",
+            "inclusion": "optional",
+            "price": 7500,
+            "itemType": "activity"
+          }
+        ]
+      }
+    ]
+  },
+  "goa": {
+    "tripIncludes": "Airport transfers, daily breakfast, beach resort stay, Ternigo concierge on WhatsApp, and curated nightlife & beach activity suggestions.",
+    "segments": [
+      {
+        "id": "goa-north",
+        "locationName": "North Goa",
+        "nights": 3
+      },
+      {
+        "id": "goa-south",
+        "locationName": "South Goa",
+        "nights": 2
+      }
+    ],
+    "route": [
+      {
+        "label": "North Goa",
+        "transportToNext": "car",
+        "transportLabel": "Scenic drive to South Goa"
+      },
+      {
+        "label": "South Goa"
+      }
+    ],
+    "days": [
+      {
+        "title": "Arrive in Goa",
+        "summary": "Check in near Baga / Calangute — evening free.",
+        "segmentId": "goa-north",
+        "activities": [
+          {
+            "time": "Afternoon",
+            "title": "Airport pickup & hotel check-in",
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "title": "Beach shack dinner & live music",
+            "inclusion": "included"
+          }
+        ]
+      },
+      {
+        "title": "Beach & water sports",
+        "summary": "Calangute or Baga beach day with optional adventures.",
+        "segmentId": "goa-north",
+        "activities": [
+          {
+            "time": "Morning",
+            "title": "Jet ski or parasailing (optional add-on)",
+            "inclusion": "optional",
+            "price": 3500
+          },
+          {
+            "time": "Evening",
+            "title": "Sunset at Anjuna or Vagator",
+            "inclusion": "included"
+          }
+        ]
+      },
+      {
+        "title": "North Goa nightlife",
+        "summary": "Clubs, cocktails, and coastal drives.",
+        "segmentId": "goa-north",
+        "activities": [
+          {
+            "time": "Evening",
+            "title": "Tito's Lane / club night (entry as per venue)",
+            "inclusion": "optional"
+          },
+          {
+            "time": "Night",
+            "title": "Private beach party setup (on request)",
+            "inclusion": "optional"
+          }
+        ]
+      },
+      {
+        "title": "South Goa unwind",
+        "summary": "Quieter beaches and resort time.",
+        "segmentId": "goa-south",
+        "activities": [
+          {
+            "time": "Morning",
+            "title": "Transfer to South Goa resort",
+            "inclusion": "included"
+          },
+          {
+            "time": "Afternoon",
+            "title": "Palolem or Colva beach leisure",
+            "inclusion": "included"
+          }
+        ]
+      },
+      {
+        "title": "Departure",
+        "summary": "Checkout and airport transfer.",
+        "segmentId": "goa-south",
+        "activities": [
+          {
+            "time": "Morning",
+            "title": "Private airport transfer",
+            "inclusion": "included"
+          }
+        ]
+      }
+    ]
+  },
+  "default": [
+    {
+      "title": "Arrival Day",
+      "summary": "Private transfer and orientation.",
+      "activities": [
+        {
+          "time": "Afternoon",
+          "title": "Hotel check-in & neighbourhood walk"
+        }
+      ]
+    },
+    {
+      "title": "Signature Experiences",
+      "summary": "Curated highlights with local expert.",
+      "activities": [
+        {
+          "time": "Day",
+          "title": "Guided sightseeing tailored to you"
+        }
+      ]
+    },
+    {
+      "title": "Free Exploration",
+      "summary": "Your pace — we stay on call.",
+      "activities": [
+        {
+          "time": "Day",
+          "title": "Flexible day with concierge support"
+        }
+      ]
+    },
+    {
+      "title": "Departure",
+      "summary": "Smooth checkout and transfer.",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "Airport transfer"
+        }
+      ]
+    }
+  ],
+  "bali-romantic-honeymoon": {
+    "tripIncludes": "Traditional flower garland welcome at airport · 10 nights hotel (Ubud 3N Freddie's, Gili 2N Ombak Sunset, Kuta 5N The One Legian) · Daily breakfast from Day 2 · Meals stated on itinerary (Day 2 & 3 activity lunches, Day 8 Penida fixed-menu lunch) · Private AC airport & inter-hotel transfers · Padang Bai ↔ Gili speedboat (Golden Queen Baruna Amertha per PDF) · Sightseeing & activities listed day-by-day · Tanjung Benoa water sports (banana · jet ski · parasailing) · Uluwatu & Kecak · full-day Nusa Penida west coast · Ulun Danu Beratan & Tanah Lot · Denpasar city highlights · Entrance fees for specified sightseeing (per PDF) · One 600 ml water/adult/day on Bali mainland tours · Basic English-speaking driver",
+    "tripExcludes": "International airfare · Visa on arrival · Bali tourism levy · TCS · Personal expenses & optional activities · Gili harbour taxes (IDR 10k Padang Bai / IDR 20k Gili per PDF) · Nusa Penida retribution & beach levies unless prepaid · NYE compulsory gala at The One Legian (~USD 18/adult, USD 15/child 4–11) · Optional Jimbaran Indian candlelight dinner (on request at booking) · Optional professional guide USD 180 · Late-night / extra waiting charges · Version 1 alternate hotels unless upgraded",
+    "segments": [
+      {
+        "id": "bh-ubud",
+        "locationName": "Ubud",
+        "nights": 3
+      },
+      {
+        "id": "bh-gili",
+        "locationName": "Gili Trawangan",
+        "nights": 2
+      },
+      {
+        "id": "bh-kuta",
+        "locationName": "Kuta / Legian",
+        "nights": 5
+      }
+    ],
+    "route": [
+      {
+        "label": "Ubud",
+        "transportToNext": "car",
+        "transportLabel": "Padang Bai · Golden Queen speedboat to Gili Trawangan"
+      },
+      {
+        "label": "Gili Trawangan",
+        "transportToNext": "ferry",
+        "transportLabel": "Return speedboat to Padang Bai · private transfer to Kuta"
+      },
+      {
+        "label": "Kuta / Legian"
+      }
+    ],
+    "days": [
+      {
+        "title": "Day 01 — Welcome to Bali",
+        "summary": "Flower garland welcome · private transfer · Freddie's Villas Ubud.",
+        "segmentId": "bh-ubud",
+        "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200",
+        "activities": [
+          {
+            "time": "Afternoon",
+            "timeSlot": "afternoon",
+            "title": "Ngurah Rai International Airport welcome",
+            "description": "Traditional Balinese flower garland welcome · private air-conditioned transfer to Ubud · hotel check-in · relax on first evening together. Arrival transfers per PDF: 7:00 AM–7:30 PM window; driver ~45–60 min after landing (max wait 2 hours).",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Freddie's Villas Ubud",
+            "description": "One Bedroom Private Pool Villa Daily breakfast. Floating breakfast for two per PDF when hotel is informed in advance.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "freddies-villas-ubud",
+            "roomTypeName": "One Bedroom Private Pool Villa",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 02 — Bali natural wonders & romantic jungle swing",
+        "summary": "Kintamani · plantations · terraces · waterfall · swings · lunch included.",
+        "segmentId": "bh-ubud",
+        "activities": [
+          {
+            "time": "Full day",
+            "timeSlot": "full_day",
+            "title": "Kintamani · coffee & spice · Tegalalang · Tegenungan · jungle swings",
+            "description": "Kintamani Viewpoint (Mount Batur) · Coffee & Spice Plantation · Tegalalang Rice Terrace · Tegenungan Waterfall · Bali Jungle Swing (3 adult swings, couple swing, nests & scenic platforms per PDF). Pickup ~8:30–9:00 AM · up to ~10 hours.",
+            "inclusion": "included",
+            "itemType": "activity",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Afternoon",
+            "timeSlot": "afternoon",
+            "title": "Included lunch on tour",
+            "description": "Local Indonesian lunch, coffee, tea and drinking water per PDF.",
+            "inclusion": "included",
+            "itemType": "restaurant",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Freddie's Villas Ubud (night 2)",
+            "description": "One Bedroom Private Pool Villa Daily breakfast.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "freddies-villas-ubud",
+            "roomTypeName": "One Bedroom Private Pool Villa",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 03 — Little adventure together",
+        "summary": "Double-sharing ATV · activity lunch.",
+        "segmentId": "bh-ubud",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Bali ATV / quad adventure (double-sharing)",
+            "description": "Winding tracks, rice fields, jungle, mud & water trails, cave route. Pickup ~9:00–10:00 AM · ~90 min activity (~60–70 min riding) · small local lunch included. Age/weight limits per PDF.",
+            "inclusion": "included",
+            "itemType": "activity",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Freddie's Villas Ubud (night 3)",
+            "description": "One Bedroom Private Pool Villa Daily breakfast.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "freddies-villas-ubud",
+            "roomTypeName": "One Bedroom Private Pool Villa",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 04 — Ubud to Gili Trawangan",
+        "summary": "Padang Bai · Golden Queen speedboat.",
+        "segmentId": "bh-gili",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Checkout · Padang Bai · speedboat to Gili",
+            "description": "Pickup Ubud ~6:30–7:00 AM · road ~90–120 min · harbour check-in ~8:30–9:00 AM · departure ~9:15–9:30 AM · arrival Gili ~11:00–11:15 AM (Golden Queen Baruna Amertha). Gili harbour-to-hotel transfer not included per PDF.",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Hotel Ombak Sunset",
+            "description": "Deluxe Terrace Room Daily breakfast. Honeymoon flower arrangement & cake subject to confirmation.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "hotel-ombak-sunset-gili",
+            "roomTypeName": "Deluxe Terrace Room",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 05 — Gili Trawangan · a day just for two",
+        "summary": "Leisure at your pace.",
+        "segmentId": "bh-gili",
+        "activities": [
+          {
+            "time": "Full day",
+            "timeSlot": "full_day",
+            "title": "Gili Trawangan leisure",
+            "description": "Beach walk · relax by the sea · optional water activities at additional cost · cafés & sunset atmosphere. No vehicle transfers or lunch/dinner arranged per PDF.",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "Hotel Ombak Sunset (night 2)",
+            "description": "Deluxe Terrace Room Daily breakfast.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "hotel-ombak-sunset-gili",
+            "roomTypeName": "Deluxe Terrace Room",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 06 — Gili to Kuta",
+        "summary": "Return boat · The One Legian check-in.",
+        "segmentId": "bh-kuta",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Checkout · Gili Harbour · speedboat to Bali · Kuta transfer",
+            "description": "Harbour check-in ~10:20 AM · departure ~11:20 AM · Padang Bai ~1:45 PM · private transfer to Kuta hotel (Golden Queen Baruna Amertha). Hotel-to-Gili harbour transfer not included per PDF.",
+            "inclusion": "included",
+            "itemType": "transport"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "The One Legian Bali",
+            "description": "Superior Room (without extra bed) Daily breakfast. Indian breakfast items · swan towel honeymoon setup per PDF.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "the-one-legian-bali",
+            "roomTypeName": "Superior Room (without extra bed)",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 07 — Ocean adventures · Uluwatu romance",
+        "summary": "Tanjung Benoa water sports · Uluwatu · Karang Boma · Kecak.",
+        "segmentId": "bh-kuta",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Tanjung Benoa water sports",
+            "description": "Banana boat (1 round) · jet ski (1 round) · parasailing (1 minute flying). Pickup ~10:00–11:00 AM · min 2 participants · ages 9+ for water sports per PDF.",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Afternoon",
+            "timeSlot": "afternoon",
+            "title": "Uluwatu temple · Karang Boma Cliff · Kecak fire dance",
+            "description": "Cliff temple over the Indian Ocean · ocean views from Karang Boma · traditional Kecak ~6:00 PM. Max tour ~9 hours · departure Uluwatu ~5:00 PM per PDF.",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "The One Legian Bali (night 2)",
+            "description": "Superior Room (without extra bed) Daily breakfast.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "the-one-legian-bali",
+            "roomTypeName": "Superior Room (without extra bed)",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 08 — Nusa Penida full-day excursion",
+        "summary": "West coast icons · fixed lunch · return to Kuta.",
+        "segmentId": "bh-kuta",
+        "activities": [
+          {
+            "time": "Full day",
+            "timeSlot": "full_day",
+            "title": "West Nusa Penida tour from Kuta",
+            "description": "Pickup ~5:45–6:45 AM (tentative ~6:15 AM) · shared speedboat ~8:00 AM · Kelingking Beach · Angel's Billabong · Broken Beach · Bubu Beach · fixed-menu lunch · harbour return ~2:00–2:30 PM · tentative return boat ~4:30 PM · private transfer to Kuta hotel. Retribution & beach levies per PDF if payable locally.",
+            "inclusion": "included",
+            "itemType": "activity",
+            "mealType": "lunch"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "The One Legian Bali (night 3)",
+            "description": "Superior Room (without extra bed) Daily breakfast.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "the-one-legian-bali",
+            "roomTypeName": "Superior Room (without extra bed)",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 09 — Lakeside & sea temples · New Year's Eve",
+        "summary": "Ulun Danu Beratan · Tanah Lot · optional NYE gala.",
+        "segmentId": "bh-kuta",
+        "activities": [
+          {
+            "time": "Full day",
+            "timeSlot": "full_day",
+            "title": "Ulun Danu Beratan · Tanah Lot sunset",
+            "description": "Lakeside temple in the mountains (optional lake boating extra) · iconic sea temple at sunset. Pickup ~9:30–10:00 AM · up to ~9 hours · return to hotel for NYE plans.",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "New Year's Eve gala dinner (hotel)",
+            "description": "Not included unless confirmed. The One Legian compulsory gala ~USD 18/adult · USD 15/child (4–11) per PDF.",
+            "inclusion": "optional",
+            "itemType": "restaurant",
+            "mealType": "dinner"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "The One Legian Bali (night 4)",
+            "description": "Superior Room (without extra bed) Daily breakfast.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "the-one-legian-bali",
+            "roomTypeName": "Superior Room (without extra bed)",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 10 — Welcome 2027 · Denpasar city tour",
+        "summary": "Relaxed morning · half-day Denpasar.",
+        "segmentId": "bh-kuta",
+        "activities": [
+          {
+            "time": "Morning",
+            "timeSlot": "morning",
+            "title": "Relaxed start at the hotel",
+            "description": "Easy morning together before city sightseeing.",
+            "leisure": true,
+            "inclusion": "included"
+          },
+          {
+            "time": "Afternoon",
+            "timeSlot": "afternoon",
+            "title": "Denpasar city tour (half day)",
+            "description": "Kumbasari Traditional Market · Puputan Square · Bajra Sandhi Monument (exterior only — interior entrance not included). Pickup ~10:00 AM · up to ~5 hours per PDF.",
+            "inclusion": "included",
+            "itemType": "activity"
+          },
+          {
+            "time": "Evening",
+            "timeSlot": "evening",
+            "title": "The One Legian Bali (night 5)",
+            "description": "Superior Room (without extra bed) Daily breakfast.",
+            "inclusion": "included",
+            "itemType": "hotel",
+            "propertySlug": "the-one-legian-bali",
+            "roomTypeName": "Superior Room (without extra bed)",
+            "mealPlan": "Bed & Breakfast",
+            "mealType": "breakfast",
+            "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1200"
+          }
+        ]
+      },
+      {
+        "title": "Day 11 — Farewell Bali",
+        "summary": "Checkout · airport transfer.",
+        "segmentId": "bh-kuta",
+        "activities": [
+          {
+            "time": "Morning to noon",
+            "timeSlot": "morning_to_noon",
+            "title": "Checkout · Ngurah Rai airport transfer",
+            "description": "Check out by 12:00 noon · private transfer to airport for onward flight. Departure transfers 7:00 AM–7:30 PM per PDF · max wait 45 min · night surcharges before 10 AM / after 10 PM may apply.",
+            "inclusion": "included",
+            "itemType": "transport"
+          }
+        ]
+      }
+    ]
+  }
+}

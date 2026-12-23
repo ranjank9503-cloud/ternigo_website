@@ -1,0 +1,127 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trip feedback · Ternigo</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav{display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:12px;color:#4B5B6E;text-decoration:none;font-weight:500;font-size:15px}
+.nav:hover{background:#E8F4FC;color:#051C33}.nav.on{background:#E8F4FC;color:#051C33;font-weight:600}
+.sub{display:block;padding:9px 12px;border-radius:10px;color:#4B5B6E;text-decoration:none;font-size:14px;font-weight:500}
+.sub:hover{background:#fff;color:#051C33}.sub.on{background:#fff;color:#051C33;font-weight:600;box-shadow:inset 3px 0 0 #051C33}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-over{background:#FDECEA;color:#B42318}.c-today{background:#FFF4E0;color:#8A5300}.c-up{background:#E8F4FC;color:#051C33}.c-ok{background:#E3F4F2;color:#0F6E66}
+.av{width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:#E8F4FC;color:#051C33}
+.muted{color:#4B5B6E}
+th{font-size:13px;font-weight:600;color:#4B5B6E;text-align:left;padding:10px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap}
+td{font-size:14px;padding:11px 16px;border-bottom:1px solid #DCE3EA;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ok{color:#0F6E66;font-weight:700}.no{color:#7A8899}
+.c-g{background:#F1F4F7;color:#4B5B6E}
+.tab{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:12px 12px 0 0;border:1px solid #DCE3EA;border-bottom:0;background:#F8FAFC;font-weight:600;font-size:14px;color:#4B5B6E;text-decoration:none}
+.tab.on{background:#fff;color:#051C33;box-shadow:inset 0 3px 0 #051C33}
+.li{display:grid;grid-template-columns:90px 1fr 140px 110px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.li .t{font-size:12px;font-weight:700;color:#4B5B6E;letter-spacing:.04em}
+.li .r{text-align:right;font-variant-numeric:tabular-nums}
+.chg{background:#FFF4E0;box-shadow:-12px 0 0 #FFF4E0,12px 0 0 #FFF4E0;border-left:3px solid #8A5300;padding-left:9px;margin-left:-12px}
+.add{background:#E3F4F2;box-shadow:-12px 0 0 #E3F4F2,12px 0 0 #E3F4F2;border-left:3px solid #0F6E66;padding-left:9px;margin-left:-12px}
+.del{color:#4B5B6E;text-decoration:line-through}
+.sum{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;font-variant-numeric:tabular-nums}
+.vrow{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.inp{font:inherit;font-size:14px;height:40px;border:1.5px solid #7A8899;border-radius:10px;padding:0 10px;color:#051C33;background:#fff;box-sizing:border-box}
+.ok{color:#0F6E66;font-weight:700}
+.seg{flex:1;display:flex;flex-direction:column;gap:8px;font-size:13px;min-width:0}
+.seg .b{display:block;height:6px;border-radius:999px;background:#DCE3EA}
+.seg.d .b{background:#0F6E66}.seg.c .b{background:#051C33}.seg.w .b{background:#8A5300}
+.seg b{font-size:13px}
+.ln{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #DCE3EA;font-size:14px}
+.ln:last-child{border-bottom:0}
+.g{flex:1;min-width:0}
+.lab{font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E}
+.ic{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none;font-weight:700;font-size:14px}
+.ic.d{background:#E3F4F2;color:#0F6E66}.ic.w{background:#FFF4E0;color:#8A5300}.ic.x{background:#FDECEA;color:#B42318}.ic.n{background:#F1F4F7;color:#4B5B6E}
+.sw{width:40px;height:24px;border-radius:999px;background:#7A8899;position:relative;flex:none;display:inline-block;vertical-align:middle}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(5,28,51,.3)}
+.sw.on{background:#0F6E66}.sw.on::after{left:19px}
+.st-cell{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600}
+.step{border:1px solid #DCE3EA;border-radius:16px;padding:14px 16px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.step.t{border:1.5px solid #051C33}
+.step .k{font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E;display:flex;align-items:center;gap:8px}
+.wire{width:2px;height:18px;background:#7A8899;margin-left:26px}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;min-width:0}
+.box{height:40px;border:1.5px solid #7A8899;border-radius:10px;padding:0 12px;font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px;background:#fff;color:#051C33;box-sizing:border-box;white-space:nowrap;overflow:hidden}
+.box.ta{display:block;height:auto;min-height:40px;padding:10px 12px;white-space:normal;line-height:21px;align-items:flex-start}
+.pill{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;border:1px solid #DCE3EA;background:#F8FAFC;font-size:13px;font-weight:500;white-space:nowrap}
+.var{display:inline-block;padding:0 6px;border-radius:6px;background:#E8F4FC;color:#0B5CAD;font-weight:600;font-size:13px}
+.sm{height:36px;padding:0 16px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;border:1.5px solid #7A8899;background:#fff;color:#051C33;display:inline-flex;align-items:center;gap:6px;text-decoration:none;white-space:nowrap;cursor:pointer}
+.sm.q{border-color:transparent;background:transparent;color:#0B5CAD;padding:0 8px}
+.kpi{padding:16px 18px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpi b{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:26px;line-height:34px}
+.gh td{background:#F8FAFC;font-size:12px;font-weight:700;letter-spacing:.06em;color:#4B5B6E;padding:8px 16px}
+.cell{height:52px;border-radius:10px;display:flex;flex-direction:column;justify-content:center;padding:0 8px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;overflow:hidden}
+.s-m{background:#E8F4FC;color:#051C33}.s-l{background:#DCEBFA;color:#051C33}.s-o{background:#F1F4F7;color:#4B5B6E}.s-v{background:#FFF4E0;color:#8A5300}.s-h{background:#FDECEA;color:#B42318}.s-c{background:#E3F4F2;color:#0F6E66}
+.auto{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:999px;background:#F1F4F7;color:#051C33;font-size:12px;font-weight:600;white-space:nowrap}
+.spec-l{font-size:12px;font-weight:700;letter-spacing:.06em;color:#0B5CAD;text-transform:uppercase}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#051C33;min-width:0}
+.fl .opt-l{font-weight:400;color:#4B5B6E}
+.in{height:44px;box-sizing:border-box;padding:0 12px;border:1.5px solid #7A8899;border-radius:12px;font:inherit;font-weight:400;font-size:15px;background:#fff;color:#051C33;width:100%;display:flex;align-items:center;gap:8px;white-space:nowrap;overflow:hidden}
+.in.ph{color:#7A8899}.in.ok{border-color:#0F6E66}.in.bad{border-color:#B42318;box-shadow:0 0 0 3px #FDECEA}.in.foc{border-color:#0B5CAD;box-shadow:0 0 0 3px #CFE4F7}.in.dis{background:#F1F4F7;border-color:#DCE3EA;color:#7A8899}
+.in.ta{height:auto;min-height:88px;padding:10px 12px;white-space:normal;display:block;line-height:22px}
+.help{font-size:13px;font-weight:400;color:#4B5B6E;line-height:19px}
+.v-ok{font-size:13px;font-weight:600;color:#0F6E66}.v-bad{font-size:13px;font-weight:600;color:#B42318}
+.opt{height:38px;padding:0 14px;border-radius:999px;border:1.5px solid #7A8899;background:#fff;font:inherit;font-size:14px;font-weight:600;color:#051C33;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.opt.on{background:#051C33;border-color:#051C33;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.sgc{display:inline-flex;border:1.5px solid #7A8899;border-radius:12px;overflow:hidden}
+.sgc span{padding:0 14px;height:40px;display:flex;align-items:center;font-size:14px;font-weight:600;border-left:1.5px solid #7A8899;white-space:nowrap}
+.sgc span:first-child{border-left:0}.sgc span.on{background:#051C33;color:#fff}
+.rc{border:1.5px solid #DCE3EA;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px}
+.rc.on{border-color:#051C33;box-shadow:inset 0 0 0 1px #051C33;background:#F8FAFC}
+.rc .dot{width:18px;height:18px;border-radius:50%;border:2px solid #7A8899;flex:none;margin-top:1px;box-sizing:border-box}
+.rc.on .dot{border:6px solid #051C33}
+.cb{width:20px;height:20px;border-radius:6px;border:2px solid #7A8899;flex:none;display:grid;place-items:center;box-sizing:border-box;color:#fff;font-size:13px;font-weight:700}
+.cb.on{background:#051C33;border-color:#051C33}
+.cbr{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:20px}
+.fsec{display:flex;flex-direction:column;gap:14px;padding:20px 0;border-bottom:1px solid #DCE3EA}
+.fsec:last-child{border-bottom:0}
+.fsec h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:16px;line-height:22px;margin:0;display:flex;align-items:center;gap:10px}
+.fsec h3 .n{width:24px;height:24px;border-radius:50%;background:#E8F4FC;color:#051C33;font-size:12px;display:grid;place-items:center;flex:none}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.impact{background:#F8FAFC;border:1px solid #DCE3EA;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
+.impact .r{display:flex;gap:10px}
+.kbd{display:inline-block;padding:1px 6px;border-radius:6px;border:1px solid #DCE3EA;background:#F8FAFC;font-size:12px;font-weight:600;color:#4B5B6E}
+.tagx{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 6px 0 12px;border-radius:999px;background:#E8F4FC;font-size:13px;font-weight:600}
+.tagx b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;color:#4B5B6E}
+.drop{border:1.5px dashed #7A8899;border-radius:14px;padding:16px;display:flex;align-items:center;gap:12px;font-size:14px;background:#F8FAFC}
+.v-warn{font-size:13px;font-weight:600;color:#8A5300;line-height:19px}
+.in.m{height:48px;font-size:16px}.opt.m{height:44px;font-size:15px}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 480px; margin: 0 auto; min-height: 1300px; background: #F8FAFC; display: flex; flex-direction: column; font-family: Inter, sans-serif; color: #051C33">
+  <header style="background: #fff; border-bottom: 1px solid #DCE3EA; padding: 14px 20px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; justify-content: space-between; align-items: center"><img src="./assets/b1fbdd7870b688f3be20b34adaf17ea3.png" alt="Ternigo Trips" style="width: 110px; height: auto"><span class="help">About 2 minutes</span></div><div><h1 class="h" style="font-size: 22px; line-height: 30px">Welcome back, Aarav!</h1><p class="help" style="margin: 2px 0 0">How was Bali? Meera reads every answer.</p></div></header>
+  <main style="flex: 1; padding: 20px; display: flex; flex-direction: column; gap: 18px"><div class="fl"><span>How likely are you to recommend us to a friend?</span><div style="display: grid; grid-template-columns: repeat(11, 1fr); gap: 3px"><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">0</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">1</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">2</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">3</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">4</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">5</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">6</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">7</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">8</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #051C33; background: #051C33; color: #fff">9</span><span style="height: 40px; border-radius: 8px; display: grid; place-items: center; font-size: 14px; font-weight: 700; border: 1.5px solid #7A8899; background: #fff; color: #051C33">10</span></div><div style="display: flex; justify-content: space-between" class="help"><span>Not likely</span><span>Very likely</span></div></div><div class="fl"><span>What made it great? <span class="opt-l">(optional)</span></span><div class="chips"><span class="opt m on">Hotels</span><span class="opt m on">Meera, my Travel Expert</span><span class="opt m">Activities</span><span class="opt m">Transfers</span><span class="opt m">Value for money</span><span class="opt m">Planning was easy</span></div><span class="help">Pick any</span></div><div class="fl"><span>Rate each part</span><div><div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #DCE3EA; font-size: 15px"><span>Hotels</span><span style="font-size: 22px; letter-spacing: 2px" aria-label="5 of 5"><span style="color: #E8A400">★★★★★</span><span style="color: #DCE3EA"></span></span></div><div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #DCE3EA; font-size: 15px"><span>Activities</span><span style="font-size: 22px; letter-spacing: 2px" aria-label="4 of 5"><span style="color: #E8A400">★★★★</span><span style="color: #DCE3EA">★</span></span></div><div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #DCE3EA; font-size: 15px"><span>Transfers</span><span style="font-size: 22px; letter-spacing: 2px" aria-label="5 of 5"><span style="color: #E8A400">★★★★★</span><span style="color: #DCE3EA"></span></span></div><div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #DCE3EA; font-size: 15px"><span>Meera Iyer</span><span style="font-size: 22px; letter-spacing: 2px" aria-label="5 of 5"><span style="color: #E8A400">★★★★★</span><span style="color: #DCE3EA"></span></span></div></div></div><div class="fl"><span>Tell us more <span class="opt-l">(optional)</span></span><span class="in ta ">The villa in Ubud was beyond what we imagined. The moved Nusa Penida day worked out perfectly.</span></div><div class="fl"><span>Can we share your words?</span><div style="display: flex; flex-direction: column; gap: 8px"><div class="rc on" role="radio" aria-checked="true"><span class="dot"></span><div><b>Yes, with my first name</b><div class="help">“Aarav, Bali, March 2027”</div></div></div><div class="rc" role="radio" aria-checked="false"><span class="dot"></span><div><b>Keep it private</b><div class="help">Only the Ternigo team sees it</div></div></div></div></div></main>
+  <footer style="margin-top: auto; background: #fff; border-top: 1px solid #DCE3EA; padding: 12px 20px 20px; display: flex; flex-direction: column; gap: 8px"><a href="#" class="tt-btn tt-btn-primary" style="width: 100%; justify-content: center; text-decoration: none; box-sizing: border-box">Send feedback</a><span class="help" style="text-align: center">Next: a 1-tap link to post a Google review, if you’d like</span></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1300}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

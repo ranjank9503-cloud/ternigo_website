@@ -1,0 +1,215 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--brand-navy:#051c33;--brand-ocean:#0b5cad;--brand-sky:#7cc4f0;--brand-orange:#f65b22;--brand-ember:#b83f0e;--brand-gold:#ffb547;--brand-arctic:#f8fafc;--brand-mist:#e8f4fc;--brand-slate:#4b5b6e;--brand-deep:#051c33;--surface:#f8fafc;--surface-raised:#ffffff;--surface-soft:#e8f4fc;--surface-inverse:#051c33;--ink:#051c33;--ink-muted:#4b5b6e;--ink-inverse:#ffffff;--line:#dce3ea;--line-strong:#7a8899;--action:#f65b22;--action-hover:#f77a4a;--on-action:#051c33;--action-secondary:#0b5cad;--on-action-secondary:#ffffff;--link:#0b5cad;--accent-text:#b83f0e;--highlight:#ffb547;--focus-ring:#0b5cad;--status-success:#0f6e66;--status-success-soft:#e3f4f2;--status-warning:#8a5300;--status-warning-soft:#fff4e0;--status-danger:#b42318;--status-danger-soft:#fdecea;--status-info:#0b5cad;--status-info-soft:#e8f4fc;--shadow-card:0 1px 2px rgba(5,28,51,0.06), 0 6px 16px rgba(5,28,51,0.08);--shadow-pop:0 12px 32px rgba(5,28,51,0.18);--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:24px;--space-6:32px;--space-7:48px;--space-8:64px;--space-9:96px;--radius-sm:6px;--radius-md:12px;--radius-lg:20px;--radius-pill:999px;--control-sm:36px;--control-md:44px;--control-lg:52px;--content-max:1200px;--reading-max:720px;--font-display:"Plus Jakarta Sans", "Inter", system-ui, sans-serif;--font-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--text-display:800 56px/64px var(--font-display);--text-h1:700 40px/48px var(--font-display);--text-h2:700 30px/38px var(--font-display);--text-h3:700 22px/30px var(--font-display);--text-body-lg:400 18px/28px var(--font-body);--text-body:400 16px/26px var(--font-body);--text-label:600 16px/24px var(--font-body);--text-caption:400 14px/20px var(--font-body);--text-price:600 28px/32px var(--font-body);--text-social-headline:800 96px/1.05 var(--font-display);--text-social-subhead:500 48px/1.25 var(--font-body);--text-social-body:500 40px/1.35 var(--font-body);--text-social-eyebrow:700 30px/1.2 var(--font-body);--text-social-price:700 84px/1 var(--font-body);--text-social-small:400 28px/1.3 var(--font-body);--text-video-title:800 104px/1.05 var(--font-display);--text-video-subtitle:700 52px/1.2 var(--font-body);--text-video-lower-third:600 40px/1.2 var(--font-body);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tasks · Ternigo CRM</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/ternigo/components/bundle.css">
+<script src="ds/ternigo/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap">
+<style>
+body{margin:0;background:#F8FAFC;color:#051C33;font-family:Inter,system-ui,sans-serif}
+a{color:#0B5CAD}a:hover{color:#051C33}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #0B5CAD;outline-offset:2px}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.nav{display:flex;align-items:center;gap:12px;height:44px;padding:0 12px;border-radius:12px;color:#4B5B6E;text-decoration:none;font-weight:500;font-size:15px}
+.nav:hover{background:#E8F4FC;color:#051C33}.nav.on{background:#E8F4FC;color:#051C33;font-weight:600}
+.card{background:#fff;border:1px solid #DCE3EA;border-radius:20px;box-shadow:0 1px 2px rgba(5,28,51,.06),0 6px 16px rgba(5,28,51,.08)}
+.h{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:700;margin:0}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:13px;font-weight:600;white-space:nowrap}
+.c-over{background:#FDECEA;color:#B42318}.c-today{background:#FFF4E0;color:#8A5300}.c-up{background:#E8F4FC;color:#051C33}
+.av{width:28px;height:28px;border-radius:999px;display:grid;place-items:center;font-weight:700;font-size:12px;flex:none;background:#E8F4FC;color:#051C33}
+.muted{color:#4B5B6E}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pill{height:36px;padding:0 16px;border-radius:999px;border:1.5px solid #7A8899;background:#fff;font:inherit;font-size:14px;font-weight:600;color:#051C33}
+.grp{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:14px 20px 6px;display:flex;gap:8px;align-items:center}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 20px;border-top:1px solid #DCE3EA;font-size:14px}
+.row input{width:20px;height:20px;accent-color:#0B5CAD;margin:0}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:10px 12px;font-size:14px;margin:0}.kv dt{color:#4B5B6E}.kv dd{margin:0;font-weight:500}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*resp-start · responsive layer: 1440 design, 1366/1280 laptop, 1024 tablet landscape (minimum for staff screens)*/
+img{max-width:100%}
+nav[aria-label="Main"]{flex:0 0 240px!important;max-width:none!important}
+nav[aria-label="Settings"]{flex:0 0 220px!important}
+:where(.card,section,div):has(> table){overflow-x:auto}
+[style*="overflow: hidden"]:has(table):not(.clipframe){overflow-x:auto!important}
+nav[aria-label="Journey sections"]{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+nav[aria-label="Journey sections"] .tab{white-space:nowrap;flex:none}
+[role="tablist"]{flex-wrap:wrap}
+.tt-btn,button{white-space:nowrap}
+h1.h{text-wrap:balance}
+main > div:first-child:has(h1){flex-wrap:nowrap!important;align-items:center!important}
+main > div:first-child:has(h1) > div:first-child{flex:1 1 auto;min-width:0}
+main > div:first-child:has(h1) > :last-child{flex:none}
+@media (max-width:1366px){
+ nav[aria-label="Main"]{flex-basis:220px!important;padding-left:12px!important;padding-right:12px!important}
+ nav[aria-label="Settings"]{flex-basis:204px!important;padding-left:8px!important;padding-right:8px!important}
+ main{padding-left:24px!important;padding-right:24px!important}
+ th{padding:10px 12px}td{padding:11px 12px}
+}
+@media (max-width:1280px){
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]){flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"]:has(+ nav[aria-label="Settings"]) > div:last-child > div{display:none}
+ [style*="grid-template-columns: minmax(0, 1fr) 400px"]{grid-template-columns:minmax(0,1fr) 340px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 380px"]{grid-template-columns:minmax(0,1fr) 320px!important}
+}
+@media (max-width:1100px){
+ nav[aria-label="Main"]{flex-basis:76px!important;padding:20px 14px!important;align-items:center}
+ nav[aria-label="Main"] img{width:44px!important;height:44px!important;object-fit:cover;object-position:left center;margin:0 0 20px!important}
+ nav[aria-label="Main"] .nav{font-size:0!important;width:48px;padding:0!important;justify-content:center;gap:0}
+ nav[aria-label="Main"] > div:last-child{padding:12px 0!important;justify-content:center}
+ nav[aria-label="Main"] > div:last-child > div{display:none}
+ nav[aria-label="Settings"]{flex-basis:196px!important}
+ nav[aria-label="Settings"] .sub{font-size:13px;padding:8px 10px}
+ main{padding:24px 20px 32px!important}
+ [style*="grid-template-columns: minmax(0, 1fr) 4"],[style*="grid-template-columns: minmax(0, 1fr) 3"]{grid-template-columns:minmax(0,1fr) 300px!important}
+ [style*="grid-template-columns: 320px minmax(0, 1fr)"]{grid-template-columns:260px minmax(0,1fr)!important}
+ [style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ [style*="grid-template-columns: 180px repeat(7"]{grid-template-columns:132px repeat(7,minmax(0,1fr))!important}
+ h1.h[style*="font-size: 28px"]{font-size:24px!important;line-height:32px!important}
+}
+@media (max-width:760px){
+ main > div:first-child:has(h1){flex-wrap:wrap!important}
+ nav[aria-label="Main"],nav[aria-label="Settings"]{display:none!important}
+ main{padding:16px 16px 32px!important}
+ [style*="grid-template-columns"]:not(.keep-grid){grid-template-columns:minmax(0,1fr)!important}
+}
+/* screen-specific */
+
+/*resp-end*/
+</style>
+</helmet>
+<div style="display: flex; flex-wrap: wrap; min-height: 100vh; background: #F8FAFC">
+
+<nav aria-label="Main" style="flex: 1 1 240px; max-width: 100%; box-sizing: border-box; background: #FFFFFF; border-right: 1px solid #DCE3EA; padding: 24px 16px; display: flex; flex-direction: column; gap: 4px">
+  <img src="./assets/b1fbdd7870b688f3be20b34adaf17ea3.png" alt="Ternigo Trips" style="width: 150px; height: auto; margin: 0 12px 24px">
+      <a class="nav" href="Main.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2"></path></svg>My Day</a>
+  <a class="nav" href="Dash-TravelExpert.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"></rect><rect x="14" y="3" width="7" height="5" rx="1"></rect><rect x="14" y="12" width="7" height="9" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect></svg>Dashboard</a>
+  <a class="nav" href="Leads-list.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg>My leads</a>
+  <a class="nav" href="Quote-builder.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg>Quotes</a>
+  <a class="nav" href="Booking-payments.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"></path></svg>Bookings</a>
+  <a class="nav" href="Departures.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>Departures</a>
+  <a class="nav on" href="Tasks.dc.html" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>Tasks</a>
+  <a class="nav" href="Partners.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"></path></svg>Travel Partners</a>
+  <div class="muted" style="font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 16px 12px 6px">ME</div>
+  <a class="nav" href="TE-Performance.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"></path><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"></path></svg>My performance</a>
+  <a class="nav" href="My-Availability.dc.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>My availability</a>
+  <div style="margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 12px; border-top: 1px solid #DCE3EA">
+    <span class="av" style="width: 40px; height: 40px;">MI</span>
+    <div style="font-size: 14px; line-height: 20px"><div style="font-weight: 600">Meera Iyer</div><div class="muted">Travel Expert</div><a href="My-Availability.dc.html" style="font-size: 13px; font-weight: 600; color: #0F6E66; text-decoration: none">● Available · change</a></div>
+  </div>
+</nav>
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 14px 32px; background: #FFFFFF; border-bottom: 1px solid #DCE3EA">
+    <label style="flex: 1 1 320px; max-width: 520px; display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; border: 1.5px solid #7A8899; border-radius: 999px; background: #F8FAFC; color: #4B5B6E">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg><span class="sr">Search</span>
+      <input type="search" placeholder="Search travellers, phone, Journey or quote ID" style="border: 0; background: transparent; font: inherit; font-size: 15px; flex: 1; min-width: 0; color: #051C33; outline: none">
+    </label>
+    <div style="margin-left: auto; display: flex; align-items: center; gap: 12px"><button class="ib" aria-label="Notifications, 4 new"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"></path></svg></button><x-import component-from-global-scope="Ternigo.Button" variant="quiet">+ New lead</x-import></div>
+  </header>
+
+  <main style="padding: 28px 32px; display: flex; flex-direction: column; gap: 16px; max-width: 1240px; box-sizing: border-box; width: 100%">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+      <h1 class="h" style="font-size: 28px; line-height: 36px">Tasks</h1>
+      <x-import component-from-global-scope="Ternigo.Button" variant="secondary">+ New task</x-import>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+      <div role="group" aria-label="Whose tasks" style="display: flex; padding: 4px; background: #E8F4FC; border-radius: 999px">
+        <button aria-pressed="true" style="height: 36px; padding: 0 18px; border-radius: 999px; border: 0; background: #FFFFFF; font: inherit; font-weight: 600; font-size: 14px; color: #051C33; box-shadow: 0 1px 2px rgba(5,28,51,.12)">My tasks</button>
+        <button aria-pressed="false" style="height: 36px; padding: 0 18px; border-radius: 999px; border: 0; background: transparent; font: inherit; font-weight: 600; font-size: 14px; color: #4B5B6E">Team tasks</button>
+      </div>
+      <button class="pill">Type: All ▾</button><button class="pill">Status: Open, In progress ▾</button><button class="pill">Priority ▾</button>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
+      <section class="card" style="flex: 3 1 520px; min-width: 0; overflow: hidden" aria-label="Task list">
+        <div class="grp" style="color: #B42318"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" style="width: 16px; height: 16px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Overdue · 2</div>
+        <div class="row" style="background: #E8F4FC; box-shadow: inset 3px 0 0 #0B5CAD"><input type="checkbox" aria-label="Done: Send revised Bali quote"><div style="flex: 1 1 220px; min-width: 0"><b>Send revised Bali quote with villa option</b><div class="muted">To-do · <a href="Profile.dc.html">Aarav Mehta</a> · J-2027-009</div></div><span class="tt-tag tt-tag-danger">High</span><span class="st" style="color: #0B5CAD">◐ In progress</span><span class="chip c-over">Yesterday 18:00</span></div>
+        <div class="row"><input type="checkbox" aria-label="Done: Follow up Aarav Mehta"><div style="flex: 1 1 220px; min-width: 0"><b>Follow up: call about leave dates</b><div class="muted">Follow-up · Call · <a href="Profile.dc.html">Aarav Mehta</a></div></div><span class="tt-tag">Normal</span><span class="st">○ Open</span><span class="chip c-over">Yesterday 17:00</span></div>
+
+        <div class="grp" style="color: #8A5300">Today · 6</div>
+        <div class="row"><input type="checkbox" aria-label="Done: Review passport upload"><div style="flex: 1 1 220px; min-width: 0"><b>Review passport · Ishita Mehta</b><div class="muted">Document · <a href="Journey-Documents.dc.html">Aarav &amp; Ishita Mehta</a> · J-2027-031</div></div><span class="tt-tag">Normal</span><span class="st">○ Open</span><span class="chip c-today">12:30</span></div>
+        <div class="row"><input type="checkbox" aria-label="Done: Chase Nusa Penida"><div style="flex: 1 1 220px; min-width: 0"><b>Chase partner: Nusa Penida day trip · 72 h</b><div class="muted">Partner · <a href="Journey-Vouchers.dc.html">Aarav &amp; Ishita Mehta</a> · J-2027-031</div></div><span class="tt-tag tt-tag-danger">High</span><span class="st">○ Open</span><span class="chip c-today">14:00</span></div>
+        <div class="row"><input type="checkbox" aria-label="Done: Balance reminder call"><div style="flex: 1 1 220px; min-width: 0"><b>Balance call · ₹1,62,000 overdue</b><div class="muted">Payment · <a href="Journey-Payments.dc.html">Kavya Menon</a> · J-2026-088</div></div><span class="tt-tag tt-tag-danger">High</span><span class="st">○ Open</span><span class="chip c-today">15:00</span></div>
+        <div class="row"><input type="checkbox" aria-label="Done: Follow up Vikram Singh"><div style="flex: 1 1 220px; min-width: 0"><b>Follow up: 3rd attempt</b><div class="muted">Follow-up · Call · <a href="Profile.dc.html">Vikram Singh</a></div></div><span class="tt-tag">Normal</span><span class="st">○ Open</span><span class="chip c-today">16:00</span></div>
+        <div class="row" style="color: #4B5B6E"><input type="checkbox" checked="" aria-label="Done: Confirm Hanoi transfer"><div style="flex: 1 1 220px; min-width: 0"><b style="text-decoration: line-through">Confirm Hanoi airport transfer</b><div>To-do · Kavya Menon · Hanoi Transfers Co.</div></div><span class="st" style="color: #0F6E66">✓ Done 09:40</span></div>
+        <div class="row" style="color: #4B5B6E"><input type="checkbox" disabled="" aria-label="Cancelled: Hold Phi Phi boat"><div style="flex: 1 1 220px; min-width: 0"><b style="text-decoration: line-through">Hold Phi Phi boat seats</b><div>To-do · Sneha Kulkarni · Reason: dates moved</div></div><span class="st">⊘ Cancelled</span></div>
+
+        <div class="grp" style="color: #4B5B6E">Upcoming · 3</div>
+        <div class="row"><input type="checkbox" aria-label="Done: Draft Japan itinerary"><div style="flex: 1 1 220px; min-width: 0"><b>Draft Japan itinerary (Tokyo, Kyoto, Hakone)</b><div class="muted">To-do · <a href="Profile.dc.html">Rohan Kapoor</a> · J-2027-014</div></div><span class="tt-tag">Normal</span><span class="st" style="color: #0B5CAD">◐ In progress</span><span class="chip c-up">Fri 5 Dec</span></div>
+      </section>
+
+      <aside class="card" style="flex: 2 1 340px; min-width: 0; padding: 24px; display: flex; flex-direction: column; gap: 18px" aria-labelledby="td-t">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span class="muted" style="font-size: 13px; font-weight: 600">TASK · TK-2291</span>
+          <h2 id="td-t" class="h" style="font-size: 20px; line-height: 28px">Send revised Bali quote with villa option</h2>
+        </div>
+        <ol aria-label="Task lifecycle" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; font-size: 13px; font-weight: 600; text-align: center">
+          <li style="padding: 8px; border-radius: 999px; background: #E8F4FC">✓ Open</li>
+          <li aria-current="step" style="padding: 8px; border-radius: 999px; background: #0B5CAD; color: #FFFFFF">In progress</li>
+          <li style="padding: 8px; border-radius: 999px; border: 1.5px dashed #7A8899; color: #4B5B6E">Done</li>
+        </ol>
+        <dl class="kv">
+          <dt>Type</dt><dd>To-do</dd>
+          <dt>Due</dt><dd><span class="chip c-over">Overdue · Yesterday 18:00</span></dd>
+          <dt>Reminder</dt><dd>30 min before · in-app + WhatsApp</dd>
+          <dt>Priority</dt><dd>High</dd>
+          <dt>Owner</dt><dd style="display: flex; gap: 8px; align-items: center"><span class="av">MI</span>Meera Iyer · <a href="Tasks.dc.html">Reassign</a></dd>
+          <dt>Linked to</dt><dd><a href="Profile.dc.html">Aarav Mehta</a> · <a href="Quote-builder.dc.html">J-2027-009 Bali</a></dd>
+        </dl>
+        <div style="border-top: 1px solid #DCE3EA; padding-top: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 13px">
+          <b style="font-size: 14px">History</b>
+          <span class="muted">2 Dec 10:12 · Started by Meera Iyer</span>
+          <span class="muted">1 Dec 18:40 · Reassigned Arjun Desai → Meera Iyer</span>
+          <span class="muted">1 Dec 16:05 · Created by Arjun Desai from call disposition</span>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; margin-top: auto">
+          <x-import component-from-global-scope="Ternigo.Button" variant="quiet">Cancel task</x-import>
+          <x-import component-from-global-scope="Ternigo.Button" variant="primary">Mark done</x-import>
+        </div>
+        <p class="muted" style="margin: 0; font-size: 13px">Completing a follow-up opens the disposition sheet so the next step is always set.</p>
+      </aside>
+    </div>
+  </main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
