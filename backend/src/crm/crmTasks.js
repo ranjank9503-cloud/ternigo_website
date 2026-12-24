@@ -154,6 +154,28 @@ export async function getCrmTaskById(taskId) {
   return mapTaskRow(result.rows[0]);
 }
 
+export async function cancelCrmTask(taskId, { actorId = "", reason = "" } = {}) {
+  const pool = getPool();
+  if (!pool) return { error: "Database required.", status: 503 };
+  const task = await getCrmTaskById(taskId);
+  if (!task) return { error: "Task not found.", status: 404 };
+  if (task.status === "done" || task.status === "cancelled") {
+    return { error: "Task is already closed.", status: 400 };
+  }
+  const note = String(reason ?? "").trim();
+  await pool.query(
+    `UPDATE crm_tasks
+     SET status = 'cancelled',
+         completed_at = NOW(),
+         updated_at = NOW(),
+         updated_by = $2,
+         description = CASE WHEN $3 <> '' THEN TRIM(CONCAT(COALESCE(description, ''), E'\\n[Cancelled] ', $3)) ELSE description END
+     WHERE id = $1`,
+    [taskId, actorId, note],
+  );
+  return { task: await getCrmTaskById(taskId) };
+}
+
 export async function completeCrmTask(taskId, { actorId = "", skipDisposition = false } = {}) {
   const pool = getPool();
   if (!pool) return null;

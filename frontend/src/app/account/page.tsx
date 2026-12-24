@@ -45,6 +45,12 @@ export default function AccountPage() {
             <div className="flex items-center gap-2">
               <TravelerNotificationsBell forceShow />
               <Link
+                href="/trips/traveller-details"
+                className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-ocean shadow-sm hover:border-coral"
+              >
+                Traveller details
+              </Link>
+              <Link
                 href="/account/notifications"
                 className="rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-ocean shadow-sm hover:border-coral"
               >

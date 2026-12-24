@@ -3,6 +3,7 @@
 import CrmDispositionDrawer from "@/components/admin/crm/CrmDispositionDrawer";
 import CrmFilterSelect from "@/components/admin/crm/CrmFilterSelect";
 import {
+  cancelCrmTask,
   completeCrmTask,
   fetchTravellerById,
   type CrmTaskRecord,
@@ -212,6 +213,17 @@ export default function CrmTasksWorkspace({
       onRefresh();
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not complete task.");
+    }
+  }
+
+  async function cancelTask(task: CrmTaskRecord) {
+    if (!window.confirm(`Cancel task “${task.title}”?`)) return;
+    setError("");
+    try {
+      await cancelCrmTask(task.id);
+      onRefresh();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Could not cancel task.");
     }
   }
 
@@ -531,7 +543,12 @@ export default function CrmTasksWorkspace({
               </div>
 
               <div className="mt-auto flex flex-wrap justify-end gap-2.5 pt-2">
-                <button type="button" className="crm-btn-quiet text-sm" disabled>
+                <button
+                  type="button"
+                  className="crm-btn-quiet text-sm"
+                  disabled={selected.status === "done" || selected.status === "cancelled"}
+                  onClick={() => void cancelTask(selected)}
+                >
                   Cancel task
                 </button>
                 {taskNeedsDisposition(selected) && selected.travellerId ? (

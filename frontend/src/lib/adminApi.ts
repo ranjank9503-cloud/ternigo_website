@@ -392,6 +392,14 @@ export async function fetchAdminUsers(): Promise<AdminUserRecord[]> {
   return data.users;
 }
 
+export type AdminInviteResult = {
+  sent: boolean;
+  loginUrl?: string;
+  to?: string;
+  previewText?: string;
+  error?: string;
+};
+
 export async function createAdminUserRecord(body: {
   username: string;
   password: string;
@@ -402,12 +410,17 @@ export async function createAdminUserRecord(body: {
   crmRole?: AdminCrmRole;
   teamId?: string | null;
   employmentType?: "full_time" | "part_time";
-}): Promise<AdminUserRecord> {
-  const data = await adminFetch<{ user: AdminUserRecord }>("/users", {
-    method: "POST",
-    body: JSON.stringify(body),
-  });
-  return data.user;
+  workEmail?: string;
+  sendInviteEmail?: boolean;
+}): Promise<{ user: AdminUserRecord; invite: AdminInviteResult | null }> {
+  const data = await adminFetch<{ user: AdminUserRecord; invite?: AdminInviteResult | null }>(
+    "/users",
+    {
+      method: "POST",
+      body: JSON.stringify(body),
+    },
+  );
+  return { user: data.user, invite: data.invite ?? null };
 }
 
 export async function updateAdminUserRecord(

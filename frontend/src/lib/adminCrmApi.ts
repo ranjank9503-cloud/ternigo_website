@@ -981,6 +981,17 @@ export async function completeCrmTask(
   });
 }
 
+export async function cancelCrmTask(
+  taskId: string,
+  reason?: string,
+): Promise<{ task: CrmTaskRecord }> {
+  return crmFetch(`/crm/v1/tasks/${encodeURIComponent(taskId)}/cancel`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(reason ? { reason } : {}),
+  });
+}
+
 export async function fetchLeadScoreWeights(): Promise<CrmLeadScoreWeights> {
   const data = await crmFetch<{ weights: CrmLeadScoreWeights }>("/crm/v1/settings/lead-score");
   return data.weights;
@@ -2334,4 +2345,86 @@ export async function fetchCrmLeaveRoster(horizonDays = 21) {
     `/crm/v1/settings/leave/roster?horizonDays=${encodeURIComponent(String(horizonDays))}`,
   );
   return data;
+}
+
+export type LeadImportFieldDef = {
+  key: string;
+  label: string;
+  required: boolean;
+  hint?: string;
+};
+
+export type LeadImportParseResult = {
+  columns: string[];
+  rows: Record<string, string>[];
+  totalRows: number;
+  truncated?: boolean;
+  suggestedMapping: Record<string, string>;
+  fields: LeadImportFieldDef[];
+};
+
+export type LeadImportRunResult = {
+  summary: { total: number; created: number; skipped: number; failed: number };
+  results: {
+    row: number;
+    status: string;
+    dealId?: string;
+    error?: string;
+    reason?: string;
+  }[];
+};
+
+export async function fetchLeadImportFields(): Promise<LeadImportFieldDef[]> {
+  const data = await crmFetch<{ fields: LeadImportFieldDef[] }>("/crm/v1/leads/import/fields");
+  return data.fields;
+}
+
+export async function parseLeadImportFile(
+  file: File,
+): Promise<LeadImportParseResult> {
+  const token = getAdminToken();
+  if (!token) throw new Error("Not signed in.");
+  const form = new FormData();
+  form.append("file", file);
+  const res = await fetch(`${API_BASE}/api/admin/crm/v1/leads/import/parse`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
+    body: form,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(typeof data.error === "string" ? data.error : "Could not parse file.");
+  }
+  return data as LeadImportParseResult;
+}
+
+export async function parseLeadImportGoogleSheet(
+  googleSheetUrl: string,
+): Promise<LeadImportParseResult> {
+  const token = getAdminToken();
+  if (!token) throw new Error("Not signed in.");
+  const form = new FormData();
+  form.append("googleSheetUrl", googleSheetUrl.trim());
+  const res = await fetch(`${API_BASE}/api/admin/crm/v1/leads/import/parse`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
+    body: form,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    throw new Error(typeof data.error === "string" ? data.error : "Could not load Google Sheet.");
+  }
+  return data as LeadImportParseResult;
+}
+
+export async function runLeadImport(payload: {
+  rows: Record<string, string>[];
+  mapping: Record<string, string>;
+  defaults?: Record<string, string>;
+  duplicatePolicy?: "skip" | "create";
+}): Promise<LeadImportRunResult> {
+  return crmFetch<LeadImportRunResult>("/crm/v1/leads/import/run", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
 }

@@ -4,6 +4,18 @@ import { fetchJourneyActivityFeed, type JourneyHubFeedItem } from "@/lib/adminCr
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
+function FeedKindChip({ kind }: { kind: string }) {
+  const label =
+    kind === "deal_event" ? "Deal" : kind === "task" ? "Task" : kind === "activity" ? "Touchpoint" : kind;
+  const cls =
+    kind === "task"
+      ? "bg-[#fff4e0] text-[var(--crm-warning)]"
+      : kind === "deal_event"
+        ? "bg-[var(--crm-soft)] text-[var(--crm-ocean)]"
+        : "bg-[#e3f4f2] text-[var(--crm-success)]";
+  return <span className={`crm-chip h-5 min-h-0 px-2 text-[11px] ${cls}`}>{label}</span>;
+}
+
 function formatWhen(iso: string) {
   try {
     return new Intl.DateTimeFormat("en-IN", {
@@ -76,9 +88,10 @@ export default function CrmJourneyActivityTab({
               {row.body ? (
                 <p className="crm-muted m-0 mt-1 text-[13px] leading-relaxed">{row.body}</p>
               ) : null}
-              <span className="crm-muted mt-1 inline-block text-xs">
-                {row.kind}
-                {row.meta?.automated ? " · automated" : ""}
+              <span className="crm-muted mt-1 inline-flex flex-wrap items-center gap-1 text-xs">
+                <FeedKindChip kind={row.kind} />
+                {row.meta?.automated ? <span>automated</span> : null}
+                {row.meta?.channel ? <span>{String(row.meta.channel)}</span> : null}
               </span>
             </li>
           ))}

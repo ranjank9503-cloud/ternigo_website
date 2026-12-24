@@ -91,7 +91,9 @@ export default function CrmJourneyChangesTab({
               {row.body ? (
                 <p className="crm-muted m-0 mt-1 text-[13px] leading-relaxed">{row.body}</p>
               ) : null}
-              <span className="crm-muted mt-1 inline-block text-xs">{row.kind}</span>
+              <span className="crm-muted mt-1 inline-block text-xs capitalize">
+                {row.kind.replace(/_/g, " ")}
+              </span>
             </li>
           ))}
         </ul>

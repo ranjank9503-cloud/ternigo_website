@@ -76,6 +76,95 @@ export async function getTravelerPublicProfile(userId) {
   return mapUserRow(row);
 }
 
+/** FM7 — traveller updates name / mobile / email on their account. */
+export async function patchTravelerContactDetails(userId, body) {
+  const pool = getPool();
+  const fullName = body?.fullName != null ? String(body.fullName).trim() : undefined;
+  const email = body?.email != null ? String(body.email).trim().toLowerCase() : undefined;
+  const phoneRaw = body?.phone != null ? String(body.phone).trim() : undefined;
+  const phone = phoneRaw != null ? normalizePhoneUsername(phoneRaw) : undefined;
+
+  if (fullName !== undefined && fullName.length < 2) {
+    return { error: "Full name must be at least 2 characters.", status: 400 };
+  }
+  if (email !== undefined && (!email.includes("@") || email.length < 5)) {
+    return { error: "Enter a valid email address.", status: 400 };
+  }
+  if (phone !== undefined && phone.replace(/\D/g, "").length < 10) {
+    return { error: "Enter a valid mobile number.", status: 400 };
+  }
+
+  if (!pool) {
+    const all = loadUsers();
+    const idx = all.findIndex((u) => u.id === userId);
+    if (idx < 0) return { error: "Account not found.", status: 404 };
+    const user = all[idx];
+    if (email) {
+      const clash = all.find((u) => u.id !== userId && String(u.email ?? "").toLowerCase() === email);
+      if (clash) return { error: "That email is already in use.", status: 409 };
+      user.email = email;
+    }
+    if (fullName) user.fullName = fullName;
+    if (phone) {
+      const clash = all.find((u) => u.id !== userId && u.username === phone);
+      if (clash) return { error: "That mobile is already registered.", status: 409 };
+      user.username = phone;
+      user.phone = phone;
+    }
+    user.updatedAt = new Date().toISOString();
+    all[idx] = user;
+    saveUsers(all);
+    return { user: toPublicUser(user) };
+  }
+
+  const existing = await pool.query(`SELECT id, username FROM users WHERE id = $1`, [userId]);
+  if (!existing.rows[0]) return { error: "Account not found.", status: 404 };
+
+  if (email) {
+    const emailConflict = await pool.query(
+      `SELECT id FROM users WHERE LOWER(email) = LOWER($1) AND id != $2`,
+      [email, userId],
+    );
+    if (emailConflict.rows.length > 0) {
+      return { error: "That email is already in use.", status: 409 };
+    }
+  }
+  if (phone) {
+    const phoneConflict = await pool.query(
+      `SELECT id FROM users WHERE username = $1 AND id != $2`,
+      [phone, userId],
+    );
+    if (phoneConflict.rows.length > 0) {
+      return { error: "That mobile is already registered.", status: 409 };
+    }
+  }
+
+  const sets = [];
+  const params = [userId];
+  if (fullName !== undefined) {
+    params.push(fullName);
+    sets.push(`full_name = $${params.length}`);
+  }
+  if (email !== undefined) {
+    params.push(email);
+    sets.push(`email = $${params.length}`);
+  }
+  if (phone !== undefined) {
+    params.push(phone);
+    sets.push(`username = $${params.length}, phone = $${params.length}`);
+  }
+  if (!sets.length) {
+    return { error: "Nothing to update.", status: 400 };
+  }
+  sets.push("updated_at = NOW()");
+  const updated = await pool.query(
+    `UPDATE users SET ${sets.join(", ")} WHERE id = $1
+     RETURNING id, username, full_name, email, phone, referral_code, created_at, updated_at`,
+    params,
+  );
+  return { user: mapUserRow(updated.rows[0]) };
+}
+
 export async function registerTraveler({ fullName, email, phone, password, referralCode }) {
   const username = normalizePhoneUsername(phone);
   const passwordHash = hashPassword(password);

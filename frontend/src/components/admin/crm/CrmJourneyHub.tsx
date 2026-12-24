@@ -177,13 +177,21 @@ export default function CrmJourneyHub({ journeyId }: { journeyId: string }) {
 
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="min-w-0">
-          <Link
-            href={`/admin/crm/leads/${journey.travellerId}`}
-            className="text-sm font-semibold text-[var(--crm-accent)] hover:underline"
-          >
-            ← {traveller?.name || traveller?.phoneE164 || "Traveller"}
-            {traveller ? ` · ${traveller.stage ?? "lead"}` : ""}
-          </Link>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link
+              href={`/admin/crm/leads/${journey.travellerId}`}
+              className="text-sm font-semibold text-[var(--crm-accent)] hover:underline"
+            >
+              ← {traveller?.name || traveller?.phoneE164 || "Traveller"}
+              {traveller ? ` · ${traveller.stage ?? "lead"}` : ""}
+            </Link>
+            <Link
+              href={`/admin/crm/journeys/${journeyId}/map`}
+              className="text-sm font-semibold text-[var(--crm-ink-muted)] hover:text-[var(--crm-accent)]"
+            >
+              Lifecycle map (L0)
+            </Link>
+          </div>
           <div className="mt-2 flex flex-wrap items-center gap-2">
             <h1 className="font-display m-0 text-[28px] font-bold leading-9">
               {title} · {journey.journeyNumber}

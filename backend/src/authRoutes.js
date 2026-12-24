@@ -20,7 +20,12 @@ import {
   markAllTravelerNotificationsRead,
   markTravelerNotificationRead,
 } from "./travelerNotifications.js";
-import { authenticateTraveler, getTravelerPublicProfile, registerTraveler } from "./users.js";
+import {
+  authenticateTraveler,
+  getTravelerPublicProfile,
+  patchTravelerContactDetails,
+  registerTraveler,
+} from "./users.js";
 
 const router = Router();
 
@@ -93,6 +98,20 @@ router.get("/me", requireUser, async (req, res) => {
   } catch (err) {
     console.error("auth me error", err);
     res.status(500).json({ error: "Could not load account." });
+  }
+});
+
+router.patch("/portal/traveller-details", requireUser, async (req, res) => {
+  try {
+    const result = await patchTravelerContactDetails(req.userId, req.body ?? {});
+    if (result.error) {
+      res.status(result.status).json({ error: result.error });
+      return;
+    }
+    res.json({ user: result.user });
+  } catch (err) {
+    console.error("auth portal traveller-details error", err);
+    res.status(500).json({ error: "Could not save details." });
   }
 });
 

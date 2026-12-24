@@ -145,6 +145,12 @@ export default function CrmInviteUserDrawer({
   const [destSuggestions, setDestSuggestions] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [inviteSent, setInviteSent] = useState<{
+    email: string;
+    loginUrl: string;
+    sent: boolean;
+    username: string;
+  } | null>(null);
 
   const [displayName, setDisplayName] = useState("");
   const [workEmail, setWorkEmail] = useState("");
@@ -169,7 +175,11 @@ export default function CrmInviteUserDrawer({
   const needsAgentProfile = crmRole === "travel_expert" || crmRole === "lqe";
 
   useEffect(() => {
-    if (!open) return;
+    if (!open) {
+      setInviteSent(null);
+      setError("");
+      return;
+    }
     fetchCrmTeams()
       .then(setTeams)
       .catch(() => setTeams([]));
@@ -273,7 +283,7 @@ export default function CrmInviteUserDrawer({
     setError("");
     try {
       const adminCrmRole: AdminCrmRole = crmRole;
-      const user = await createAdminUserRecord({
+      const { user, invite } = await createAdminUserRecord({
         username: username.trim(),
         password,
         displayName: displayName.trim(),
@@ -282,6 +292,8 @@ export default function CrmInviteUserDrawer({
         crmRole: adminCrmRole,
         teamId: teamId || null,
         employmentType,
+        workEmail: workEmail.trim(),
+        sendInviteEmail: true,
       });
 
       if (needsAgentProfile) {
@@ -304,9 +316,15 @@ export default function CrmInviteUserDrawer({
         });
       }
 
+      setInviteSent({
+        email: workEmail.trim(),
+        loginUrl: invite?.loginUrl ?? `${window.location.origin}/admin/login`,
+        sent: Boolean(invite?.sent),
+        username: user.username,
+      });
       resetForm();
       onCreated?.();
-      onClose();
+      setBusy(false);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not invite user.");
       setBusy(false);
@@ -321,6 +339,32 @@ export default function CrmInviteUserDrawer({
       onClose={onClose}
       widthClass="max-w-[600px]"
     >
+      {inviteSent ? (
+        <div className="flex flex-col gap-4">
+          <p className="m-0 text-sm font-semibold text-[var(--crm-success)]">Team member created</p>
+          <p className="crm-muted m-0 text-sm">
+            Username <strong className="text-[var(--crm-ink)]">{inviteSent.username}</strong>
+            {inviteSent.sent ? (
+              <>
+                {" "}
+                — invite email sent to <strong className="text-[var(--crm-ink)]">{inviteSent.email}</strong>.
+              </>
+            ) : (
+              <>
+                {" "}
+                — email was not sent (set <code className="text-xs">RESEND_API_KEY</code> on the API). Share the
+                login link below.
+              </>
+            )}
+          </p>
+          <p className="m-0 break-all rounded-xl border border-[var(--crm-line)] bg-[var(--crm-soft)] px-3 py-2 text-sm">
+            {inviteSent.loginUrl}
+          </p>
+          <button type="button" className="crm-btn-primary" onClick={onClose}>
+            Done
+          </button>
+        </div>
+      ) : (
       <form onSubmit={submit} className="flex flex-col gap-5" noValidate>
         {error ? <p className="text-sm text-[var(--crm-danger)]">{error}</p> : null}
 
@@ -595,6 +639,7 @@ export default function CrmInviteUserDrawer({
           </button>
         </div>
       </form>
+      )}
     </CrmDrawer>
   );
 }

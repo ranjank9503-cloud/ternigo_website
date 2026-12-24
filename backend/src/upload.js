@@ -48,3 +48,27 @@ export const uploadPortalDocumentMemory = multer({
   fileFilter: portalDocFilter,
   limits: { fileSize: 12 * 1024 * 1024 },
 });
+
+const spreadsheetFilter = (_req, file, cb) => {
+  const mime = String(file.mimetype ?? "").toLowerCase();
+  const name = String(file.originalname ?? "").toLowerCase();
+  const okMime = [
+    "text/csv",
+    "application/vnd.ms-excel",
+    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "application/csv",
+    "application/octet-stream",
+  ].includes(mime);
+  const okExt = [".csv", ".xls", ".xlsx"].some((ext) => name.endsWith(ext));
+  if (okMime || okExt) {
+    cb(null, true);
+    return;
+  }
+  cb(new Error("Upload .csv, .xls, or .xlsx only."));
+};
+
+export const uploadSpreadsheetMemory = multer({
+  storage: multer.memoryStorage(),
+  fileFilter: spreadsheetFilter,
+  limits: { fileSize: 8 * 1024 * 1024 },
+});

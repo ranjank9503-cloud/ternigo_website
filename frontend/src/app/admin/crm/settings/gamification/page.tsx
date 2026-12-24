@@ -76,7 +76,10 @@ export default function CrmGamificationSettingsPage() {
       title="Goals & recognition"
       description="G4 · XP rules, rewards store catalogue (G5 redeem on R4 dashboard)."
     >
-      <p className="mb-4 text-sm">
+      <p className="mb-4 flex flex-wrap gap-4 text-sm">
+        <Link href="/admin/crm/settings/gamification/options" className="font-semibold text-[var(--crm-accent)]">
+          G3 · Options catalogue →
+        </Link>
         <Link href="/admin/crm/settings/automations" className="font-semibold text-[var(--crm-accent)]">
           ← Settings
         </Link>

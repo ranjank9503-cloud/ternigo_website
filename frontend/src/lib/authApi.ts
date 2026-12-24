@@ -238,6 +238,26 @@ export async function uploadPortalDocument(
   if (!res.ok) await parseError(res);
 }
 
+export async function patchTravellerContactDetails(body: {
+  fullName?: string;
+  email?: string;
+  phone?: string;
+}): Promise<TravelerUser> {
+  const token = getUserToken();
+  if (!token) throw new Error("Not signed in.");
+  const res = await fetch(`${API_BASE}/api/auth/portal/traveller-details`, {
+    method: "PATCH",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify(body),
+  });
+  if (!res.ok) await parseError(res);
+  const data = await res.json();
+  return data.user as TravelerUser;
+}
+
 export async function fetchCurrentTraveler(): Promise<TravelerUser | null> {
   const token = getUserToken();
   if (!token) return null;

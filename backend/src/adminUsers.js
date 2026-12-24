@@ -161,6 +161,8 @@ export async function createAdminUser(
     crmRole,
     teamId,
     employmentType,
+    workEmail,
+    sendInviteEmail,
   },
   actor = null,
 ) {
@@ -206,7 +208,19 @@ export async function createAdminUser(
     };
     all.push(user);
     saveFileUsers(all);
-    return { user: toPublicAdminUser(user), status: 201 };
+    const publicUser = toPublicAdminUser(user);
+    let invite = null;
+    if (sendInviteEmail && workEmail) {
+      const { sendAdminInviteEmail } = await import("../adminInviteEmail.js");
+      invite = await sendAdminInviteEmail({
+        to: workEmail,
+        displayName: publicUser.displayName || publicUser.username,
+        username: publicUser.username,
+        password: passwordCheck.value,
+        invitedBy: actor?.displayName || actor?.username || "",
+      });
+    }
+    return { user: publicUser, status: 201, invite };
   }
 
   const conflict = await pool.query(`SELECT id FROM admin_users WHERE LOWER(username) = LOWER($1)`, [
@@ -256,7 +270,20 @@ export async function createAdminUser(
     entityId: user.id,
     after: user,
   });
-  return { user, status: 201 };
+
+  let invite = null;
+  if (sendInviteEmail && workEmail) {
+    const { sendAdminInviteEmail } = await import("../adminInviteEmail.js");
+    invite = await sendAdminInviteEmail({
+      to: workEmail,
+      displayName: user.displayName || user.username,
+      username: user.username,
+      password: passwordCheck.value,
+      invitedBy: actor?.displayName || actor?.username || "",
+    });
+  }
+
+  return { user, status: 201, invite };
 }
 
 export async function updateAdminUser(id, body, actor = null) {

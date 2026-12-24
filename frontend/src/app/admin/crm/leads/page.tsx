@@ -128,6 +128,9 @@ export default function CrmLeadsPage() {
             </div>
           ) : null}
           {!isLqe ? <CrmLeadsViewToggle active="list" /> : null}
+          <Link href="/admin/crm/leads/import" className="crm-btn-quiet text-sm no-underline">
+            Import
+          </Link>
           <Link href="/admin/crm/leads/new" className="crm-btn-primary text-sm">
             + New lead
           </Link>

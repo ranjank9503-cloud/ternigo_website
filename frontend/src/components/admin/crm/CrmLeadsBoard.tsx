@@ -140,6 +140,28 @@ export default function CrmLeadsBoard({
           ]}
           onChange={(destination) => setFilters((f) => ({ ...f, destination }))}
         />
+        <CrmFilterSelect
+          label="Status"
+          value={filters.status}
+          options={[
+            { value: "", label: "All" },
+            ...filterOptions.status.map((v) => ({ value: v, label: v })),
+          ]}
+          onChange={(status) => setFilters((f) => ({ ...f, status }))}
+        />
+        <CrmFilterSelect
+          label="Follow-up"
+          value={filters.followUp}
+          options={[
+            { value: "all", label: "All" },
+            { value: "overdue", label: "Overdue" },
+            { value: "today", label: "Today" },
+            { value: "none", label: "No next step" },
+          ]}
+          onChange={(followUp) =>
+            setFilters((f) => ({ ...f, followUp: followUp as TravellerListFilters["followUp"] }))
+          }
+        />
       </div>
 
       <aside className="flex gap-4 overflow-x-auto pb-2" aria-label="Pipeline columns">

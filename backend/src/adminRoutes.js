@@ -67,6 +67,7 @@ import {
 import { crmRouteAccessMiddleware } from "./crm/crmRouteAccess.js";
 import { syncTravellersFromDeals } from "./crm/crmSyncFromDeals.js";
 import {
+  cancelCrmTask,
   completeCrmTaskWithDisposition,
   createCrmTask,
   getCrmTaskById,
@@ -134,7 +135,7 @@ import {
   getTravelerWalletSummary,
   searchTravelersForWallet,
 } from "./travelerWallet.js";
-import { uploadImageMemory, uploadPdfMemory } from "./upload.js";
+import { uploadImageMemory, uploadPdfMemory, uploadSpreadsheetMemory } from "./upload.js";
 import { isS3Configured, uploadMediaObject } from "./s3Storage.js";
 import { resolveMediaUrl } from "./mediaUrls.js";
 import { sendItineraryPdfResponse } from "./itineraryPdf.js";
@@ -294,7 +295,10 @@ router.post("/users", async (req, res) => {
       res.status(result.status).json({ error: result.error });
       return;
     }
-    res.status(result.status).json({ user: result.user });
+    res.status(result.status).json({
+      user: result.user,
+      invite: result.invite ?? null,
+    });
   } catch (err) {
     console.error("admin user create error", err);
     res.status(500).json({ error: "Could not create admin user." });
@@ -691,6 +695,72 @@ router.get("/crm/v1/teams", async (req, res) => {
   } catch (err) {
     console.error("crm teams list error", err);
     res.status(500).json({ error: "Could not load teams." });
+  }
+});
+
+router.get("/crm/v1/leads/import/fields", async (req, res) => {
+  try {
+    if (!(await assertCrmAccess(req.adminUser, res))) return;
+    const { LEAD_IMPORT_FIELDS } = await import("./crm/crmLeadImport.js");
+    res.json({ fields: LEAD_IMPORT_FIELDS });
+  } catch (err) {
+    console.error("crm lead import fields error", err);
+    res.status(500).json({ error: "Could not load import fields." });
+  }
+});
+
+router.post("/crm/v1/leads/import/parse", (req, res) => {
+  uploadSpreadsheetMemory.single("file")(req, res, async (uploadErr) => {
+    try {
+      if (!(await assertCrmAccess(req.adminUser, res))) return;
+      if (uploadErr) {
+        res.status(400).json({ error: uploadErr.message || "Upload failed." });
+        return;
+      }
+      const { parseLeadSpreadsheetBuffer, fetchGoogleSheetCsv } = await import(
+        "./crm/crmLeadImport.js"
+      );
+      const googleSheetUrl = String(req.body?.googleSheetUrl ?? "").trim();
+      let result;
+      if (req.file?.buffer) {
+        result = parseLeadSpreadsheetBuffer(req.file.buffer, req.file.originalname ?? "");
+      } else if (googleSheetUrl) {
+        result = await fetchGoogleSheetCsv(googleSheetUrl);
+      } else {
+        res.status(400).json({ error: "Upload a file or provide googleSheetUrl." });
+        return;
+      }
+      if (result.error) {
+        res.status(result.status ?? 400).json({ error: result.error });
+        return;
+      }
+      res.json(result);
+    } catch (err) {
+      console.error("crm lead import parse error", err);
+      res.status(500).json({ error: "Could not parse spreadsheet." });
+    }
+  });
+});
+
+router.post("/crm/v1/leads/import/run", async (req, res) => {
+  try {
+    if (!(await assertCrmAccess(req.adminUser, res))) return;
+    const { runLeadImport } = await import("./crm/crmLeadImport.js");
+    const { rows, mapping, defaults, duplicatePolicy } = req.body ?? {};
+    const result = await runLeadImport({
+      rows,
+      mapping,
+      defaults,
+      duplicatePolicy: duplicatePolicy === "create" ? "create" : "skip",
+    });
+    if (result.error) {
+      res.status(result.status ?? 400).json({ error: result.error });
+      return;
+    }
+    res.json(result);
+  } catch (err) {
+    console.error("crm lead import run error", err);
+    res.status(500).json({ error: "Import failed." });
   }
 });
 
@@ -1346,6 +1416,24 @@ router.post("/crm/v1/tasks/:id/complete", async (req, res) => {
   } catch (err) {
     console.error("crm task complete error", err);
     res.status(500).json({ error: "Could not complete task." });
+  }
+});
+
+router.post("/crm/v1/tasks/:id/cancel", async (req, res) => {
+  try {
+    if (!(await assertCrmAccess(req.adminUser, res))) return;
+    const result = await cancelCrmTask(req.params.id, {
+      actorId: req.adminUser?.username ?? "",
+      reason: req.body?.reason ?? "",
+    });
+    if (result.error) {
+      res.status(result.status ?? 400).json({ error: result.error });
+      return;
+    }
+    res.json(result);
+  } catch (err) {
+    console.error("crm task cancel error", err);
+    res.status(500).json({ error: "Could not cancel task." });
   }
 });
 

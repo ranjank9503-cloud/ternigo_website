@@ -127,7 +127,7 @@ export default function AdminUsersPage() {
         teamId: createForm.teamId,
         employmentType: createForm.employmentType,
       };
-      await createAdminUserRecord(body);
+      await createAdminUserRecord(body).then((r) => r.user);
       setCreateForm(emptyCreate);
       await load();
     } catch (err) {

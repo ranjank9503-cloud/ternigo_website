@@ -144,12 +144,20 @@ export default function CrmQuotesList() {
                             Revise quote
                           </Link>
                         ) : (
-                          <Link
-                            href={`/admin/crm/quotes/${d.id}/build`}
-                            className="font-semibold text-[var(--crm-accent)]"
-                          >
-                            Open builder
-                          </Link>
+                          <>
+                            <Link
+                              href={`/admin/crm/quotes/${d.id}/flow`}
+                              className="mr-3 font-semibold text-[var(--crm-ink-muted)]"
+                            >
+                              Flow
+                            </Link>
+                            <Link
+                              href={`/admin/crm/quotes/${d.id}/build`}
+                              className="font-semibold text-[var(--crm-accent)]"
+                            >
+                              Open builder
+                            </Link>
+                          </>
                         )}
                       </td>
                     </tr>
